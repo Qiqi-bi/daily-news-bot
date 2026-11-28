@@ -1,93 +1,82 @@
 {
   "mode": "evening",
-  "generated_at_utc": "2026-11-27T21:50:45",
-  "window_start_utc": "2026-11-26T21:50:45",
+  "generated_at_utc": "2026-11-28T20:47:27",
+  "window_start_utc": "2026-11-27T20:47:27",
   "hours_back": 24,
   "per_source_limit": 8,
   "api_source_limit": 12,
   "llm_used": false,
-  "articles_count": 120,
-  "rss_articles_count": 87,
-  "official_page_articles_count": 6,
-  "api_articles_count": 30,
-  "clusters_count": 109,
+  "articles_count": 103,
+  "rss_articles_count": 61,
+  "official_page_articles_count": 4,
+  "api_articles_count": 39,
+  "clusters_count": 88,
   "selected_count": 6,
-  "latest_article_at_utc": "2026-11-27T21:50:45",
-  "oldest_article_at_utc": "2026-11-26T21:51:08",
+  "latest_article_at_utc": "2026-11-28T20:57:05",
+  "oldest_article_at_utc": "2026-11-27T21:02:25",
   "source_coverage": {
     "configured_sources": 54,
     "enabled_sources": 54,
-    "sources_with_articles": 23,
-    "sources_empty_in_window": 30,
+    "sources_with_articles": 18,
+    "sources_empty_in_window": 35,
     "sources_failed": 1,
     "skipped_undated_entries": 8,
-    "skipped_old_entries": 204,
+    "skipped_old_entries": 235,
     "configured_official_sources": 28,
-    "official_sources_with_articles": 4,
+    "official_sources_with_articles": 2,
     "rss_sources_configured": 39,
-    "rss_sources_with_articles": 16,
+    "rss_sources_with_articles": 13,
     "api_sources_configured": 5,
     "api_keys_configured": 5,
     "api_sources_enabled": 5,
     "api_sources_with_articles": 4
   },
   "credibility_summary": {
-    "kept_articles": 120,
-    "filtered_articles": 2,
+    "kept_articles": 103,
+    "filtered_articles": 1,
     "filtered_samples": [
       {
-        "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Triller Group Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - ILLR",
-        "source": "Polygon/GlobeNewswire Inc.",
-        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411483/673/en/rosen-leading-investor-counsel-encourages-triller-group-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-illr.html",
-        "credibility_score": 0.2,
+        "title": "Pinterest Buyout Rumors Heat Up: There are 7 Realistic Suitors",
+        "source": "Polygon/The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/11/28/pinterest-buyout-rumors-heat-up-there-are-7-realistic-suitors/?source=iedfolrf0000001",
+        "credibility_score": 0.16,
         "credibility_label": "低",
         "credibility_flags": [
           "低可信来源",
-          "公告/稿线分发"
-        ]
-      },
-      {
-        "title": "Athabasca Oil Corporation Announces Shareholder Approval of the Proposed Arrangement with Cenovus",
-        "source": "Polygon/GlobeNewswire Inc.",
-        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411482/0/en/athabasca-oil-corporation-announces-shareholder-approval-of-the-proposed-arrangement-with-cenovus.html",
-        "credibility_score": 0.2,
-        "credibility_label": "低",
-        "credibility_flags": [
-          "低可信来源",
-          "公告/稿线分发"
+          "传闻/未证实措辞"
         ]
       }
     ],
-    "high_credibility_articles": 8,
-    "medium_credibility_articles": 89,
-    "low_credibility_articles": 23
+    "high_credibility_articles": 5,
+    "medium_credibility_articles": 71,
+    "low_credibility_articles": 27
   },
   "data_quality": {
-    "generated_at_utc": "2026-11-27T21:50:45",
-    "generated_at_bjt": "2026-11-28T05:50:45",
-    "window_start_utc": "2026-11-26T21:50:45",
-    "window_start_bjt": "2026-11-27T05:50:45",
-    "latest_article_at_utc": "2026-11-27T21:50:45",
-    "latest_article_at_bjt": "2026-11-28T05:50:45",
-    "oldest_article_at_utc": "2026-11-26T21:51:08",
-    "oldest_article_at_bjt": "2026-11-27T05:51:08",
-    "latest_article_age_hours": 0.0,
+    "generated_at_utc": "2026-11-28T20:47:27",
+    "generated_at_bjt": "2026-11-29T04:47:27",
+    "window_start_utc": "2026-11-27T20:47:27",
+    "window_start_bjt": "2026-11-28T04:47:27",
+    "latest_article_at_utc": "2026-11-28T20:57:05",
+    "latest_article_at_bjt": "2026-11-29T04:57:05",
+    "oldest_article_at_utc": "2026-11-27T21:02:25",
+    "oldest_article_at_bjt": "2026-11-28T05:02:25",
+    "latest_article_age_hours": 0,
     "freshness_status": "新鲜",
-    "articles_count": 120,
-    "official_articles_count": 8,
-    "official_page_articles_count": 6,
+    "articles_count": 103,
+    "official_articles_count": 5,
+    "official_page_articles_count": 4,
     "source_coverage": {
       "configured_sources": 54,
       "enabled_sources": 54,
-      "sources_with_articles": 23,
-      "sources_empty_in_window": 30,
+      "sources_with_articles": 18,
+      "sources_empty_in_window": 35,
       "sources_failed": 1,
       "skipped_undated_entries": 8,
-      "skipped_old_entries": 204,
+      "skipped_old_entries": 235,
       "configured_official_sources": 28,
-      "official_sources_with_articles": 4,
+      "official_sources_with_articles": 2,
       "rss_sources_configured": 39,
-      "rss_sources_with_articles": 16,
+      "rss_sources_with_articles": 13,
       "api_sources_configured": 5,
       "api_keys_configured": 5,
       "api_sources_enabled": 5,
@@ -100,47 +89,36 @@
         "error": "Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium endpoints"
       }
     ],
-    "empty_sources_count": 30,
+    "empty_sources_count": 35,
     "empty_sources_sample": [
       "Reuters World",
       "Reuters Business",
       "Reuters Technology",
+      "BBC Business",
+      "NYT Technology",
       "WSJ World",
       "WSJ Markets",
-      "Nikkei Asia",
-      "Federal Reserve Press",
-      "Federal Reserve Monetary Policy"
+      "Nikkei Asia"
     ],
     "market_coverage": {
       "configured_assets": 9,
       "returned_assets": 9,
       "failed_assets": 0
     },
-    "credibility_filtered_articles": 2,
-    "credibility_high_articles": 8,
-    "credibility_medium_articles": 89,
-    "credibility_low_articles": 23,
+    "credibility_filtered_articles": 1,
+    "credibility_high_articles": 5,
+    "credibility_medium_articles": 71,
+    "credibility_low_articles": 27,
     "credibility_filtered_samples": [
       {
-        "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Triller Group Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - ILLR",
-        "source": "Polygon/GlobeNewswire Inc.",
-        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411483/673/en/rosen-leading-investor-counsel-encourages-triller-group-inc-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-illr.html",
-        "credibility_score": 0.2,
+        "title": "Pinterest Buyout Rumors Heat Up: There are 7 Realistic Suitors",
+        "source": "Polygon/The Motley Fool",
+        "url": "https://www.fool.com/investing/2026/11/28/pinterest-buyout-rumors-heat-up-there-are-7-realistic-suitors/?source=iedfolrf0000001",
+        "credibility_score": 0.16,
         "credibility_label": "低",
         "credibility_flags": [
           "低可信来源",
-          "公告/稿线分发"
-        ]
-      },
-      {
-        "title": "Athabasca Oil Corporation Announces Shareholder Approval of the Proposed Arrangement with Cenovus",
-        "source": "Polygon/GlobeNewswire Inc.",
-        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411482/0/en/athabasca-oil-corporation-announces-shareholder-approval-of-the-proposed-arrangement-with-cenovus.html",
-        "credibility_score": 0.2,
-        "credibility_label": "低",
-        "credibility_flags": [
-          "低可信来源",
-          "公告/稿线分发"
+          "传闻/未证实措辞"
         ]
       }
     ],
@@ -218,8 +196,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:40:01",
-      "oldest_published_at": "2026-11-27T15:54:15",
+      "latest_published_at": "2026-11-28T18:01:05",
+      "oldest_published_at": "2026-11-27T21:55:53",
       "ok": true,
       "error": ""
     },
@@ -233,12 +211,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 5,
-      "skipped_old": 3,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T10:10:36",
-      "oldest_published_at": "2026-11-26T23:08:12",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -256,8 +234,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:41:12",
-      "oldest_published_at": "2026-11-27T10:00:10",
+      "latest_published_at": "2026-11-28T20:20:41",
+      "oldest_published_at": "2026-11-28T05:01:10",
       "ok": true,
       "error": ""
     },
@@ -271,12 +249,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 8,
-      "skipped_old": 0,
+      "returned_articles": 4,
+      "skipped_old": 4,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:58:04",
-      "oldest_published_at": "2026-11-27T10:02:08",
+      "latest_published_at": "2026-11-28T20:25:09",
+      "oldest_published_at": "2026-11-28T00:46:42",
       "ok": true,
       "error": ""
     },
@@ -290,12 +268,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 4,
-      "skipped_old": 4,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T11:00:20",
-      "oldest_published_at": "2026-11-27T02:45:41",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -309,12 +287,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 7,
-      "skipped_old": 1,
+      "returned_articles": 5,
+      "skipped_old": 3,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:24:06",
-      "oldest_published_at": "2026-11-27T03:30:23",
+      "latest_published_at": "2026-11-28T14:06:43",
+      "oldest_published_at": "2026-11-28T06:00:01",
       "ok": true,
       "error": ""
     },
@@ -332,8 +310,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:20:32",
-      "oldest_published_at": "2026-11-27T11:00:01",
+      "latest_published_at": "2026-11-28T14:34:57",
+      "oldest_published_at": "2026-11-28T06:00:01",
       "ok": true,
       "error": ""
     },
@@ -347,12 +325,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 7,
-      "skipped_old": 1,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:46:20",
-      "oldest_published_at": "2026-11-27T10:13:44",
+      "latest_published_at": "2026-11-28T14:00:01",
+      "oldest_published_at": "2026-11-28T14:00:01",
       "ok": true,
       "error": ""
     },
@@ -370,8 +348,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:16:00",
-      "oldest_published_at": "2026-11-27T15:30:00",
+      "latest_published_at": "2026-11-28T18:15:00",
+      "oldest_published_at": "2026-11-28T13:30:00",
       "ok": true,
       "error": ""
     },
@@ -427,8 +405,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:08:09",
-      "oldest_published_at": "2026-11-27T16:44:31",
+      "latest_published_at": "2026-11-28T19:01:25",
+      "oldest_published_at": "2026-11-28T05:00:41",
       "ok": true,
       "error": ""
     },
@@ -442,12 +420,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 8,
-      "skipped_old": 0,
+      "returned_articles": 5,
+      "skipped_old": 3,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:08:09",
-      "oldest_published_at": "2026-11-27T10:21:13",
+      "latest_published_at": "2026-11-28T17:00:05",
+      "oldest_published_at": "2026-11-28T01:01:26",
       "ok": true,
       "error": ""
     },
@@ -465,8 +443,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:11:27",
-      "oldest_published_at": "2026-11-27T19:53:25",
+      "latest_published_at": "2026-11-28T19:17:10",
+      "oldest_published_at": "2026-11-28T17:00:58",
       "ok": true,
       "error": ""
     },
@@ -499,12 +477,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:15:00",
-      "oldest_published_at": "2026-11-27T15:17:00",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -522,8 +500,8 @@
       "skipped_old": 5,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:24:10",
-      "oldest_published_at": "2026-11-27T06:00:56",
+      "latest_published_at": "2026-11-28T18:44:41",
+      "oldest_published_at": "2026-11-28T13:22:10",
       "ok": true,
       "error": ""
     },
@@ -537,12 +515,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T14:00:12",
-      "oldest_published_at": "2026-11-27T10:00:02",
+      "latest_published_at": "2026-11-28T05:00:30",
+      "oldest_published_at": "2026-11-28T05:00:30",
       "ok": true,
       "error": ""
     },
@@ -651,12 +629,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T14:00:00",
-      "oldest_published_at": "2026-11-27T09:00:00",
+      "latest_published_at": "2026-11-28T08:00:00",
+      "oldest_published_at": "2026-11-28T08:00:00",
       "ok": true,
       "error": ""
     },
@@ -753,7 +731,7 @@
       "latest_published_at": null,
       "oldest_published_at": null,
       "ok": true,
-      "error": "<unknown>:28:65: mismatched tag"
+      "error": "<urlopen error [Errno 110] Connection timed out>"
     },
     {
       "name": "Shanghai Stock Exchange News",
@@ -899,12 +877,12 @@
       "key_configured": null,
       "raw_entries": 78,
       "returned_articles": 4,
-      "skipped_old": 10,
+      "skipped_old": 11,
       "skipped_undated": 0,
       "skipped_invalid": 63,
-      "skipped_future": 1,
-      "latest_published_at": "2026-11-27T21:50:45",
-      "oldest_published_at": "2026-11-26T23:59:00",
+      "skipped_future": 0,
+      "latest_published_at": "2026-11-28T20:47:27",
+      "oldest_published_at": "2026-11-27T23:59:00",
       "ok": true,
       "error": ""
     },
@@ -938,13 +916,13 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 29,
-      "returned_articles": 1,
-      "skipped_old": 24,
+      "returned_articles": 0,
+      "skipped_old": 25,
       "skipped_undated": 0,
       "skipped_invalid": 4,
       "skipped_future": 0,
-      "latest_published_at": "2026-11-26T23:59:00",
-      "oldest_published_at": "2026-11-26T23:59:00",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -998,13 +976,13 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 321,
-      "returned_articles": 1,
-      "skipped_old": 34,
+      "returned_articles": 0,
+      "skipped_old": 35,
       "skipped_undated": 0,
       "skipped_invalid": 286,
       "skipped_future": 0,
-      "latest_published_at": "2026-11-26T23:59:00",
-      "oldest_published_at": "2026-11-26T23:59:00",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -1097,13 +1075,13 @@
       "official": false,
       "enabled": true,
       "key_configured": true,
-      "raw_entries": 3,
-      "returned_articles": 3,
+      "raw_entries": 12,
+      "returned_articles": 12,
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-26T21:51:39",
-      "oldest_published_at": "2026-11-26T21:51:08",
+      "latest_published_at": "2026-11-27T21:06:20",
+      "oldest_published_at": "2026-11-27T21:02:25",
       "ok": true,
       "error": ""
     },
@@ -1116,13 +1094,13 @@
       "official": false,
       "enabled": true,
       "key_configured": true,
-      "raw_entries": 216,
+      "raw_entries": 217,
       "returned_articles": 12,
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:15:29",
-      "oldest_published_at": "2026-11-27T16:43:46",
+      "latest_published_at": "2026-11-28T19:06:11",
+      "oldest_published_at": "2026-11-28T14:00:00",
       "ok": true,
       "error": ""
     },
@@ -1159,8 +1137,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:00:02",
-      "oldest_published_at": "2026-11-27T19:46:35",
+      "latest_published_at": "2026-11-28T20:52:48",
+      "oldest_published_at": "2026-11-28T19:40:02",
       "ok": true,
       "error": ""
     },
@@ -1178,8 +1156,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:27:47",
-      "oldest_published_at": "2026-11-27T21:22:33",
+      "latest_published_at": "2026-11-28T20:57:05",
+      "oldest_published_at": "2026-11-28T20:57:05",
       "ok": true,
       "error": ""
     }
@@ -1256,8 +1234,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:40:01",
-      "oldest_published_at": "2026-11-27T15:54:15",
+      "latest_published_at": "2026-11-28T18:01:05",
+      "oldest_published_at": "2026-11-27T21:55:53",
       "ok": true,
       "error": ""
     },
@@ -1271,12 +1249,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 5,
-      "skipped_old": 3,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T10:10:36",
-      "oldest_published_at": "2026-11-26T23:08:12",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -1294,8 +1272,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:41:12",
-      "oldest_published_at": "2026-11-27T10:00:10",
+      "latest_published_at": "2026-11-28T20:20:41",
+      "oldest_published_at": "2026-11-28T05:01:10",
       "ok": true,
       "error": ""
     },
@@ -1309,12 +1287,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 8,
-      "skipped_old": 0,
+      "returned_articles": 4,
+      "skipped_old": 4,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:58:04",
-      "oldest_published_at": "2026-11-27T10:02:08",
+      "latest_published_at": "2026-11-28T20:25:09",
+      "oldest_published_at": "2026-11-28T00:46:42",
       "ok": true,
       "error": ""
     },
@@ -1328,12 +1306,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 4,
-      "skipped_old": 4,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T11:00:20",
-      "oldest_published_at": "2026-11-27T02:45:41",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -1347,12 +1325,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 7,
-      "skipped_old": 1,
+      "returned_articles": 5,
+      "skipped_old": 3,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:24:06",
-      "oldest_published_at": "2026-11-27T03:30:23",
+      "latest_published_at": "2026-11-28T14:06:43",
+      "oldest_published_at": "2026-11-28T06:00:01",
       "ok": true,
       "error": ""
     },
@@ -1370,8 +1348,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:20:32",
-      "oldest_published_at": "2026-11-27T11:00:01",
+      "latest_published_at": "2026-11-28T14:34:57",
+      "oldest_published_at": "2026-11-28T06:00:01",
       "ok": true,
       "error": ""
     },
@@ -1385,12 +1363,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 7,
-      "skipped_old": 1,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T18:46:20",
-      "oldest_published_at": "2026-11-27T10:13:44",
+      "latest_published_at": "2026-11-28T14:00:01",
+      "oldest_published_at": "2026-11-28T14:00:01",
       "ok": true,
       "error": ""
     },
@@ -1408,8 +1386,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:16:00",
-      "oldest_published_at": "2026-11-27T15:30:00",
+      "latest_published_at": "2026-11-28T18:15:00",
+      "oldest_published_at": "2026-11-28T13:30:00",
       "ok": true,
       "error": ""
     },
@@ -1465,8 +1443,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:08:09",
-      "oldest_published_at": "2026-11-27T16:44:31",
+      "latest_published_at": "2026-11-28T19:01:25",
+      "oldest_published_at": "2026-11-28T05:00:41",
       "ok": true,
       "error": ""
     },
@@ -1480,12 +1458,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 8,
-      "skipped_old": 0,
+      "returned_articles": 5,
+      "skipped_old": 3,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:08:09",
-      "oldest_published_at": "2026-11-27T10:21:13",
+      "latest_published_at": "2026-11-28T17:00:05",
+      "oldest_published_at": "2026-11-28T01:01:26",
       "ok": true,
       "error": ""
     },
@@ -1503,8 +1481,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:11:27",
-      "oldest_published_at": "2026-11-27T19:53:25",
+      "latest_published_at": "2026-11-28T19:17:10",
+      "oldest_published_at": "2026-11-28T17:00:58",
       "ok": true,
       "error": ""
     },
@@ -1537,12 +1515,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 0,
+      "skipped_old": 8,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T20:15:00",
-      "oldest_published_at": "2026-11-27T15:17:00",
+      "latest_published_at": null,
+      "oldest_published_at": null,
       "ok": true,
       "error": ""
     },
@@ -1560,8 +1538,8 @@
       "skipped_old": 5,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:24:10",
-      "oldest_published_at": "2026-11-27T06:00:56",
+      "latest_published_at": "2026-11-28T18:44:41",
+      "oldest_published_at": "2026-11-28T13:22:10",
       "ok": true,
       "error": ""
     },
@@ -1575,12 +1553,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T14:00:12",
-      "oldest_published_at": "2026-11-27T10:00:02",
+      "latest_published_at": "2026-11-28T05:00:30",
+      "oldest_published_at": "2026-11-28T05:00:30",
       "ok": true,
       "error": ""
     },
@@ -1689,12 +1667,12 @@
       "enabled": true,
       "key_configured": null,
       "raw_entries": 8,
-      "returned_articles": 2,
-      "skipped_old": 6,
+      "returned_articles": 1,
+      "skipped_old": 7,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T14:00:00",
-      "oldest_published_at": "2026-11-27T09:00:00",
+      "latest_published_at": "2026-11-28T08:00:00",
+      "oldest_published_at": "2026-11-28T08:00:00",
       "ok": true,
       "error": ""
     },
@@ -1791,7 +1769,7 @@
       "latest_published_at": null,
       "oldest_published_at": null,
       "ok": true,
-      "error": "<unknown>:28:65: mismatched tag"
+      "error": "<urlopen error [Errno 110] Connection timed out>"
     },
     {
       "name": "Shanghai Stock Exchange News",
@@ -1937,13 +1915,13 @@
       "official": false,
       "enabled": true,
       "key_configured": true,
-      "raw_entries": 3,
-      "returned_articles": 3,
+      "raw_entries": 12,
+      "returned_articles": 12,
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-26T21:51:39",
-      "oldest_published_at": "2026-11-26T21:51:08",
+      "latest_published_at": "2026-11-27T21:06:20",
+      "oldest_published_at": "2026-11-27T21:02:25",
       "ok": true,
       "error": ""
     },
@@ -1956,13 +1934,13 @@
       "official": false,
       "enabled": true,
       "key_configured": true,
-      "raw_entries": 216,
+      "raw_entries": 217,
       "returned_articles": 12,
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:15:29",
-      "oldest_published_at": "2026-11-27T16:43:46",
+      "latest_published_at": "2026-11-28T19:06:11",
+      "oldest_published_at": "2026-11-28T14:00:00",
       "ok": true,
       "error": ""
     },
@@ -1999,8 +1977,8 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:00:02",
-      "oldest_published_at": "2026-11-27T19:46:35",
+      "latest_published_at": "2026-11-28T20:52:48",
+      "oldest_published_at": "2026-11-28T19:40:02",
       "ok": true,
       "error": ""
     },
@@ -2018,15 +1996,15 @@
       "skipped_old": 0,
       "skipped_undated": 0,
       "skipped_invalid": 0,
-      "latest_published_at": "2026-11-27T21:27:47",
-      "oldest_published_at": "2026-11-27T21:22:33",
+      "latest_published_at": "2026-11-28T20:57:05",
+      "oldest_published_at": "2026-11-28T20:57:05",
       "ok": true,
       "error": ""
     }
   ],
   "market_snapshot": {
     "provider": "Yahoo Finance chart API",
-    "captured_at_utc": "2026-11-27T21:51:49",
+    "captured_at_utc": "2026-11-28T21:06:34",
     "items": [
       {
         "symbol": "CL=F",
@@ -2072,14 +2050,14 @@
       },
       {
         "symbol": "DX-Y.NYB",
-        "price": 104.014,
+        "price": 104.035,
         "previous_close": 103.66999816894531,
-        "change": 0.344,
-        "change_pct": 0.332,
-        "movement": "震荡",
+        "change": 0.365,
+        "change_pct": 0.352,
+        "movement": "上涨",
         "currency": "USD",
         "exchange": "NYB",
-        "market_time_utc": "2026-11-27T21:41:45+00:00",
+        "market_time_utc": "2026-11-27T21:59:59+00:00",
         "provider": "Yahoo Finance chart API",
         "name": "美元指数",
         "group": "fx"
@@ -2142,14 +2120,14 @@
       },
       {
         "symbol": "CNH=X",
-        "price": 6.6539,
+        "price": 6.6542,
         "previous_close": 6.6587,
-        "change": -0.0048,
-        "change_pct": -0.072,
+        "change": -0.0045,
+        "change_pct": -0.068,
         "movement": "震荡",
         "currency": "CNH",
         "exchange": "CCY",
-        "market_time_utc": "2026-11-27T21:51:46+00:00",
+        "market_time_utc": "2026-11-27T21:59:29+00:00",
         "provider": "Yahoo Finance chart API",
         "name": "离岸人民币",
         "group": "fx"
@@ -2164,10 +2142,10 @@
   },
   "strategic_lens": {
     "enabled": true,
-    "match_count": 2,
+    "match_count": 4,
     "summary_lines": [
-      "今天识别到 2 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。",
-      "最先看：半导体供应链｜这条新闻卡住的是技术、设备、材料还是客户需求？",
+      "今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。",
+      "最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？",
       "固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。",
       "中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。"
     ],
@@ -2180,48 +2158,82 @@
     ],
     "rows": [
       {
-        "cluster_id": "climatetalks",
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "theme_key": "semiconductor_supply",
-        "theme_label": "半导体供应链",
-        "score": 3,
-        "question": "这条新闻卡住的是技术、设备、材料还是客户需求？",
-        "constraint": "半导体新闻要拆成设备、材料、制造、封测和终端需求，不能一概归为科技利好。",
-        "game_read": "真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。",
-        "confirm": "确认订单、CapEx、库存、出口许可、核心设备交付和相关指数走势。",
-        "portfolio_note": "对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。",
-        "price_check": "价格确认看：美元指数 +0.33% 震荡；美国10Y国债收益率 +1.81% 上涨；VIX -11.16% 下跌；标普500期货 +1.56% 上涨。",
-        "direction": "偏利多",
+        "cluster_id": "usdeniesiran",
+        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "theme_key": "energy_chokepoint",
+        "theme_label": "能源/通道约束",
+        "score": 4,
+        "question": "这件事改变的是供给、运输通道还是风险溢价？",
+        "constraint": "先看油气和航运价格是否确认，再看电力、煤炭、化工、航空和通胀链条。",
+        "game_read": "能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。",
+        "confirm": "确认WTI/Brent、天然气、运价、库存、OPEC口径和通胀预期是否同向。",
+        "portfolio_note": "对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。",
+        "price_check": "价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。",
+        "direction": "分化",
         "certainty": "低",
         "credibility_label": "中",
         "confirmed_source_count": 1
       },
       {
-        "cluster_id": "event",
-        "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "theme_key": "sanctions_currency",
-        "theme_label": "制裁/关税/结算",
-        "score": 3,
-        "question": "规则改变后，谁的交易成本上升？",
-        "constraint": "制裁和关税本质是改变交易规则，要看替代供应、结算路径和成本转嫁能力。",
-        "game_read": "这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。",
-        "confirm": "确认官方文件、生效日期、豁免条款、汇率、美元指数和相关商品价格。",
-        "portfolio_note": "先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。",
-        "price_check": "价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.33% 震荡。",
-        "direction": "中性",
-        "certainty": "高",
-        "credibility_label": "高",
+        "cluster_id": "theiranwarco",
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "theme_key": "energy_chokepoint",
+        "theme_label": "能源/通道约束",
+        "score": 4,
+        "question": "这件事改变的是供给、运输通道还是风险溢价？",
+        "constraint": "先看油气和航运价格是否确认，再看电力、煤炭、化工、航空和通胀链条。",
+        "game_read": "能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。",
+        "confirm": "确认WTI/Brent、天然气、运价、库存、OPEC口径和通胀预期是否同向。",
+        "portfolio_note": "对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。",
+        "price_check": "价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。",
+        "direction": "分化",
+        "certainty": "低",
+        "credibility_label": "中",
         "confirmed_source_count": 1
+      },
+      {
+        "cluster_id": "dozensreport",
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "theme_key": "shipping_chokepoint",
+        "theme_label": "航运/港口通道",
+        "score": 3,
+        "question": "通道成本会不会变成全产业链成本？",
+        "constraint": "航运新闻要先分清是油运、集运、干散还是港口拥堵，不同资产反应不一样。",
+        "game_read": "通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。",
+        "confirm": "确认运价指数、绕航时间、保险费、港口吞吐和能源价格是否同向。",
+        "portfolio_note": "作为能源/航运链观察，不直接推导到新能源或科技仓位。",
+        "price_check": "价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。",
+        "direction": "中性",
+        "certainty": "中",
+        "credibility_label": "高",
+        "confirmed_source_count": 2
+      },
+      {
+        "cluster_id": "costaricabar",
+        "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+        "theme_key": "shipping_chokepoint",
+        "theme_label": "航运/港口通道",
+        "score": 3,
+        "question": "通道成本会不会变成全产业链成本？",
+        "constraint": "航运新闻要先分清是油运、集运、干散还是港口拥堵，不同资产反应不一样。",
+        "game_read": "通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。",
+        "confirm": "确认运价指数、绕航时间、保险费、港口吞吐和能源价格是否同向。",
+        "portfolio_note": "作为能源/航运链观察，不直接推导到新能源或科技仓位。",
+        "price_check": "价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。",
+        "direction": "中性",
+        "certainty": "中",
+        "credibility_label": "高",
+        "confirmed_source_count": 2
       }
     ],
     "disclaimer": "资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。"
   },
   "prediction_lens": {
     "enabled": true,
-    "card_count": 2,
+    "card_count": 1,
     "summary_lines": [
-      "今天生成 2 张发酵预警卡，只提示可能的主线和验证条件。",
-      "最先盯：绿电算力：风电相对光伏｜2-8周｜置信度 中。",
+      "今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。",
+      "最先盯：汇率+反内卷：涨价权｜1-3个月｜置信度 低。",
       "预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。"
     ],
     "framework_lines": [
@@ -2233,26 +2245,8 @@
     ],
     "cards": [
       {
-        "cluster_id": "climatetalks",
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "rule_key": "green_compute_wind",
-        "label": "绿电算力：风电相对光伏",
-        "score": 4,
-        "confidence": "中",
-        "window": "2-8周",
-        "prediction": "如果算力中心新增负荷继续绑定高比例绿电，风电、电网和储能可能比单纯光伏更先反应。",
-        "why": "算力负荷需要稳定电力，风电在部分北方/西北场景具备夜间出力优势；真正的约束是电源、并网、负荷和储能能否闭环。",
-        "verify": "看数据中心审批/投产、绿电PPA、风电利用小时、电网设备订单、储能配置和风电相对光伏的价格强弱。",
-        "invalidate": "如果新增算力项目放缓、并网/消纳受限，或光伏+储能成本明显胜出，这条线降级。",
-        "discipline": "只做左侧预警；等项目、订单和相对强弱确认，不因为“绿电”二字直接追高。",
-        "market_check": "价格验证：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美国10Y国债收益率 +1.81% 上涨；标普500期货 +1.56% 上涨。",
-        "direction": "偏利多",
-        "credibility_label": "中",
-        "confirmed_source_count": 1
-      },
-      {
-        "cluster_id": "event",
-        "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
+        "cluster_id": "theiranwarco",
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
         "rule_key": "currency_anti_involution_pricing",
         "label": "汇率+反内卷：涨价权",
         "score": 3,
@@ -2263,9 +2257,9 @@
         "verify": "看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。",
         "invalidate": "如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。",
         "discipline": "优先找行业级利润修复证据，不把汇率单因子当买入理由。",
-        "market_check": "价格验证：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.33% 震荡。",
-        "direction": "中性",
-        "credibility_label": "高",
+        "market_check": "价格验证：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。",
+        "direction": "分化",
+        "credibility_label": "中",
         "confirmed_source_count": 1
       }
     ],
@@ -2290,14 +2284,14 @@
     ],
     "rows": [
       {
-        "key": "ai_capex_pressure",
-        "name": "AI资本开支压力",
-        "evidence": "新闻命中：data center",
-        "read": "AI方向可以长期成立，但高估值叠加现金流压力时，好资产也可能先打折。",
-        "fact": "新闻命中：data center",
-        "inference": "AI方向可以长期成立，但高估值叠加现金流压力时，好资产也可能先打折。",
-        "verify": "看云厂商资本开支、自由现金流、信用利差和纳指是否一起承压。",
-        "invalidate": "业绩和现金流继续兑现，纳指相对强势，信用利差没有扩大。",
+        "key": "energy_shock",
+        "name": "能源/通道冲击",
+        "evidence": "新闻命中：oil / hormuz",
+        "read": "油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。",
+        "fact": "新闻命中：oil / hormuz",
+        "inference": "油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。",
+        "verify": "看Brent/WTI、库存、航运通道和美元指数是否继续共振。",
+        "invalidate": "油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。",
         "score": 2
       }
     ],
@@ -2379,8 +2373,24 @@
   },
   "signal_validation": {
     "version": 1,
-    "updated_at_utc": "2026-11-27T21:50:45",
+    "updated_at_utc": "2026-11-28T20:47:27",
     "signals": [
+      {
+        "id": "20261128204727-industry_radar-wind_power_aidc-560390",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "source": "industry_radar",
+        "theme": "风电/算力绿电",
+        "theme_key": "wind_power_aidc",
+        "priority": "今日关注",
+        "score": 3.0,
+        "code": "560390",
+        "name": "电网设备ETF易方达",
+        "start_price": 0.688,
+        "benchmark_code": "510300",
+        "benchmark_name": "沪深300ETF",
+        "benchmark_start_price": null,
+        "observations": {}
+      },
       {
         "id": "20261127215045-candidate_pool-ai_power_base-561560",
         "created_at_utc": "2026-11-27T21:50:45",
@@ -7563,7 +7573,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.31,
+            "return_pct": -7.941,
+            "hit": false,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-candidate_pool-dividend_lowvol-512890",
@@ -7579,7 +7599,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.247,
+            "return_pct": 0.89,
+            "hit": true,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-candidate_pool-dividend_lowvol-515100",
@@ -7595,7 +7625,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.465,
+            "return_pct": 1.807,
+            "hit": true,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-candidate_pool-hk_tech-513010",
@@ -7611,7 +7651,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 0.469,
+            "return_pct": -3.099,
+            "hit": false,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-candidate_pool-hk_tech-513180",
@@ -7627,7 +7677,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 0.454,
+            "return_pct": -3.404,
+            "hit": false,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-industry_radar-dividend_defense-512890",
@@ -7643,7 +7703,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.247,
+            "return_pct": 0.89,
+            "hit": true,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-industry_radar-dividend_defense-515100",
@@ -7659,7 +7729,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.465,
+            "return_pct": 1.807,
+            "hit": true,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-industry_radar-resource_metals-512400",
@@ -7675,7 +7755,17 @@
         "benchmark_code": "510300",
         "benchmark_name": "沪深300ETF",
         "benchmark_start_price": 4.111,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 1.31,
+            "return_pct": -7.941,
+            "hit": false,
+            "benchmark_code": "510300",
+            "benchmark_name": "沪深300ETF"
+          }
+        }
       },
       {
         "id": "20261029185008-industry_radar-new_energy_cycle-159915",
@@ -7691,7 +7781,21 @@
         "benchmark_code": "159915",
         "benchmark_name": "创业板ETF",
         "benchmark_start_price": 2.535,
-        "observations": {}
+        "observations": {
+          "t30": {
+            "observed_at_utc": "2026-11-28T20:47:27",
+            "elapsed_days": 30.08,
+            "price": 2.471,
+            "return_pct": -2.525,
+            "hit": false,
+            "benchmark_code": "159915",
+            "benchmark_name": "创业板ETF",
+            "benchmark_price": 2.471,
+            "benchmark_return_pct": -2.525,
+            "relative_return_pct": 0.0,
+            "relative_hit": false
+          }
+        }
       },
       {
         "id": "20261027183517-candidate_pool-ai_power_base-561560",
@@ -12702,36 +12806,6 @@
             "relative_hit": false
           }
         }
-      },
-      {
-        "id": "20261013194655-industry_radar-wind_power_aidc-560390",
-        "created_at_utc": "2026-10-13T19:46:55",
-        "source": "industry_radar",
-        "theme": "风电/算力绿电",
-        "theme_key": "wind_power_aidc",
-        "priority": "今日关注",
-        "score": 3.0,
-        "code": "560390",
-        "name": "电网设备ETF易方达",
-        "start_price": 0.77,
-        "benchmark_code": "510300",
-        "benchmark_name": "沪深300ETF",
-        "benchmark_start_price": 4.114,
-        "observations": {
-          "t30": {
-            "observed_at_utc": "2026-11-12T20:41:12",
-            "elapsed_days": 30.04,
-            "price": 0.718,
-            "return_pct": -6.753,
-            "hit": false,
-            "benchmark_code": "510300",
-            "benchmark_name": "沪深300ETF",
-            "benchmark_price": 4.114,
-            "benchmark_return_pct": 0.0,
-            "relative_return_pct": -6.753,
-            "relative_hit": false
-          }
-        }
       }
     ],
     "rows": [
@@ -12916,63 +12990,18 @@
         "adjustment_basis": "T30"
       },
       {
-        "theme_key": "wind_power_aidc",
-        "theme": "风电/算力绿电",
-        "signals": 26,
-        "t30": {
-          "samples": 10,
-          "hits": 3,
-          "sum_return_pct": -44.898,
-          "relative_samples": 10,
-          "relative_hits": 4,
-          "sum_relative_return_pct": -11.354,
-          "win_rate_pct": 30.0,
-          "avg_return_pct": -4.49,
-          "relative_win_rate_pct": 40.0,
-          "avg_relative_return_pct": -1.135
-        },
-        "t60": {
-          "samples": 0,
-          "hits": 0,
-          "sum_return_pct": 0.0,
-          "relative_samples": 0,
-          "relative_hits": 0,
-          "sum_relative_return_pct": 0.0,
-          "win_rate_pct": null,
-          "avg_return_pct": null,
-          "relative_win_rate_pct": null,
-          "avg_relative_return_pct": null
-        },
-        "t90": {
-          "samples": 0,
-          "hits": 0,
-          "sum_return_pct": 0.0,
-          "relative_samples": 0,
-          "relative_hits": 0,
-          "sum_relative_return_pct": 0.0,
-          "win_rate_pct": null,
-          "avg_return_pct": null,
-          "relative_win_rate_pct": null,
-          "avg_relative_return_pct": null
-        },
-        "verdict": "降权观察",
-        "adjustment": "自动降权",
-        "score_delta": -2,
-        "adjustment_basis": "T30"
-      },
-      {
         "theme_key": "metals_gold",
         "theme": "有色/黄金",
         "signals": 27,
         "t30": {
-          "samples": 9,
+          "samples": 10,
           "hits": 0,
-          "sum_return_pct": -107.46900000000001,
+          "sum_return_pct": -115.41000000000001,
           "relative_samples": 9,
           "relative_hits": 0,
           "sum_relative_return_pct": -73.742,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -11.941,
+          "avg_return_pct": -11.541,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": -8.194
         },
@@ -13010,14 +13039,14 @@
         "theme": "红利低波",
         "signals": 26,
         "t30": {
-          "samples": 8,
-          "hits": 8,
-          "sum_return_pct": 26.508000000000003,
+          "samples": 10,
+          "hits": 10,
+          "sum_return_pct": 29.205000000000002,
           "relative_samples": 8,
           "relative_hits": 8,
           "sum_relative_return_pct": 60.418,
           "win_rate_pct": 100.0,
-          "avg_return_pct": 3.314,
+          "avg_return_pct": 2.921,
           "relative_win_rate_pct": 100.0,
           "avg_relative_return_pct": 7.552
         },
@@ -13055,14 +13084,14 @@
         "theme": "红利低波/防御",
         "signals": 26,
         "t30": {
-          "samples": 8,
-          "hits": 8,
-          "sum_return_pct": 26.508000000000003,
+          "samples": 10,
+          "hits": 10,
+          "sum_return_pct": 29.205000000000002,
           "relative_samples": 8,
           "relative_hits": 8,
           "sum_relative_return_pct": 60.418,
           "win_rate_pct": 100.0,
-          "avg_return_pct": 3.314,
+          "avg_return_pct": 2.921,
           "relative_win_rate_pct": 100.0,
           "avg_relative_return_pct": 7.552
         },
@@ -13096,20 +13125,110 @@
         "adjustment_basis": "T30"
       },
       {
+        "theme_key": "wind_power_aidc",
+        "theme": "风电/算力绿电",
+        "signals": 26,
+        "t30": {
+          "samples": 9,
+          "hits": 3,
+          "sum_return_pct": -38.145,
+          "relative_samples": 9,
+          "relative_hits": 4,
+          "sum_relative_return_pct": -4.600999999999999,
+          "win_rate_pct": 33.3,
+          "avg_return_pct": -4.238,
+          "relative_win_rate_pct": 44.4,
+          "avg_relative_return_pct": -0.511
+        },
+        "t60": {
+          "samples": 0,
+          "hits": 0,
+          "sum_return_pct": 0.0,
+          "relative_samples": 0,
+          "relative_hits": 0,
+          "sum_relative_return_pct": 0.0,
+          "win_rate_pct": null,
+          "avg_return_pct": null,
+          "relative_win_rate_pct": null,
+          "avg_relative_return_pct": null
+        },
+        "t90": {
+          "samples": 0,
+          "hits": 0,
+          "sum_return_pct": 0.0,
+          "relative_samples": 0,
+          "relative_hits": 0,
+          "sum_relative_return_pct": 0.0,
+          "win_rate_pct": null,
+          "avg_return_pct": null,
+          "relative_win_rate_pct": null,
+          "avg_relative_return_pct": null
+        },
+        "verdict": "降权观察",
+        "adjustment": "自动降权",
+        "score_delta": -2,
+        "adjustment_basis": "T30"
+      },
+      {
         "theme_key": "resource_metals",
         "theme": "资源品/关键矿产",
         "signals": 26,
         "t30": {
-          "samples": 8,
+          "samples": 9,
           "hits": 0,
-          "sum_return_pct": -101.492,
+          "sum_return_pct": -109.433,
           "relative_samples": 8,
           "relative_hits": 0,
           "sum_relative_return_pct": -67.765,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -12.687,
+          "avg_return_pct": -12.159,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": -8.471
+        },
+        "t60": {
+          "samples": 0,
+          "hits": 0,
+          "sum_return_pct": 0.0,
+          "relative_samples": 0,
+          "relative_hits": 0,
+          "sum_relative_return_pct": 0.0,
+          "win_rate_pct": null,
+          "avg_return_pct": null,
+          "relative_win_rate_pct": null,
+          "avg_relative_return_pct": null
+        },
+        "t90": {
+          "samples": 0,
+          "hits": 0,
+          "sum_return_pct": 0.0,
+          "relative_samples": 0,
+          "relative_hits": 0,
+          "sum_relative_return_pct": 0.0,
+          "win_rate_pct": null,
+          "avg_return_pct": null,
+          "relative_win_rate_pct": null,
+          "avg_relative_return_pct": null
+        },
+        "verdict": "跑输基准降权",
+        "adjustment": "相对收益降权",
+        "score_delta": -2,
+        "adjustment_basis": "T30"
+      },
+      {
+        "theme_key": "hk_tech",
+        "theme": "港股科技ETF",
+        "signals": 25,
+        "t30": {
+          "samples": 9,
+          "hits": 0,
+          "sum_return_pct": -70.384,
+          "relative_samples": 7,
+          "relative_hits": 0,
+          "sum_relative_return_pct": -39.815000000000005,
+          "win_rate_pct": 0.0,
+          "avg_return_pct": -7.82,
+          "relative_win_rate_pct": 0.0,
+          "avg_relative_return_pct": -5.688
         },
         "t60": {
           "samples": 0,
@@ -13501,51 +13620,6 @@
         "adjustment_basis": "T30"
       },
       {
-        "theme_key": "hk_tech",
-        "theme": "港股科技ETF",
-        "signals": 25,
-        "t30": {
-          "samples": 7,
-          "hits": 0,
-          "sum_return_pct": -63.881,
-          "relative_samples": 7,
-          "relative_hits": 0,
-          "sum_relative_return_pct": -39.815000000000005,
-          "win_rate_pct": 0.0,
-          "avg_return_pct": -9.126,
-          "relative_win_rate_pct": 0.0,
-          "avg_relative_return_pct": -5.688
-        },
-        "t60": {
-          "samples": 0,
-          "hits": 0,
-          "sum_return_pct": 0.0,
-          "relative_samples": 0,
-          "relative_hits": 0,
-          "sum_relative_return_pct": 0.0,
-          "win_rate_pct": null,
-          "avg_return_pct": null,
-          "relative_win_rate_pct": null,
-          "avg_relative_return_pct": null
-        },
-        "t90": {
-          "samples": 0,
-          "hits": 0,
-          "sum_return_pct": 0.0,
-          "relative_samples": 0,
-          "relative_hits": 0,
-          "sum_relative_return_pct": 0.0,
-          "win_rate_pct": null,
-          "avg_return_pct": null,
-          "relative_win_rate_pct": null,
-          "avg_relative_return_pct": null
-        },
-        "verdict": "跑输基准降权",
-        "adjustment": "相对收益降权",
-        "score_delta": -2,
-        "adjustment_basis": "T30"
-      },
-      {
         "theme_key": "ai_infra",
         "theme": "AI基础设施链",
         "signals": 14,
@@ -13640,14 +13714,14 @@
         "theme": "新能源价格周期",
         "signals": 12,
         "t30": {
-          "samples": 4,
+          "samples": 5,
           "hits": 0,
-          "sum_return_pct": -65.683,
-          "relative_samples": 4,
+          "sum_return_pct": -68.208,
+          "relative_samples": 5,
           "relative_hits": 0,
           "sum_relative_return_pct": 0.0,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -16.421,
+          "avg_return_pct": -13.642,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": 0.0
         },
@@ -13688,12 +13762,12 @@
           "theme": "红利低波",
           "signals": 26,
           "basis": "T30",
-          "samples": 8,
+          "samples": 10,
           "win_rate_pct": 100.0,
-          "avg_return_pct": 3.314,
+          "avg_return_pct": 2.921,
           "relative_win_rate_pct": 100.0,
           "avg_relative_return_pct": 7.552,
-          "rank_score": 20.1,
+          "rank_score": 19.707,
           "verdict": "保留加权",
           "action": "优先保留权重"
         },
@@ -13702,12 +13776,12 @@
           "theme": "红利低波/防御",
           "signals": 26,
           "basis": "T30",
-          "samples": 8,
+          "samples": 10,
           "win_rate_pct": 100.0,
-          "avg_return_pct": 3.314,
+          "avg_return_pct": 2.921,
           "relative_win_rate_pct": 100.0,
           "avg_relative_return_pct": 7.552,
-          "rank_score": 20.1,
+          "rank_score": 19.707,
           "verdict": "保留加权",
           "action": "优先保留权重"
         },
@@ -13722,6 +13796,20 @@
           "relative_win_rate_pct": 50.0,
           "avg_relative_return_pct": -0.417,
           "rank_score": 0.348,
+          "verdict": "降权观察",
+          "action": "降权复盘"
+        },
+        {
+          "theme_key": "wind_power_aidc",
+          "theme": "风电/算力绿电",
+          "signals": 26,
+          "basis": "T30",
+          "samples": 9,
+          "win_rate_pct": 33.3,
+          "avg_return_pct": -4.238,
+          "relative_win_rate_pct": 44.4,
+          "avg_relative_return_pct": -0.511,
+          "rank_score": 0.234,
           "verdict": "降权观察",
           "action": "降权复盘"
         },
@@ -13757,20 +13845,6 @@
           "theme_key": "energy_power",
           "theme": "能源电力链",
           "signals": 28,
-          "basis": "T30",
-          "samples": 10,
-          "win_rate_pct": 30.0,
-          "avg_return_pct": -4.49,
-          "relative_win_rate_pct": 40.0,
-          "avg_relative_return_pct": -1.135,
-          "rank_score": -0.785,
-          "verdict": "降权观察",
-          "action": "降权复盘"
-        },
-        {
-          "theme_key": "wind_power_aidc",
-          "theme": "风电/算力绿电",
-          "signals": 26,
           "basis": "T30",
           "samples": 10,
           "win_rate_pct": 30.0,
@@ -13828,13 +13902,27 @@
           "theme": "港股科技ETF",
           "signals": 25,
           "basis": "T30",
-          "samples": 7,
+          "samples": 9,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -9.126,
+          "avg_return_pct": -7.82,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": -5.688,
-          "rank_score": -11.608,
+          "rank_score": -10.302,
           "verdict": "跑输基准降权",
+          "action": "降权复盘"
+        },
+        {
+          "theme_key": "new_energy_cycle",
+          "theme": "新能源价格周期",
+          "signals": 12,
+          "basis": "T30",
+          "samples": 5,
+          "win_rate_pct": 0.0,
+          "avg_return_pct": -13.642,
+          "relative_win_rate_pct": 0.0,
+          "avg_relative_return_pct": 0.0,
+          "rank_score": -12.392,
+          "verdict": "降权观察",
           "action": "降权复盘"
         },
         {
@@ -13936,30 +14024,16 @@
           "action": "降权复盘"
         },
         {
-          "theme_key": "new_energy_cycle",
-          "theme": "新能源价格周期",
-          "signals": 12,
-          "basis": "T30",
-          "samples": 4,
-          "win_rate_pct": 0.0,
-          "avg_return_pct": -16.421,
-          "relative_win_rate_pct": 0.0,
-          "avg_relative_return_pct": 0.0,
-          "rank_score": -15.421,
-          "verdict": "降权观察",
-          "action": "降权复盘"
-        },
-        {
           "theme_key": "metals_gold",
           "theme": "有色/黄金",
           "signals": 27,
           "basis": "T30",
-          "samples": 9,
+          "samples": 10,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -11.941,
+          "avg_return_pct": -11.541,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": -8.194,
-          "rank_score": -16.177,
+          "rank_score": -15.777,
           "verdict": "跑输基准降权",
           "action": "降权复盘"
         },
@@ -13968,19 +14042,19 @@
           "theme": "资源品/关键矿产",
           "signals": 26,
           "basis": "T30",
-          "samples": 8,
+          "samples": 9,
           "win_rate_pct": 0.0,
-          "avg_return_pct": -12.687,
+          "avg_return_pct": -12.159,
           "relative_win_rate_pct": 0.0,
           "avg_relative_return_pct": -8.471,
-          "rank_score": -17.117,
+          "rank_score": -16.589,
           "verdict": "跑输基准降权",
           "action": "降权复盘"
         }
       ],
       "lines": [
-        "- 红利低波：T30 样本 8，胜率 100%，均值 +3.31%，相对基准 +7.55%，动作：优先保留权重。",
-        "- 红利低波/防御：T30 样本 8，胜率 100%，均值 +3.31%，相对基准 +7.55%，动作：优先保留权重。",
+        "- 红利低波：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。",
+        "- 红利低波/防御：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。",
         "- 电网/储能/火电调峰：T30 样本 8，胜率 38%，均值 -4.61%，相对基准 -0.42%，动作：降权复盘。"
       ],
       "best": {
@@ -13988,12 +14062,12 @@
         "theme": "红利低波",
         "signals": 26,
         "basis": "T30",
-        "samples": 8,
+        "samples": 10,
         "win_rate_pct": 100.0,
-        "avg_return_pct": 3.314,
+        "avg_return_pct": 2.921,
         "relative_win_rate_pct": 100.0,
         "avg_relative_return_pct": 7.552,
-        "rank_score": 20.1,
+        "rank_score": 19.707,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -14002,12 +14076,12 @@
         "theme": "资源品/关键矿产",
         "signals": 26,
         "basis": "T30",
-        "samples": 8,
+        "samples": 9,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -12.687,
+        "avg_return_pct": -12.159,
         "relative_win_rate_pct": 0.0,
         "avg_relative_return_pct": -8.471,
-        "rank_score": -17.117,
+        "rank_score": -16.589,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       }
@@ -14224,13 +14298,6 @@
         "score_delta": -2,
         "basis": "T30"
       },
-      "wind_power_aidc": {
-        "theme": "风电/算力绿电",
-        "verdict": "降权观察",
-        "adjustment": "自动降权",
-        "score_delta": -2,
-        "basis": "T30"
-      },
       "metals_gold": {
         "theme": "有色/黄金",
         "verdict": "跑输基准降权",
@@ -14252,8 +14319,22 @@
         "score_delta": 1,
         "basis": "T30"
       },
+      "wind_power_aidc": {
+        "theme": "风电/算力绿电",
+        "verdict": "降权观察",
+        "adjustment": "自动降权",
+        "score_delta": -2,
+        "basis": "T30"
+      },
       "resource_metals": {
         "theme": "资源品/关键矿产",
+        "verdict": "跑输基准降权",
+        "adjustment": "相对收益降权",
+        "score_delta": -2,
+        "basis": "T30"
+      },
+      "hk_tech": {
+        "theme": "港股科技ETF",
         "verdict": "跑输基准降权",
         "adjustment": "相对收益降权",
         "score_delta": -2,
@@ -14315,13 +14396,6 @@
         "score_delta": -2,
         "basis": "T30"
       },
-      "hk_tech": {
-        "theme": "港股科技ETF",
-        "verdict": "跑输基准降权",
-        "adjustment": "相对收益降权",
-        "score_delta": -2,
-        "basis": "T30"
-      },
       "ai_infra": {
         "theme": "AI基础设施链",
         "verdict": "跑输基准降权",
@@ -14345,35 +14419,62 @@
       }
     },
     "lines": [
-      "- 本次新增待验证信号 20 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
+      "- 本次新增待验证信号 1 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
       "- AI电力底座：T+30 10次｜胜率 30%｜均值 -4.49%｜相对基准 -1.14%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
       "- 电力：T+30 10次｜胜率 30%｜均值 -4.49%｜相对基准 -1.14%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
       "- A股宽基/中国宏观：T+30 10次｜胜率 0%｜均值 -4.05%｜相对基准 -0.69%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
       "- 能源电力链：T+30 10次｜胜率 30%｜均值 -4.49%｜相对基准 -1.14%；T+60 样本不足；T+90 样本不足；结论：降权观察。"
     ],
-    "added_count": 20,
+    "added_count": 1,
     "signal_count": 500,
     "note": "这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。",
     "enabled": true
   },
   "tracking_summary": {
-    "generated_at_utc": "2026-11-27T21:50:45",
+    "generated_at_utc": "2026-11-28T20:47:27",
     "lookback_days": 7,
     "tracked_events": [
       {
-        "cluster_id": "hamaschiefsl",
-        "theme": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters ｜ 关键词：son / hamas / israeli / strike",
+        "cluster_id": "dozensreport",
+        "theme": "Dozens killed in Myanmar military strikes on wedding venue and school ｜ 关键词：dozens / school / air / killed",
+        "seen_recently": false,
+        "match_count": 0,
+        "last_seen_utc": null,
+        "recent_titles": [],
+        "recent_direction_bias": null
+      },
+      {
+        "cluster_id": "costaricabar",
+        "theme": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters ｜ 关键词：costa / albanese / rapporteur / barred",
+        "seen_recently": false,
+        "match_count": 0,
+        "last_seen_utc": null,
+        "recent_titles": [],
+        "recent_direction_bias": null
+      },
+      {
+        "cluster_id": "usdeniesiran",
+        "theme": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls ｜ 关键词：struck / tolls / his / forces",
+        "seen_recently": false,
+        "match_count": 0,
+        "last_seen_utc": null,
+        "recent_titles": [],
+        "recent_direction_bias": null
+      },
+      {
+        "cluster_id": "theiranwarco",
+        "theme": "The Iran war could shatter rising expectations of surplus oil supply in coming months ｜ 关键词：war / investors / middle / see",
         "seen_recently": true,
         "match_count": 1,
-        "last_seen_utc": "2026-11-21T19:58:53",
+        "last_seen_utc": "2026-11-24T22:56:23",
         "recent_titles": [
-          "Israeli strike on vehicle in Gaza kills three, Gaza Health Ministry says - Reuters"
+          "investingLive Americas FX news wrap 24 Nov: It’s a Wrap. Chip stocks slide. Anthropic breaks IPO price. USD lower."
         ],
-        "recent_direction_bias": "中性"
+        "recent_direction_bias": "偏利空"
       },
       {
-        "cluster_id": "climatetalks",
-        "theme": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says ｜ 关键词：said / international / agency / forces",
+        "cluster_id": "netanyahuoff",
+        "theme": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid ｜ 关键词：netanyahu / offers / prime / israeli",
         "seen_recently": false,
         "match_count": 0,
         "last_seen_utc": null,
@@ -14381,52 +14482,17 @@
         "recent_direction_bias": null
       },
       {
-        "cluster_id": "2026",
-        "theme": "中国人民银行发布《中国金融稳定报告（2026）》 ｜ 关键词：2026",
+        "cluster_id": "202629",
+        "theme": "中国人民银行公告﹝2026﹞第29号 ｜ 关键词：2026",
         "seen_recently": true,
         "match_count": 4,
-        "last_seen_utc": "2026-11-26T22:09:55",
+        "last_seen_utc": "2026-11-27T21:50:45",
         "recent_titles": [
+          "中国人民银行发布《中国金融稳定报告（2026）》",
           "2026年11月26日国内成品油价格调整",
-          "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智",
-          "沪深北交易所调整融资保证金比例"
+          "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智"
         ],
         "recent_direction_bias": "中性"
-      },
-      {
-        "cluster_id": "event",
-        "theme": "中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "seen_recently": true,
-        "match_count": 3,
-        "last_seen_utc": "2026-11-26T22:09:55",
-        "recent_titles": [
-          "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智",
-          "沪深北交易所调整融资保证金比例",
-          "中国人民银行召开党的二十届五中全会精神宣讲报告会"
-        ],
-        "recent_direction_bias": "中性"
-      },
-      {
-        "cluster_id": "event",
-        "theme": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "seen_recently": true,
-        "match_count": 3,
-        "last_seen_utc": "2026-11-26T22:09:55",
-        "recent_titles": [
-          "中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智",
-          "沪深北交易所调整融资保证金比例",
-          "中国人民银行召开党的二十届五中全会精神宣讲报告会"
-        ],
-        "recent_direction_bias": "中性"
-      },
-      {
-        "cluster_id": "budgetairlin",
-        "theme": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding ｜ 关键词：europe / filed / failed / airline",
-        "seen_recently": false,
-        "match_count": 0,
-        "last_seen_utc": null,
-        "recent_titles": [],
-        "recent_direction_bias": null
       }
     ]
   },
@@ -14570,10 +14636,10 @@
       "enabled": true,
       "summary_lines": [
         "行业雷达共 28 条：持仓相关 3，长期主线 3，重点观察 17，事件触发 3，降噪 2。",
-        "今天优先看：A股宽基/中国宏观、AI基础设施链、AI电力底座/算电协同。",
+        "今天优先看：A股宽基/中国宏观、AI基础设施链、黄金/实际利率。",
         "长期主线默认每日报警、每周决策；首次只允许小底仓，连续确认后才升级。",
         "可买池不随行业雷达自动扩张；雷达只决定看什么，不直接决定买什么。",
-        "连续确认：A股宽基/中国宏观连续4次、AI基础设施链连续4次、AI电力底座/算电协同连续4次；进入周报复核，仍不自动交易。",
+        "连续确认：A股宽基/中国宏观连续5次、AI基础设施链连续5次、AI电力底座/算电协同连续5次；进入周报复核，仍不自动交易。",
         "价格确认：连续命中但价格未确认的行业：A股宽基/中国宏观、AI基础设施链、AI电力底座/算电协同；继续观察。"
       ],
       "layer_counts": {
@@ -14594,7 +14660,7 @@
             "china_macro"
           ],
           "status": "降权观察",
-          "score": 12,
+          "score": 10,
           "score_card": {
             "policy": 2,
             "supply": 0,
@@ -14635,20 +14701,19 @@
             "上证指数ETF富国(510210)"
           ],
           "candidate_links": [],
-          "binding_summary": "已持有：沪深300ETF易方达(510310)、上证指数ETF富国(510210)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "已持有：沪深300ETF易方达(510310)、上证指数ETF富国(510210)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "持仓复核",
           "coverage_note": "已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。",
           "hits": [
             "china",
-            "中国",
-            "人民币"
+            "中国"
           ],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 26,
-            "relative_strength_pct": 0.345,
+            "relative_strength_pct": 0.0,
             "relative_strength_status": "中性",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -14659,7 +14724,7 @@
               "资金拥挤偏高，先降级观察"
             ],
             "text": "确认 26/100｜相对中性｜成交放量｜高位追涨｜拥挤高",
-            "code": "510310"
+            "code": "510210"
           },
           "price_confirmation_status": "价格未确认",
           "base_position_gate": "继续观察",
@@ -14687,18 +14752,18 @@
             "semiconductor"
           ],
           "status": "降权观察",
-          "score": 8,
+          "score": 6,
           "score_card": {
             "policy": 2,
             "supply": 2,
             "price": 0,
-            "news": 4,
+            "news": 2,
             "hit_rate": 0,
-            "total": 8,
+            "total": 6,
             "label": "积累",
             "hit_rate_note": "相对收益降权"
           },
-          "score_card_text": "8分/积累；政2 供2 价0 闻4 命0",
+          "score_card_text": "6分/积累；政2 供2 价0 闻2 命0",
           "why": "和现有AI/成长仓高度相关，是每天必须看的主线。",
           "horizon": "",
           "facts": {
@@ -14732,19 +14797,18 @@
             "半导体ETF(512480)",
             "科创芯片ETF(588200)"
           ],
-          "binding_summary": "已持有：天弘中证人工智能主题指数C(011840)、科创人工智能ETF银华(588930)；候选：半导体ETF(512480)、科创芯片ETF(588200)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "已持有：天弘中证人工智能主题指数C(011840)、科创人工智能ETF银华(588930)；候选：半导体ETF(512480)、科创芯片ETF(588200)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "持仓复核",
           "coverage_note": "已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。",
           "hits": [
-            "ai",
-            "data center"
+            "ai"
           ],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -14784,18 +14848,18 @@
             "gold"
           ],
           "status": "降权观察",
-          "score": 3,
+          "score": 6,
           "score_card": {
             "policy": 0,
             "supply": 0,
-            "price": 0,
-            "news": 0,
+            "price": 1,
+            "news": 2,
             "hit_rate": 0,
-            "total": 0,
+            "total": 3,
             "label": "积累",
             "hit_rate_note": "自动降权"
           },
-          "score_card_text": "0分/积累；政0 供0 价0 闻0 命0",
+          "score_card_text": "3分/积累；政0 供0 价1 闻2 命0",
           "why": "黄金是组合保险仓，不是收益主攻仓。",
           "horizon": "",
           "facts": {
@@ -14823,16 +14887,16 @@
             "华安黄金ETF联接A(000216)"
           ],
           "candidate_links": [],
-          "binding_summary": "已持有：华安黄金ETF联接A(000216)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；价格闸门：价格未确认，继续观察",
+          "binding_summary": "已持有：华安黄金ETF联接A(000216)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续1次：首次命中；价格闸门：价格未确认，继续观察",
           "coverage_status": "持仓复核",
           "coverage_note": "已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。",
           "hits": [],
-          "hit_streak": 0,
-          "streak_status": "未命中",
-          "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
+          "hit_streak": 1,
+          "streak_status": "首次命中",
+          "streak_note": "首次命中只记录观察，不扩可买池。",
           "price_confirmation": {
             "score": 29,
-            "relative_strength_pct": -2.315,
+            "relative_strength_pct": -1.97,
             "relative_strength_status": "弱",
             "volume_confirmation": "放量",
             "pullback_position": "偏热",
@@ -14859,7 +14923,7 @@
             "score_delta": -2,
             "basis": "T30"
           },
-          "status_before_validation": "每日必看"
+          "status_before_validation": "今日关注"
         },
         {
           "id": "ai_power_base",
@@ -14920,16 +14984,16 @@
             "电力ETF(561560)",
             "电网设备ETF易方达(560390)"
           ],
-          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 35,
-            "relative_strength_pct": 1.505,
+            "relative_strength_pct": 1.85,
             "relative_strength_status": "强",
             "volume_confirmation": "正常",
             "pullback_position": "高位追涨",
@@ -15007,16 +15071,16 @@
             "电力ETF(561560)",
             "电网设备ETF易方达(560390)"
           ],
-          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 35,
-            "relative_strength_pct": 1.505,
+            "relative_strength_pct": 1.85,
             "relative_strength_status": "强",
             "volume_confirmation": "正常",
             "pullback_position": "高位追涨",
@@ -15087,16 +15151,16 @@
             "电力ETF(561560)",
             "电网设备ETF易方达(560390)"
           ],
-          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "候选：电力ETF(561560)、电网设备ETF易方达(560390)；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 35,
-            "relative_strength_pct": 1.505,
+            "relative_strength_pct": 1.85,
             "relative_strength_status": "强",
             "volume_confirmation": "正常",
             "pullback_position": "高位追涨",
@@ -15116,6 +15180,95 @@
             "561560",
             "560390"
           ]
+        },
+        {
+          "id": "energy_power",
+          "name": "能源电力链",
+          "layer": "watch",
+          "layer_label": "二级：重点观察",
+          "theme_keys": [
+            "energy"
+          ],
+          "status": "降权观察",
+          "score": 9,
+          "score_card": {
+            "policy": 2,
+            "supply": 2,
+            "price": 1,
+            "news": 5,
+            "hit_rate": 0,
+            "total": 10,
+            "label": "积累",
+            "hit_rate_note": "自动降权"
+          },
+          "score_card_text": "10分/积累；政2 供2 价1 闻5 命0",
+          "why": "能源冲击通常先影响电力、煤炭、航运、通胀和防御资产。",
+          "horizon": "",
+          "facts": {
+            "逻辑": "能源电力链看油气煤价格、绿电消纳、算力用电和电网投资，风光不能混成一个逻辑。",
+            "确认": [
+              "油气煤价格上行",
+              "电力/电网订单确认",
+              "风电相对光伏走强",
+              "算力绿电需求落地"
+            ],
+            "否定": [
+              "能源价格回落",
+              "电力板块不跟",
+              "政策只保供不让利润释放"
+            ]
+          },
+          "fact_summary": "能源电力链看油气煤价格、绿电消纳、算力用电和电网投资，风光不能混成一个逻辑。",
+          "watch": "油气价格、煤价、电力ETF、电网订单、风电相对光伏强弱。",
+          "verify": "看能源价格和电力/电网板块是否同步确认。",
+          "action": "先降权复核，不把该行业故事直接升级成买卖。",
+          "instruments": [
+            "561560",
+            "560390"
+          ],
+          "portfolio_links": [],
+          "candidate_links": [],
+          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
+          "coverage_status": "候选观察",
+          "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
+          "hits": [
+            "oil",
+            "coal",
+            "power"
+          ],
+          "hit_streak": 5,
+          "streak_status": "连续确认",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "price_confirmation": {
+            "score": 35,
+            "relative_strength_pct": 1.85,
+            "relative_strength_status": "强",
+            "volume_confirmation": "正常",
+            "pullback_position": "高位追涨",
+            "crowding_level": "高",
+            "blocks_action": true,
+            "blockers": [
+              "追高位置，不把强势当成马上买",
+              "资金拥挤偏高，先降级观察"
+            ],
+            "text": "确认 35/100｜相对强｜成交正常｜高位追涨｜拥挤高",
+            "code": "560390"
+          },
+          "price_confirmation_status": "价格未确认",
+          "base_position_gate": "继续观察",
+          "price_confirmation_note": "新闻连续确认但价格还没确认，不能升级。",
+          "price_confirmation_codes": [
+            "561560",
+            "560390"
+          ],
+          "validation_adjustment": {
+            "theme": "能源电力链",
+            "verdict": "降权观察",
+            "adjustment": "自动降权",
+            "score_delta": -2,
+            "basis": "T30"
+          },
+          "status_before_validation": "今日关注"
         },
         {
           "id": "dividend_defense",
@@ -15165,19 +15318,19 @@
           ],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "参考代码：512890、515100；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "参考代码：512890、515100；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [
             "bank",
             "银行"
           ],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 37,
-            "relative_strength_pct": -5.775,
+            "relative_strength_pct": -5.43,
             "relative_strength_status": "弱",
             "volume_confirmation": "放量",
             "pullback_position": "回撤观察",
@@ -15206,6 +15359,126 @@
           }
         },
         {
+          "id": "coal_power_security",
+          "name": "煤炭/火电/电力安全",
+          "layer": "watch",
+          "layer_label": "二级：重点观察",
+          "theme_keys": [
+            "energy"
+          ],
+          "status": "今日关注",
+          "score": 5,
+          "score_card": {
+            "policy": 0,
+            "supply": 4,
+            "price": 1,
+            "news": 4,
+            "hit_rate": 1,
+            "total": 10,
+            "label": "积累",
+            "hit_rate_note": "等待事后验算样本"
+          },
+          "score_card_text": "10分/积累；政0 供4 价1 闻4 命1",
+          "why": "电力安全和调峰约束下，煤炭火电更偏保供、分红和防守，不和新能源成长逻辑混用。",
+          "horizon": "",
+          "facts": {
+            "逻辑": "煤炭和火电偏电力安全、调峰、分红和防守逻辑，重点看用电负荷、容量电价和现金流。",
+            "确认": [
+              "用电负荷上行",
+              "容量电价改善",
+              "火电利用小时提升",
+              "煤价和长协稳定"
+            ],
+            "否定": [
+              "煤价单日波动",
+              "保供压制利润",
+              "火电利用小时下降",
+              "分红能力恶化"
+            ]
+          },
+          "fact_summary": "煤炭和火电偏电力安全、调峰、分红和防守逻辑，重点看用电负荷、容量电价和现金流。",
+          "watch": "煤价、长协价格、火电利用小时、容量电价、库存、用电负荷和迎峰度夏/迎峰度冬压力。",
+          "verify": "先确认用电负荷、煤价、容量电价和火电利用小时是否同步改善。",
+          "action": "作为防守/现金流观察，不把短期煤价波动直接转成交易。",
+          "instruments": [],
+          "portfolio_links": [],
+          "candidate_links": [],
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
+          "coverage_status": "组合缺口",
+          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
+          "hits": [
+            "coal"
+          ],
+          "hit_streak": 5,
+          "streak_status": "连续确认",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "price_confirmation": {},
+          "price_confirmation_status": "无价格样本",
+          "base_position_gate": "继续观察",
+          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
+          "price_confirmation_codes": []
+        },
+        {
+          "id": "anti_involution_policy",
+          "name": "政策/反内卷链",
+          "layer": "watch",
+          "layer_label": "二级：重点观察",
+          "theme_keys": [
+            "china_macro",
+            "new_energy"
+          ],
+          "status": "今日关注",
+          "score": 5,
+          "score_card": {
+            "policy": 5,
+            "supply": 4,
+            "price": 1,
+            "news": 4,
+            "hit_rate": 1,
+            "total": 15,
+            "label": "观察",
+            "hit_rate_note": "等待事后验算样本"
+          },
+          "score_card_text": "15分/观察；政5 供4 价1 闻4 命1",
+          "why": "决定哪些行业能涨价，哪些只是承担保供或政策任务。",
+          "horizon": "",
+          "facts": {
+            "逻辑": "反内卷的价值在于能否限制低价竞争并修复利润，不是所有政策口号都等于涨价。",
+            "确认": [
+              "行业协会或监管文件落地",
+              "报价上调",
+              "产能利用率改善",
+              "毛利率修复"
+            ],
+            "否定": [
+              "产能仍继续扩张",
+              "低价竞争未停",
+              "海外需求不足"
+            ]
+          },
+          "fact_summary": "反内卷的价值在于能否限制低价竞争并修复利润，不是所有政策口号都等于涨价。",
+          "watch": "反内卷文件、出口报价、PPI、行业协会口径、龙头毛利率。",
+          "verify": "先确认国内能不能涨价，再确认利润能不能修复。",
+          "action": "用作筛选器：政策压价行业先降权。",
+          "instruments": [],
+          "portfolio_links": [],
+          "candidate_links": [],
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
+          "coverage_status": "组合缺口",
+          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
+          "hits": [
+            "export"
+          ],
+          "hit_streak": 5,
+          "streak_status": "连续确认",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "price_confirmation": {},
+          "price_confirmation_status": "无价格样本",
+          "base_position_gate": "继续观察",
+          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
+          "price_confirmation_codes": []
+        },
+        {
           "id": "wind_power_aidc",
           "name": "风电/算力绿电",
           "layer": "watch",
@@ -15215,18 +15488,18 @@
             "new_energy"
           ],
           "status": "降权观察",
-          "score": 5,
+          "score": 3,
           "score_card": {
             "policy": 2,
             "supply": 2,
             "price": 1,
-            "news": 4,
+            "news": 2,
             "hit_rate": 0,
-            "total": 9,
+            "total": 7,
             "label": "积累",
             "hit_rate_note": "自动降权"
           },
-          "score_card_text": "9分/积累；政2 供2 价1 闻4 命0",
+          "score_card_text": "7分/积累；政2 供2 价1 闻2 命0",
           "why": "算力中心的绿电约束会让风电、电网和储能分化，不能把风电和光伏混成一个逻辑。",
           "horizon": "",
           "facts": {
@@ -15254,18 +15527,16 @@
           ],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
-          "hits": [
-            "data center"
-          ],
-          "hit_streak": 4,
+          "hits": [],
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 35,
-            "relative_strength_pct": 1.505,
+            "relative_strength_pct": 1.85,
             "relative_strength_status": "强",
             "volume_confirmation": "正常",
             "pullback_position": "高位追涨",
@@ -15287,91 +15558,6 @@
           ],
           "validation_adjustment": {
             "theme": "风电/算力绿电",
-            "verdict": "降权观察",
-            "adjustment": "自动降权",
-            "score_delta": -2,
-            "basis": "T30"
-          },
-          "status_before_validation": "今日关注"
-        },
-        {
-          "id": "energy_power",
-          "name": "能源电力链",
-          "layer": "watch",
-          "layer_label": "二级：重点观察",
-          "theme_keys": [
-            "energy"
-          ],
-          "status": "降权观察",
-          "score": 3,
-          "score_card": {
-            "policy": 2,
-            "supply": 2,
-            "price": 1,
-            "news": 2,
-            "hit_rate": 0,
-            "total": 7,
-            "label": "积累",
-            "hit_rate_note": "自动降权"
-          },
-          "score_card_text": "7分/积累；政2 供2 价1 闻2 命0",
-          "why": "能源冲击通常先影响电力、煤炭、航运、通胀和防御资产。",
-          "horizon": "",
-          "facts": {
-            "逻辑": "能源电力链看油气煤价格、绿电消纳、算力用电和电网投资，风光不能混成一个逻辑。",
-            "确认": [
-              "油气煤价格上行",
-              "电力/电网订单确认",
-              "风电相对光伏走强",
-              "算力绿电需求落地"
-            ],
-            "否定": [
-              "能源价格回落",
-              "电力板块不跟",
-              "政策只保供不让利润释放"
-            ]
-          },
-          "fact_summary": "能源电力链看油气煤价格、绿电消纳、算力用电和电网投资，风光不能混成一个逻辑。",
-          "watch": "油气价格、煤价、电力ETF、电网订单、风电相对光伏强弱。",
-          "verify": "看能源价格和电力/电网板块是否同步确认。",
-          "action": "先降权复核，不把该行业故事直接升级成买卖。",
-          "instruments": [
-            "561560",
-            "560390"
-          ],
-          "portfolio_links": [],
-          "candidate_links": [],
-          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
-          "coverage_status": "候选观察",
-          "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
-          "hits": [],
-          "hit_streak": 4,
-          "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
-          "price_confirmation": {
-            "score": 35,
-            "relative_strength_pct": 1.505,
-            "relative_strength_status": "强",
-            "volume_confirmation": "正常",
-            "pullback_position": "高位追涨",
-            "crowding_level": "高",
-            "blocks_action": true,
-            "blockers": [
-              "追高位置，不把强势当成马上买",
-              "资金拥挤偏高，先降级观察"
-            ],
-            "text": "确认 35/100｜相对强｜成交正常｜高位追涨｜拥挤高",
-            "code": "560390"
-          },
-          "price_confirmation_status": "价格未确认",
-          "base_position_gate": "继续观察",
-          "price_confirmation_note": "新闻连续确认但价格还没确认，不能升级。",
-          "price_confirmation_codes": [
-            "561560",
-            "560390"
-          ],
-          "validation_adjustment": {
-            "theme": "能源电力链",
             "verdict": "降权观察",
             "adjustment": "自动降权",
             "score_delta": -2,
@@ -15427,16 +15613,16 @@
           ],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "参考代码：560390、561560；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 35,
-            "relative_strength_pct": 1.505,
+            "relative_strength_pct": 1.85,
             "relative_strength_status": "强",
             "volume_confirmation": "正常",
             "pullback_position": "高位追涨",
@@ -15513,16 +15699,16 @@
           ],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "参考代码：512400、518880；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "参考代码：512400、518880；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 1.575,
+            "relative_strength_pct": 1.92,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -15597,13 +15783,13 @@
           "instruments": [],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
           "coverage_status": "组合缺口",
           "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {},
           "price_confirmation_status": "无价格样本",
           "base_position_gate": "继续观察",
@@ -15655,13 +15841,13 @@
           "instruments": [],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
           "coverage_status": "组合缺口",
           "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {},
           "price_confirmation_status": "无价格样本",
           "base_position_gate": "继续观察",
@@ -15714,129 +15900,13 @@
           "instruments": [],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
           "coverage_status": "组合缺口",
           "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
-          "price_confirmation": {},
-          "price_confirmation_status": "无价格样本",
-          "base_position_gate": "继续观察",
-          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
-          "price_confirmation_codes": []
-        },
-        {
-          "id": "coal_power_security",
-          "name": "煤炭/火电/电力安全",
-          "layer": "watch",
-          "layer_label": "二级：重点观察",
-          "theme_keys": [
-            "energy"
-          ],
-          "status": "今日关注",
-          "score": 3,
-          "score_card": {
-            "policy": 0,
-            "supply": 4,
-            "price": 1,
-            "news": 2,
-            "hit_rate": 1,
-            "total": 8,
-            "label": "积累",
-            "hit_rate_note": "等待事后验算样本"
-          },
-          "score_card_text": "8分/积累；政0 供4 价1 闻2 命1",
-          "why": "电力安全和调峰约束下，煤炭火电更偏保供、分红和防守，不和新能源成长逻辑混用。",
-          "horizon": "",
-          "facts": {
-            "逻辑": "煤炭和火电偏电力安全、调峰、分红和防守逻辑，重点看用电负荷、容量电价和现金流。",
-            "确认": [
-              "用电负荷上行",
-              "容量电价改善",
-              "火电利用小时提升",
-              "煤价和长协稳定"
-            ],
-            "否定": [
-              "煤价单日波动",
-              "保供压制利润",
-              "火电利用小时下降",
-              "分红能力恶化"
-            ]
-          },
-          "fact_summary": "煤炭和火电偏电力安全、调峰、分红和防守逻辑，重点看用电负荷、容量电价和现金流。",
-          "watch": "煤价、长协价格、火电利用小时、容量电价、库存、用电负荷和迎峰度夏/迎峰度冬压力。",
-          "verify": "先确认用电负荷、煤价、容量电价和火电利用小时是否同步改善。",
-          "action": "作为防守/现金流观察，不把短期煤价波动直接转成交易。",
-          "instruments": [],
-          "portfolio_links": [],
-          "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
-          "coverage_status": "组合缺口",
-          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
-          "hits": [],
-          "hit_streak": 4,
-          "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
-          "price_confirmation": {},
-          "price_confirmation_status": "无价格样本",
-          "base_position_gate": "继续观察",
-          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
-          "price_confirmation_codes": []
-        },
-        {
-          "id": "anti_involution_policy",
-          "name": "政策/反内卷链",
-          "layer": "watch",
-          "layer_label": "二级：重点观察",
-          "theme_keys": [
-            "china_macro",
-            "new_energy"
-          ],
-          "status": "今日关注",
-          "score": 3,
-          "score_card": {
-            "policy": 5,
-            "supply": 4,
-            "price": 1,
-            "news": 2,
-            "hit_rate": 1,
-            "total": 13,
-            "label": "观察",
-            "hit_rate_note": "等待事后验算样本"
-          },
-          "score_card_text": "13分/观察；政5 供4 价1 闻2 命1",
-          "why": "决定哪些行业能涨价，哪些只是承担保供或政策任务。",
-          "horizon": "",
-          "facts": {
-            "逻辑": "反内卷的价值在于能否限制低价竞争并修复利润，不是所有政策口号都等于涨价。",
-            "确认": [
-              "行业协会或监管文件落地",
-              "报价上调",
-              "产能利用率改善",
-              "毛利率修复"
-            ],
-            "否定": [
-              "产能仍继续扩张",
-              "低价竞争未停",
-              "海外需求不足"
-            ]
-          },
-          "fact_summary": "反内卷的价值在于能否限制低价竞争并修复利润，不是所有政策口号都等于涨价。",
-          "watch": "反内卷文件、出口报价、PPI、行业协会口径、龙头毛利率。",
-          "verify": "先确认国内能不能涨价，再确认利润能不能修复。",
-          "action": "用作筛选器：政策压价行业先降权。",
-          "instruments": [],
-          "portfolio_links": [],
-          "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
-          "coverage_status": "组合缺口",
-          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
-          "hits": [],
-          "hit_streak": 4,
-          "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {},
           "price_confirmation_status": "无价格样本",
           "base_position_gate": "继续观察",
@@ -15891,16 +15961,16 @@
           ],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "参考代码：513010、513180；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "参考代码：513010、513180；候选观察：已有候选或参考代码，先等连续确认和价格位置，不追高。；连续5次：连续确认；价格闸门：价格未确认，继续观察",
           "coverage_status": "候选观察",
           "coverage_note": "已有候选或参考代码，先等连续确认和价格位置，不追高。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 0.725,
+            "relative_strength_pct": 1.07,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -15991,7 +16061,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16081,7 +16151,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16171,7 +16241,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16261,7 +16331,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16351,7 +16421,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16441,7 +16511,7 @@
           "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 5.395,
+            "relative_strength_pct": 5.74,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16471,66 +16541,6 @@
           "status_before_validation": "静默观察"
         },
         {
-          "id": "sanctions_tariffs",
-          "name": "制裁/关税/结算规则",
-          "layer": "event",
-          "layer_label": "三级：事件触发",
-          "theme_keys": [
-            "china_macro",
-            "energy"
-          ],
-          "status": "今日关注",
-          "score": 5,
-          "score_card": {
-            "policy": 5,
-            "supply": 2,
-            "price": 1,
-            "news": 4,
-            "hit_rate": 1,
-            "total": 13,
-            "label": "观察",
-            "hit_rate_note": "等待事后验算样本"
-          },
-          "score_card_text": "13分/观察；政5 供2 价1 闻4 命1",
-          "why": "规则变化会改变供应链成本、汇率和谈判筹码。",
-          "horizon": "",
-          "facts": {
-            "逻辑": "制裁关税改变成本、供应链和议价权，必须看生效日期、豁免和替代供应。",
-            "确认": [
-              "官方文件确认",
-              "报价变化",
-              "汇率或商品价格响应",
-              "替代供应不足"
-            ],
-            "否定": [
-              "只有口头威胁",
-              "豁免范围很大",
-              "价格没有响应"
-            ]
-          },
-          "fact_summary": "制裁关税改变成本、供应链和议价权，必须看生效日期、豁免和替代供应。",
-          "watch": "官方文件、生效日期、豁免条款、汇率、商品价格和替代供应。",
-          "verify": "只按官方和主流媒体交叉验证，不按传闻推演。",
-          "action": "先影响风险偏好和观察池，不直接生成交易动作。",
-          "instruments": [],
-          "portfolio_links": [],
-          "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
-          "coverage_status": "组合缺口",
-          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
-          "hits": [
-            "人民币"
-          ],
-          "hit_streak": 4,
-          "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
-          "price_confirmation": {},
-          "price_confirmation_status": "无价格样本",
-          "base_position_gate": "继续观察",
-          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
-          "price_confirmation_codes": []
-        },
-        {
           "id": "shipping_routes",
           "name": "航运/通道风险",
           "layer": "event",
@@ -16539,18 +16549,18 @@
             "energy"
           ],
           "status": "今日关注",
-          "score": 3,
+          "score": 5,
           "score_card": {
             "policy": 0,
             "supply": 0,
             "price": 1,
-            "news": 2,
+            "news": 4,
             "hit_rate": 1,
-            "total": 4,
+            "total": 6,
             "label": "积累",
             "hit_rate_note": "等待事后验算样本"
           },
-          "score_card_text": "4分/积累；政0 供0 价1 闻2 命1",
+          "score_card_text": "6分/积累；政0 供0 价1 闻4 命1",
           "why": "只有通道风险出现时才需要抬高优先级。",
           "horizon": "",
           "facts": {
@@ -16574,13 +16584,73 @@
           "instruments": [],
           "portfolio_links": [],
           "candidate_links": [],
-          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续4次：连续确认；价格闸门：无价格样本，继续观察",
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
+          "coverage_status": "组合缺口",
+          "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
+          "hits": [
+            "hormuz"
+          ],
+          "hit_streak": 5,
+          "streak_status": "连续确认",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "price_confirmation": {},
+          "price_confirmation_status": "无价格样本",
+          "base_position_gate": "继续观察",
+          "price_confirmation_note": "没有绑定可验证标的，不能进入底仓评估。",
+          "price_confirmation_codes": []
+        },
+        {
+          "id": "sanctions_tariffs",
+          "name": "制裁/关税/结算规则",
+          "layer": "event",
+          "layer_label": "三级：事件触发",
+          "theme_keys": [
+            "china_macro",
+            "energy"
+          ],
+          "status": "今日关注",
+          "score": 3,
+          "score_card": {
+            "policy": 5,
+            "supply": 2,
+            "price": 1,
+            "news": 2,
+            "hit_rate": 1,
+            "total": 11,
+            "label": "积累",
+            "hit_rate_note": "等待事后验算样本"
+          },
+          "score_card_text": "11分/积累；政5 供2 价1 闻2 命1",
+          "why": "规则变化会改变供应链成本、汇率和谈判筹码。",
+          "horizon": "",
+          "facts": {
+            "逻辑": "制裁关税改变成本、供应链和议价权，必须看生效日期、豁免和替代供应。",
+            "确认": [
+              "官方文件确认",
+              "报价变化",
+              "汇率或商品价格响应",
+              "替代供应不足"
+            ],
+            "否定": [
+              "只有口头威胁",
+              "豁免范围很大",
+              "价格没有响应"
+            ]
+          },
+          "fact_summary": "制裁关税改变成本、供应链和议价权，必须看生效日期、豁免和替代供应。",
+          "watch": "官方文件、生效日期、豁免条款、汇率、商品价格和替代供应。",
+          "verify": "只按官方和主流媒体交叉验证，不按传闻推演。",
+          "action": "先影响风险偏好和观察池，不直接生成交易动作。",
+          "instruments": [],
+          "portfolio_links": [],
+          "candidate_links": [],
+          "binding_summary": "暂无直接绑定，先看行业确认；组合缺口：组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。；连续5次：连续确认；价格闸门：无价格样本，继续观察",
           "coverage_status": "组合缺口",
           "coverage_note": "组合暂无直接持仓或候选，先记录观察；连续确认后再评估是否加入可买池。",
           "hits": [],
-          "hit_streak": 4,
+          "hit_streak": 5,
           "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "streak_note": "已连续5次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
           "price_confirmation": {},
           "price_confirmation_status": "无价格样本",
           "base_position_gate": "继续观察",
@@ -16596,18 +16666,18 @@
             "new_energy"
           ],
           "status": "降权观察",
-          "score": 2,
+          "score": 0,
           "score_card": {
             "policy": 2,
             "supply": 5,
             "price": 0,
-            "news": 2,
+            "news": 0,
             "hit_rate": 0,
-            "total": 9,
+            "total": 7,
             "label": "积累",
             "hit_rate_note": "自动降权"
           },
-          "score_card_text": "9分/积累；政2 供5 价0 闻2 命0",
+          "score_card_text": "7分/积累；政2 供5 价0 闻0 命0",
           "why": "新能源要看产能出清和价格周期，不是油价上涨就直接买。",
           "horizon": "",
           "facts": {
@@ -16635,18 +16705,16 @@
             "创业板ETF易方达(159915)"
           ],
           "candidate_links": [],
-          "binding_summary": "已持有：创业板ETF易方达(159915)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；连续4次：连续确认；价格闸门：价格未确认，继续观察",
+          "binding_summary": "已持有：创业板ETF易方达(159915)；持仓复核：已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。；价格闸门：价格未确认，继续观察",
           "coverage_status": "持仓复核",
           "coverage_note": "已有对应持仓，只复核逻辑、价格和仓位上限，不自动加仓。",
-          "hits": [
-            "ev"
-          ],
-          "hit_streak": 4,
-          "streak_status": "连续确认",
-          "streak_note": "已连续4次命中；进入周报复核，仍需价格、成交和仓位闸门确认。",
+          "hits": [],
+          "hit_streak": 0,
+          "streak_status": "未命中",
+          "streak_note": "本次没有新闻或候选命中，连续计数暂停。",
           "price_confirmation": {
             "score": 41,
-            "relative_strength_pct": 6.795,
+            "relative_strength_pct": 7.14,
             "relative_strength_status": "强",
             "volume_confirmation": "放量",
             "pullback_position": "高位追涨",
@@ -16672,7 +16740,7 @@
             "score_delta": -2,
             "basis": "T30"
           },
-          "status_before_validation": "今日关注"
+          "status_before_validation": "静默观察"
         },
         {
           "id": "story_only",
@@ -16760,7 +16828,7 @@
         }
       ],
       "streak_summary_lines": [
-        "连续确认：A股宽基/中国宏观连续4次、AI基础设施链连续4次、AI电力底座/算电协同连续4次；进入周报复核，仍不自动交易。"
+        "连续确认：A股宽基/中国宏观连续5次、AI基础设施链连续5次、AI电力底座/算电协同连续5次；进入周报复核，仍不自动交易。"
       ]
     },
     "fixed_buy_pool_rows": [
@@ -16769,23 +16837,21 @@
         "code": "510310",
         "state": "观察",
         "market_confirmation": {
-          "score": 26,
-          "relative_strength_pct": 0.345,
-          "relative_strength_status": "中性",
-          "volume_confirmation": "放量",
-          "pullback_position": "高位追涨",
+          "score": 32,
+          "relative_strength_pct": null,
+          "relative_strength_status": "未知",
+          "volume_confirmation": "未知",
+          "pullback_position": "偏热",
           "crowding_level": "高",
           "blocks_action": true,
           "blockers": [
-            "追高位置，不把强势当成马上买",
             "资金拥挤偏高，先降级观察"
           ],
-          "text": "确认 26/100｜相对中性｜成交放量｜高位追涨｜拥挤高"
+          "text": "确认 32/100｜相对未知｜成交未知｜偏热｜拥挤高"
         },
         "odds_label": "只观察",
-        "day_change_pct": 5.01,
         "role": "稳底仓核心",
-        "reason": "当天追高风险偏高，先别把‘候选’误读成‘现在就买’。",
+        "reason": "行情确认不足：资金拥挤偏高，先降级观察。",
         "amount_text": "按纪律表"
       },
       {
@@ -16794,7 +16860,7 @@
         "state": "观察",
         "market_confirmation": {
           "score": 26,
-          "relative_strength_pct": -0.345,
+          "relative_strength_pct": 0.0,
           "relative_strength_status": "中性",
           "volume_confirmation": "放量",
           "pullback_position": "高位追涨",
@@ -16863,23 +16929,21 @@
         "code": "561560",
         "state": "观察",
         "market_confirmation": {
-          "score": 23,
-          "relative_strength_pct": -3.455,
-          "relative_strength_status": "弱",
-          "volume_confirmation": "正常",
+          "score": 32,
+          "relative_strength_pct": null,
+          "relative_strength_status": "未知",
+          "volume_confirmation": "未知",
           "pullback_position": "偏热",
           "crowding_level": "高",
           "blocks_action": true,
           "blockers": [
-            "资金拥挤偏高，先降级观察",
-            "相对强弱落后，先等板块确认"
+            "资金拥挤偏高，先降级观察"
           ],
-          "text": "确认 23/100｜相对弱｜成交正常｜偏热｜拥挤高"
+          "text": "确认 32/100｜相对未知｜成交未知｜偏热｜拥挤高"
         },
         "odds_label": "只观察",
-        "day_change_pct": 1.21,
         "role": "能源防御候选",
-        "reason": "行情确认不足：资金拥挤偏高，先降级观察；相对强弱落后，先等板块确认。",
+        "reason": "行情确认不足：资金拥挤偏高，先降级观察。",
         "amount_text": "按纪律表"
       },
       {
@@ -16888,7 +16952,7 @@
         "state": "观察",
         "market_confirmation": {
           "score": 41,
-          "relative_strength_pct": 6.795,
+          "relative_strength_pct": 7.14,
           "relative_strength_status": "强",
           "volume_confirmation": "放量",
           "pullback_position": "高位追涨",
@@ -16912,7 +16976,7 @@
         "state": "观察",
         "market_confirmation": {
           "score": 35,
-          "relative_strength_pct": 9.755,
+          "relative_strength_pct": 10.1,
           "relative_strength_status": "强",
           "volume_confirmation": "正常",
           "pullback_position": "高位追涨",
@@ -16936,7 +17000,7 @@
         "state": "观察",
         "market_confirmation": {
           "score": 41,
-          "relative_strength_pct": 5.395,
+          "relative_strength_pct": 5.74,
           "relative_strength_status": "强",
           "volume_confirmation": "放量",
           "pullback_position": "高位追涨",
@@ -16960,7 +17024,7 @@
         "state": "观察",
         "market_confirmation": {
           "score": 35,
-          "relative_strength_pct": 1.505,
+          "relative_strength_pct": 1.85,
           "relative_strength_status": "强",
           "volume_confirmation": "正常",
           "pullback_position": "高位追涨",
@@ -16985,52 +17049,63 @@
       "tone": "good",
       "status": "synced",
       "note": "本次扫描 2 条，没有新增交易；最近操作 2026-04-14。没回执就默认你没操作。",
-      "checked_at_utc": "2026-11-27T21:50:42.683388+00:00"
+      "checked_at_utc": "2026-11-28T20:47:23.934032+00:00"
     },
     "public_note": "组合配置已接入，但持仓、成本、现金、交易流水和组合估值不发布到公开网页；具体动作看飞书推送。"
   },
   "portfolio_brief_markdown": "",
   "weekly_review": {
-    "enabled": false
+    "enabled": true,
+    "private_mode": true,
+    "public_note": "周复盘已按私密组合生成，但不发布到公开网页。"
   },
   "weekly_review_markdown": "",
-  "global_30s_overview": "- Son of Hamas chief survives Israeli strike, Hamas says - Reuters；主要影响：geopolitics, markets；方向：中性。\n- Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；主要影响：energy, technology, markets, macro；方向：偏利多。\n- 中国人民银行发布《中国金融稳定报告（2026）》；主要影响：macro；方向：中性。\n- 中国人民银行有关部门负责人就 《大额存单管理办法》答记者问；主要影响：macro；方向：中性。\n- 中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问；主要影响：macro；方向：中性。",
+  "global_30s_overview": "- Dozens killed in Myanmar military strikes on wedding venue and school；主要影响：geopolitics, markets；方向：中性。\n- UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；主要影响：geopolitics, markets；方向：中性。\n- U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；主要影响：geopolitics, energy, macro；方向：分化。\n- The Iran war could shatter rising expectations of surplus oil supply in coming months；主要影响：geopolitics, energy, markets；方向：分化。\n- Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid；主要影响：geopolitics；方向：中性。",
   "tag_distribution": {
-    "geopolitics": 1,
-    "markets": 2,
+    "geopolitics": 5,
+    "markets": 3,
     "energy": 2,
-    "technology": 1,
-    "macro": 5
+    "macro": 2
   },
   "translations": {
     "enabled": true,
     "items": {
-      "hamaschiefsl": {
-        "title_zh": "哈马斯称哈马斯领导人之子在以色列袭击中幸存 - 路透中文网",
-        "summary_zh": "哈马斯称哈马斯领导人之子在以色列袭击中幸存 路透",
+      "dozensreport": {
+        "title_zh": "地缘政治、市场新闻：Dozens killed in Myanmar military strikes on wedding venue and school",
+        "summary_zh": "Air strikes by Myanmar's military 政府 have killed dozens of civilians across the South East Asian nation in recent days.",
         "why_it_matters_zh": "该事件可能影响地缘政治、市场定价，当前方向判断为中性，仍需结合价格和更多信源复核。"
       },
-      "climatetalks": {
-        "title_zh": "能源主管表示，气候谈判破裂，但“电力时代”仍在继续",
-        "summary_zh": "国际能源署署长法提赫·比罗尔表示，无论如何，市场力量、数据中心和能源安全正在推动清洁转型。",
-        "why_it_matters_zh": "该事件可能影响能源、科技、市场、宏观定价，当前方向判断为偏利多，仍需结合价格和更多信源复核。"
+      "costaricabar": {
+        "title_zh": "地缘政治、市场新闻：UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+        "summary_zh": "地缘政治、市场新闻：UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+        "why_it_matters_zh": "该事件可能影响地缘政治、市场定价，当前方向判断为中性，仍需结合价格和更多信源复核。"
       },
-      "budgetairlin": {
-        "title_zh": "廉价航空公司挪威大西洋航空公司因未能获得资金而在欧洲申请破产",
-        "summary_zh": "廉价航空公司挪威大西洋航空公司周五申请破产，称由于燃油成本飙升导致公司运营紧张，该公司未能获得融资。",
-        "why_it_matters_zh": "该事件可能影响能源、宏观定价，当前方向判断为中性，仍需结合价格和更多信源复核。"
+      "usdeniesiran": {
+        "title_zh": "U.S. denies 伊朗 claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "summary_zh": "Centcom denied a claim by the head of 伊朗's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the 战争.",
+        "why_it_matters_zh": "该事件可能影响地缘政治、能源、宏观定价，当前方向判断为分化，仍需结合价格和更多信源复核。"
+      },
+      "theiranwarco": {
+        "title_zh": "The 伊朗 战争 could shatter rising expectations of surplus 石油 supply in coming months",
+        "summary_zh": "石油 价格 have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the 战争 began.",
+        "why_it_matters_zh": "该事件可能影响地缘政治、能源、市场定价，当前方向判断为分化，仍需结合价格和更多信源复核。"
+      },
+      "netanyahuoff": {
+        "title_zh": "地缘政治新闻：Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+        "summary_zh": "地缘政治新闻：Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+        "why_it_matters_zh": "该事件可能影响地缘政治定价，当前方向判断为中性，仍需结合价格和更多信源复核。"
       }
     },
-    "requested_count": 3,
-    "translated_count": 3,
-    "provider": "google_translate",
+    "requested_count": 5,
+    "translated_count": 5,
+    "provider": "rule_based",
     "llm_error": "translation_llm_unavailable"
   },
   "clusters": [
     {
-      "cluster_id": "hamaschiefsl",
-      "theme": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters ｜ 关键词：son / hamas / israeli / strike",
-      "score": 9.67,
+      "cluster_id": "dozensreport",
+      "theme": "Dozens killed in Myanmar military strikes on wedding venue and school ｜ 关键词：dozens / school / air / killed",
+      "score": 9.56,
       "tags": [
         "geopolitics",
         "markets"
@@ -17046,15 +17121,90 @@
         "有2家可靠来源交叉验证"
       ],
       "representative": {
-        "title": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXhxUTlzbVROVWJBME9JOGtIQnZUczNMMXdBTUV0QlByWWRCWThyeXlfcDA0T2MyaHlVbFlFSW0wbkpjbGd1WXVjQkZQaDNuZFM1VFkxaU9fN2lXUGtwa0xmQ0xHZHVaYko0M3FfVmdmd0l1LUpJOVhrNF9vTzk2OUJ0bVB4MU9JNnFCWFdESncyd0NBbHJodGpyUlRLNXRRRjhDYXJTRQ?oc=5",
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "category": "geopolitics",
+        "region": "global",
+        "source_weight": 1.3,
+        "published_at": "2026-11-28T16:53:20",
+        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "content": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "official_source": false,
+        "source_domain": "bbc.co.uk",
+        "credibility_score": 0.76,
+        "credibility_label": "中",
+        "credibility_flags": [
+          "高可信来源"
+        ]
+      },
+      "articles": [
+        {
+          "title": "Dozens reported killed in series of Myanmar air attacks",
+          "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+          "source": "Al Jazeera",
+          "category": "geopolitics",
+          "region": "global",
+          "source_weight": 1.15,
+          "published_at": "2026-11-28T17:29:28",
+          "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+          "content": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+          "official_source": false,
+          "source_domain": "aljazeera.com",
+          "credibility_score": 0.76,
+          "credibility_label": "中",
+          "credibility_flags": [
+            "高可信来源"
+          ]
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "category": "geopolitics",
+          "region": "global",
+          "source_weight": 1.3,
+          "published_at": "2026-11-28T16:53:20",
+          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+          "content": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+          "official_source": false,
+          "source_domain": "bbc.co.uk",
+          "credibility_score": 0.76,
+          "credibility_label": "中",
+          "credibility_flags": [
+            "高可信来源"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "costaricabar",
+      "theme": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters ｜ 关键词：costa / albanese / rapporteur / barred",
+      "score": 9.47,
+      "tags": [
+        "geopolitics",
+        "markets"
+      ],
+      "direction": "中性",
+      "certainty": "中",
+      "importance": "★★★★★",
+      "credibility_score": 0.86,
+      "credibility_label": "高",
+      "confirmed_source_count": 2,
+      "official_confirmation": false,
+      "credibility_notes": [
+        "有2家可靠来源交叉验证"
+      ],
+      "representative": {
+        "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
         "source": "Finnhub/Reuters",
         "category": "markets",
         "region": "global",
         "source_weight": 1.18,
-        "published_at": "2026-11-27T18:33:44",
-        "summary": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
-        "content": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
+        "published_at": "2026-11-28T18:16:09",
+        "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+        "content": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
         "official_source": false,
         "source_domain": "news.google.com",
         "credibility_score": 0.76,
@@ -17065,17 +17215,17 @@
       },
       "articles": [
         {
-          "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-          "source": "Al Jazeera",
+          "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "source": "Guardian World",
           "category": "geopolitics",
           "region": "global",
           "source_weight": 1.15,
-          "published_at": "2026-11-27T20:18:45",
-          "summary": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
-          "content": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
+          "published_at": "2026-11-28T18:44:41",
+          "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue reading...",
+          "content": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue reading...",
           "official_source": false,
-          "source_domain": "aljazeera.com",
+          "source_domain": "theguardian.com",
           "credibility_score": 0.76,
           "credibility_label": "中",
           "credibility_flags": [
@@ -17083,33 +17233,15 @@
           ]
         },
         {
-          "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-          "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-          "source": "Al Jazeera",
-          "category": "geopolitics",
-          "region": "global",
-          "source_weight": 1.15,
-          "published_at": "2026-11-27T19:53:25",
-          "summary": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
-          "content": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
-          "official_source": false,
-          "source_domain": "aljazeera.com",
-          "credibility_score": 0.76,
-          "credibility_label": "中",
-          "credibility_flags": [
-            "高可信来源"
-          ]
-        },
-        {
-          "title": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXhxUTlzbVROVWJBME9JOGtIQnZUczNMMXdBTUV0QlByWWRCWThyeXlfcDA0T2MyaHlVbFlFSW0wbkpjbGd1WXVjQkZQaDNuZFM1VFkxaU9fN2lXUGtwa0xmQ0xHZHVaYko0M3FfVmdmd0l1LUpJOVhrNF9vTzk2OUJ0bVB4MU9JNnFCWFdESncyd0NBbHJodGpyUlRLNXRRRjhDYXJTRQ?oc=5",
+          "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
           "source": "Finnhub/Reuters",
           "category": "markets",
           "region": "global",
           "source_weight": 1.18,
-          "published_at": "2026-11-27T18:33:44",
-          "summary": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
-          "content": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
+          "published_at": "2026-11-28T18:16:09",
+          "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+          "content": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
           "official_source": false,
           "source_domain": "news.google.com",
           "credibility_score": 0.76,
@@ -17121,16 +17253,15 @@
       ]
     },
     {
-      "cluster_id": "climatetalks",
-      "theme": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says ｜ 关键词：said / international / agency / forces",
-      "score": 9.38,
+      "cluster_id": "usdeniesiran",
+      "theme": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls ｜ 关键词：struck / tolls / his / forces",
+      "score": 9.13,
       "tags": [
+        "geopolitics",
         "energy",
-        "technology",
-        "markets",
         "macro"
       ],
-      "direction": "偏利多",
+      "direction": "分化",
       "certainty": "低",
       "importance": "★★★★★",
       "credibility_score": 0.76,
@@ -17141,246 +17272,15 @@
         "主要依赖单一来源，需二次确认"
       ],
       "representative": {
-        "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-        "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-        "source": "NYT Business",
-        "category": "macro",
-        "region": "global",
-        "source_weight": 1.2,
-        "published_at": "2026-11-27T15:18:58",
-        "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-        "content": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-        "official_source": false,
-        "source_domain": "nytimes.com",
-        "credibility_score": 0.76,
-        "credibility_label": "中",
-        "credibility_flags": [
-          "高可信来源"
-        ]
-      },
-      "articles": [
-        {
-          "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-          "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-          "source": "NYT Business",
-          "category": "macro",
-          "region": "global",
-          "source_weight": 1.2,
-          "published_at": "2026-11-27T15:18:58",
-          "summary": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-          "content": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
-          "official_source": false,
-          "source_domain": "nytimes.com",
-          "credibility_score": 0.76,
-          "credibility_label": "中",
-          "credibility_flags": [
-            "高可信来源"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster_id": "2026",
-      "theme": "中国人民银行发布《中国金融稳定报告（2026）》 ｜ 关键词：2026",
-      "score": 8.77,
-      "tags": [
-        "macro"
-      ],
-      "direction": "中性",
-      "certainty": "高",
-      "importance": "★★★★★",
-      "credibility_score": 0.99,
-      "credibility_label": "高",
-      "confirmed_source_count": 1,
-      "official_confirmation": true,
-      "credibility_notes": [
-        "有官方源确认"
-      ],
-      "representative": {
-        "title": "中国人民银行发布《中国金融稳定报告（2026）》",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112718161199485/index.html",
-        "source": "PBOC Official Page",
-        "category": "macro",
-        "region": "china",
-        "source_weight": 1.45,
-        "published_at": "2026-11-27T21:50:45",
-        "summary": "官方网页抓取：中国人民银行发布《中国金融稳定报告（2026）》",
-        "content": "官方网页抓取：中国人民银行发布《中国金融稳定报告（2026）》",
-        "official_source": true,
-        "source_domain": "pbc.gov.cn",
-        "credibility_score": 0.99,
-        "credibility_label": "高",
-        "credibility_flags": [
-          "官方源",
-          "高可信来源"
-        ]
-      },
-      "articles": [
-        {
-          "title": "中国人民银行发布《中国金融稳定报告（2026）》",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112718161199485/index.html",
-          "source": "PBOC Official Page",
-          "category": "macro",
-          "region": "china",
-          "source_weight": 1.45,
-          "published_at": "2026-11-27T21:50:45",
-          "summary": "官方网页抓取：中国人民银行发布《中国金融稳定报告（2026）》",
-          "content": "官方网页抓取：中国人民银行发布《中国金融稳定报告（2026）》",
-          "official_source": true,
-          "source_domain": "pbc.gov.cn",
-          "credibility_score": 0.99,
-          "credibility_label": "高",
-          "credibility_flags": [
-            "官方源",
-            "高可信来源"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster_id": "event",
-      "theme": "中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-      "score": 8.77,
-      "tags": [
-        "macro"
-      ],
-      "direction": "中性",
-      "certainty": "高",
-      "importance": "★★★★★",
-      "credibility_score": 0.99,
-      "credibility_label": "高",
-      "confirmed_source_count": 1,
-      "official_confirmation": true,
-      "credibility_notes": [
-        "有官方源确认"
-      ],
-      "representative": {
-        "title": "中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715482536082/index.html",
-        "source": "PBOC Official Page",
-        "category": "macro",
-        "region": "china",
-        "source_weight": 1.45,
-        "published_at": "2026-11-27T21:50:45",
-        "summary": "官方网页抓取：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "content": "官方网页抓取：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "official_source": true,
-        "source_domain": "pbc.gov.cn",
-        "credibility_score": 0.99,
-        "credibility_label": "高",
-        "credibility_flags": [
-          "官方源",
-          "高可信来源"
-        ]
-      },
-      "articles": [
-        {
-          "title": "中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715482536082/index.html",
-          "source": "PBOC Official Page",
-          "category": "macro",
-          "region": "china",
-          "source_weight": 1.45,
-          "published_at": "2026-11-27T21:50:45",
-          "summary": "官方网页抓取：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-          "content": "官方网页抓取：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-          "official_source": true,
-          "source_domain": "pbc.gov.cn",
-          "credibility_score": 0.99,
-          "credibility_label": "高",
-          "credibility_flags": [
-            "官方源",
-            "高可信来源"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster_id": "event",
-      "theme": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-      "score": 8.77,
-      "tags": [
-        "macro"
-      ],
-      "direction": "中性",
-      "certainty": "高",
-      "importance": "★★★★★",
-      "credibility_score": 0.99,
-      "credibility_label": "高",
-      "confirmed_source_count": 1,
-      "official_confirmation": true,
-      "credibility_notes": [
-        "有官方源确认"
-      ],
-      "representative": {
-        "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715472222516/index.html",
-        "source": "PBOC Official Page",
-        "category": "macro",
-        "region": "china",
-        "source_weight": 1.45,
-        "published_at": "2026-11-27T21:50:45",
-        "summary": "官方网页抓取：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "content": "官方网页抓取：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "official_source": true,
-        "source_domain": "pbc.gov.cn",
-        "credibility_score": 0.99,
-        "credibility_label": "高",
-        "credibility_flags": [
-          "官方源",
-          "高可信来源"
-        ]
-      },
-      "articles": [
-        {
-          "title": "中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112715472222516/index.html",
-          "source": "PBOC Official Page",
-          "category": "macro",
-          "region": "china",
-          "source_weight": 1.45,
-          "published_at": "2026-11-27T21:50:45",
-          "summary": "官方网页抓取：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-          "content": "官方网页抓取：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-          "official_source": true,
-          "source_domain": "pbc.gov.cn",
-          "credibility_score": 0.99,
-          "credibility_label": "高",
-          "credibility_flags": [
-            "官方源",
-            "高可信来源"
-          ]
-        }
-      ]
-    },
-    {
-      "cluster_id": "budgetairlin",
-      "theme": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding ｜ 关键词：europe / filed / failed / airline",
-      "score": 8.16,
-      "tags": [
-        "energy",
-        "macro"
-      ],
-      "direction": "中性",
-      "certainty": "低",
-      "importance": "★★★★★",
-      "credibility_score": 0.76,
-      "credibility_label": "中",
-      "confirmed_source_count": 1,
-      "official_confirmation": false,
-      "credibility_notes": [
-        "主要依赖单一来源，需二次确认"
-      ],
-      "representative": {
-        "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
         "source": "CNBC World",
         "category": "macro",
         "region": "us",
         "source_weight": 1.2,
-        "published_at": "2026-11-27T18:20:32",
-        "summary": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-        "content": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
+        "published_at": "2026-11-28T14:06:43",
+        "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+        "content": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
         "official_source": false,
         "source_domain": "cnbc.com",
         "credibility_score": 0.76,
@@ -17391,15 +17291,15 @@
       },
       "articles": [
         {
-          "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-          "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+          "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+          "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
           "source": "CNBC World",
           "category": "macro",
           "region": "us",
           "source_weight": 1.2,
-          "published_at": "2026-11-27T18:20:32",
-          "summary": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-          "content": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
+          "published_at": "2026-11-28T14:06:43",
+          "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+          "content": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
           "official_source": false,
           "source_domain": "cnbc.com",
           "credibility_score": 0.76,
@@ -17409,10 +17309,200 @@
           ]
         }
       ]
+    },
+    {
+      "cluster_id": "theiranwarco",
+      "theme": "The Iran war could shatter rising expectations of surplus oil supply in coming months ｜ 关键词：war / investors / middle / see",
+      "score": 9.11,
+      "tags": [
+        "geopolitics",
+        "energy",
+        "markets"
+      ],
+      "direction": "分化",
+      "certainty": "低",
+      "importance": "★★★★★",
+      "credibility_score": 0.76,
+      "credibility_label": "中",
+      "confirmed_source_count": 1,
+      "official_confirmation": false,
+      "credibility_notes": [
+        "主要依赖单一来源，需二次确认"
+      ],
+      "representative": {
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+        "source": "CNBC Markets",
+        "category": "markets",
+        "region": "us",
+        "source_weight": 1.3,
+        "published_at": "2026-11-28T14:34:51",
+        "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+        "content": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+        "official_source": false,
+        "source_domain": "cnbc.com",
+        "credibility_score": 0.76,
+        "credibility_label": "中",
+        "credibility_flags": [
+          "高可信来源"
+        ]
+      },
+      "articles": [
+        {
+          "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+          "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+          "source": "CNBC Markets",
+          "category": "markets",
+          "region": "us",
+          "source_weight": 1.3,
+          "published_at": "2026-11-28T14:34:51",
+          "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+          "content": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+          "official_source": false,
+          "source_domain": "cnbc.com",
+          "credibility_score": 0.76,
+          "credibility_label": "中",
+          "credibility_flags": [
+            "高可信来源"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "netanyahuoff",
+      "theme": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid ｜ 关键词：netanyahu / offers / prime / israeli",
+      "score": 8.83,
+      "tags": [
+        "geopolitics"
+      ],
+      "direction": "中性",
+      "certainty": "中",
+      "importance": "★★★★★",
+      "credibility_score": 0.86,
+      "credibility_label": "高",
+      "confirmed_source_count": 2,
+      "official_confirmation": false,
+      "credibility_notes": [
+        "有2家可靠来源交叉验证"
+      ],
+      "representative": {
+        "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+        "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+        "source": "FT World",
+        "category": "geopolitics",
+        "region": "global",
+        "source_weight": 1.35,
+        "published_at": "2026-11-28T18:05:51",
+        "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+        "content": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+        "official_source": false,
+        "source_domain": "ft.com",
+        "credibility_score": 0.76,
+        "credibility_label": "中",
+        "credibility_flags": [
+          "高可信来源"
+        ]
+      },
+      "articles": [
+        {
+          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+          "source": "Al Jazeera",
+          "category": "geopolitics",
+          "region": "global",
+          "source_weight": 1.15,
+          "published_at": "2026-11-28T18:48:52",
+          "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+          "content": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+          "official_source": false,
+          "source_domain": "aljazeera.com",
+          "credibility_score": 0.76,
+          "credibility_label": "中",
+          "credibility_flags": [
+            "高可信来源"
+          ]
+        },
+        {
+          "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+          "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+          "source": "FT World",
+          "category": "geopolitics",
+          "region": "global",
+          "source_weight": 1.35,
+          "published_at": "2026-11-28T18:05:51",
+          "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+          "content": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+          "official_source": false,
+          "source_domain": "ft.com",
+          "credibility_score": 0.76,
+          "credibility_label": "中",
+          "credibility_flags": [
+            "高可信来源"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "202629",
+      "theme": "中国人民银行公告﹝2026﹞第29号 ｜ 关键词：2026",
+      "score": 8.74,
+      "tags": [
+        "macro"
+      ],
+      "direction": "中性",
+      "certainty": "高",
+      "importance": "★★★★★",
+      "credibility_score": 0.99,
+      "credibility_label": "高",
+      "confirmed_source_count": 1,
+      "official_confirmation": true,
+      "credibility_notes": [
+        "有官方源确认"
+      ],
+      "representative": {
+        "title": "中国人民银行公告﹝2026﹞第29号",
+        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112014315654038/index.html",
+        "source": "PBOC Official Page",
+        "category": "macro",
+        "region": "china",
+        "source_weight": 1.45,
+        "published_at": "2026-11-28T20:47:27",
+        "summary": "官方网页抓取：中国人民银行公告﹝2026﹞第29号",
+        "content": "官方网页抓取：中国人民银行公告﹝2026﹞第29号",
+        "official_source": true,
+        "source_domain": "pbc.gov.cn",
+        "credibility_score": 0.99,
+        "credibility_label": "高",
+        "credibility_flags": [
+          "官方源",
+          "高可信来源"
+        ]
+      },
+      "articles": [
+        {
+          "title": "中国人民银行公告﹝2026﹞第29号",
+          "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026112014315654038/index.html",
+          "source": "PBOC Official Page",
+          "category": "macro",
+          "region": "china",
+          "source_weight": 1.45,
+          "published_at": "2026-11-28T20:47:27",
+          "summary": "官方网页抓取：中国人民银行公告﹝2026﹞第29号",
+          "content": "官方网页抓取：中国人民银行公告﹝2026﹞第29号",
+          "official_source": true,
+          "source_domain": "pbc.gov.cn",
+          "credibility_score": 0.99,
+          "credibility_label": "高",
+          "credibility_flags": [
+            "官方源",
+            "高可信来源"
+          ]
+        }
+      ]
     }
   ],
   "watchlist": {
-    "generated_at_utc": "2026-11-27T21:50:45",
+    "generated_at_utc": "2026-11-28T20:47:27",
     "active_count": 9,
     "triggered_count": 6,
     "expired_count": 0,
@@ -17431,369 +17521,14 @@
         "source": "config",
         "status": "active",
         "created_at_utc": "2026-04-26T02:31:49",
-        "trigger_count": 139,
+        "trigger_count": 140,
         "keywords": [],
         "definition_hash": "fdf37d368c7c",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
         "last_observed": "gold_pct=0.0",
         "observed": "gold_pct=0.0",
         "condition_text": "gold_pct < 10"
-      },
-      {
-        "id": "event-1c6fbf7dc2dc",
-        "type": "event_followup",
-        "title": "跟踪：Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations - Reuters",
-        "keywords": [
-          "energy",
-          "markets",
-          "aramco",
-          "attack",
-          "finnhub",
-          "halts",
-          "jazan",
-          "kills",
-          "on"
-        ],
-        "tokens": [
-          "aramco",
-          "attack",
-          "energy",
-          "finnhub",
-          "halts",
-          "jazan",
-          "kills",
-          "on",
-          "operations",
-          "refinery",
-          "reuters",
-          "saudi",
-          "some",
-          "worker",
-          "关键词"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-26T22:09:55",
-        "expires_at_utc": "2026-12-03T22:09:55",
-        "status": "triggered",
-        "source": "auto_event",
-        "repeat": false,
-        "enabled": true,
-        "trigger_count": 1,
-        "definition_hash": "f7baf4a4a9d8",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
-        "observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "condition_text": "新闻再次出现或关键词命中：energy / markets / aramco / attack / finnhub / halts / jazan / kills / on"
-      },
-      {
-        "id": "event-446b4f67b198",
-        "type": "event_followup",
-        "title": "跟踪：Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-        "keywords": [
-          "technology",
-          "macro",
-          "above",
-          "after",
-          "at",
-          "back",
-          "booth",
-          "business",
-          "calif",
-          "chain"
-        ],
-        "tokens": [
-          "above",
-          "after",
-          "at",
-          "back",
-          "booth",
-          "business",
-          "calif",
-          "chain",
-          "co",
-          "company",
-          "denny",
-          "eating",
-          "founded",
-          "had",
-          "have",
-          "he",
-          "his",
-          "honoring",
-          "huang",
-          "in",
-          "is",
-          "it",
-          "jensen",
-          "jose",
-          "macro",
-          "mr",
-          "nvidia",
-          "nyt",
-          "plaque",
-          "reinstated",
-          "restored",
-          "said",
-          "san",
-          "so",
-          "technology",
-          "there",
-          "to",
-          "was",
-          "while",
-          "关键词"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-26T22:09:55",
-        "expires_at_utc": "2026-12-03T22:09:55",
-        "status": "triggered",
-        "source": "auto_event",
-        "repeat": false,
-        "enabled": true,
-        "trigger_count": 1,
-        "definition_hash": "3bb7fb085819",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_observed": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》；中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
-        "observed": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》；中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "condition_text": "新闻再次出现或关键词命中：technology / macro / above / after / at / back / booth / business / calif / chain"
-      },
-      {
-        "id": "event-798f138cc4aa",
-        "type": "event_followup",
-        "title": "跟踪：Sandisk’s 8-for-1 Split Is Done. Here’s What Investors Should Do Next.",
-        "keywords": [
-          "technology",
-          "markets",
-          "19",
-          "2026",
-          "2027",
-          "2028",
-          "378",
-          "52",
-          "6x",
-          "70"
-        ],
-        "tokens": [
-          "19",
-          "2026",
-          "2027",
-          "2028",
-          "378",
-          "52",
-          "6x",
-          "70",
-          "accessible",
-          "ai",
-          "at",
-          "attractive",
-          "be",
-          "business",
-          "but",
-          "change",
-          "company",
-          "completed",
-          "contracts",
-          "covering",
-          "customer",
-          "demand",
-          "do",
-          "doesn",
-          "done",
-          "down",
-          "driven",
-          "falling",
-          "fiscal",
-          "flash",
-          "focus",
-          "fool",
-          "growth",
-          "half",
-          "here",
-          "high",
-          "investors",
-          "is",
-          "it",
-          "its"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-26T22:09:55",
-        "expires_at_utc": "2026-12-03T22:09:55",
-        "status": "triggered",
-        "source": "auto_event",
-        "repeat": false,
-        "enabled": true,
-        "trigger_count": 1,
-        "definition_hash": "d80866ee88fe",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
-        "observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》",
-        "condition_text": "新闻再次出现或关键词命中：technology / markets / 19 / 2026 / 2027 / 2028 / 378 / 52 / 6x / 70"
-      },
-      {
-        "id": "event-94ad4225bea4",
-        "type": "event_followup",
-        "title": "跟踪：Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify",
-        "keywords": [
-          "geopolitics",
-          "energy",
-          "macro",
-          "actions",
-          "as",
-          "attacks",
-          "avoid",
-          "called",
-          "caution",
-          "chief",
-          "cnbc"
-        ],
-        "tokens": [
-          "actions",
-          "as",
-          "attacks",
-          "avoid",
-          "called",
-          "caution",
-          "chief",
-          "cnbc",
-          "could",
-          "energy",
-          "expand",
-          "geopolitics",
-          "infrastructure",
-          "intensify",
-          "macro",
-          "mark",
-          "nato",
-          "on",
-          "peaceful",
-          "rapid",
-          "resolution",
-          "russia",
-          "rutte",
-          "that",
-          "to",
-          "trump",
-          "ukraine",
-          "urged",
-          "war",
-          "world",
-          "关键词"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-26T22:09:55",
-        "expires_at_utc": "2026-12-03T22:09:55",
-        "status": "triggered",
-        "source": "auto_event",
-        "repeat": false,
-        "enabled": true,
-        "trigger_count": 1,
-        "definition_hash": "facb0a57071c",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
-        "observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》",
-        "condition_text": "新闻再次出现或关键词命中：geopolitics / energy / macro / actions / as / attacks / avoid / called / caution / chief / cnbc"
-      },
-      {
-        "id": "event-3d43ecf4685f",
-        "type": "event_followup",
-        "title": "跟踪：Two Italians killed in drone strike on Kuwait",
-        "keywords": [
-          "geopolitics",
-          "are",
-          "deaths",
-          "drone",
-          "exchanging",
-          "fire",
-          "first",
-          "ft"
-        ],
-        "tokens": [
-          "are",
-          "deaths",
-          "drone",
-          "exchanging",
-          "fire",
-          "first",
-          "ft",
-          "geopolitics",
-          "gulf",
-          "in",
-          "iran",
-          "italians",
-          "killed",
-          "kuwait",
-          "month",
-          "on",
-          "reported",
-          "restarted",
-          "since",
-          "strike",
-          "this",
-          "two",
-          "us",
-          "workers",
-          "world",
-          "关键词"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-26T22:09:55",
-        "expires_at_utc": "2026-12-03T22:09:55",
-        "status": "triggered",
-        "source": "auto_event",
-        "repeat": false,
-        "enabled": true,
-        "trigger_count": 1,
-        "definition_hash": "f49bacfde495",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
-        "observed": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-        "condition_text": "新闻再次出现或关键词命中：geopolitics / are / deaths / drone / exchanging / fire / first / ft"
-      }
-    ],
-    "new_items": [
-      {
-        "id": "event-766dea40aac2",
-        "type": "event_followup",
-        "title": "跟踪：Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
-        "keywords": [
-          "geopolitics",
-          "markets",
-          "chief",
-          "finnhub",
-          "hamas",
-          "israeli",
-          "of",
-          "reuters",
-          "says"
-        ],
-        "tokens": [
-          "chief",
-          "finnhub",
-          "geopolitics",
-          "hamas",
-          "israeli",
-          "of",
-          "reuters",
-          "says",
-          "son",
-          "strike",
-          "survives",
-          "关键词"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
-        "source": "auto_event",
-        "repeat": false,
-        "observed": "从本次日报新增",
-        "condition_text": "新闻再次出现或关键词命中：geopolitics / markets / chief / finnhub / hamas / israeli / of / reuters / says"
       },
       {
         "id": "event-4114c2f65563",
@@ -17851,11 +17586,61 @@
         "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
         "created_at_utc": "2026-11-27T21:50:45",
         "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
+        "status": "triggered",
         "source": "auto_event",
         "repeat": false,
-        "observed": "从本次日报新增",
+        "enabled": true,
+        "trigger_count": 1,
+        "definition_hash": "d5ad738cbb3b",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
+        "observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
         "condition_text": "新闻再次出现或关键词命中：energy / technology / markets / macro / age / agency / anyway / are / birol / business / but / centers"
+      },
+      {
+        "id": "event-766dea40aac2",
+        "type": "event_followup",
+        "title": "跟踪：Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
+        "keywords": [
+          "geopolitics",
+          "markets",
+          "chief",
+          "finnhub",
+          "hamas",
+          "israeli",
+          "of",
+          "reuters",
+          "says"
+        ],
+        "tokens": [
+          "chief",
+          "finnhub",
+          "geopolitics",
+          "hamas",
+          "israeli",
+          "of",
+          "reuters",
+          "says",
+          "son",
+          "strike",
+          "survives",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-27T21:50:45",
+        "expires_at_utc": "2026-12-04T21:50:45",
+        "status": "triggered",
+        "source": "auto_event",
+        "repeat": false,
+        "enabled": true,
+        "trigger_count": 1,
+        "definition_hash": "a54b7c3594d0",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
+        "observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / markets / chief / finnhub / hamas / israeli / of / reuters / says"
       },
       {
         "id": "event-fe031014a2c8",
@@ -17885,44 +17670,17 @@
         "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
         "created_at_utc": "2026-11-27T21:50:45",
         "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
+        "status": "triggered",
         "source": "auto_event",
         "repeat": false,
-        "observed": "从本次日报新增",
+        "enabled": true,
+        "trigger_count": 1,
+        "definition_hash": "5e29a8f2f751",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
+        "observed": "Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
         "condition_text": "新闻再次出现或关键词命中：macro / 2026 / official / page / pboc / 中国人民银行发布 / 中国金融稳定报告 / 关键词"
-      },
-      {
-        "id": "event-b32fdbd98a8c",
-        "type": "event_followup",
-        "title": "跟踪：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "keywords": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "大额存单管理办法",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "tokens": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "大额存单管理办法",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
-        "source": "auto_event",
-        "repeat": false,
-        "observed": "从本次日报新增",
-        "condition_text": "新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 大额存单管理办法 / 官方网页抓取 / 答记者问"
       },
       {
         "id": "event-65db707d4fdc",
@@ -17951,11 +17709,336 @@
         "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
         "created_at_utc": "2026-11-27T21:50:45",
         "expires_at_utc": "2026-12-04T21:50:45",
+        "status": "triggered",
+        "source": "auto_event",
+        "repeat": false,
+        "enabled": true,
+        "trigger_count": 1,
+        "definition_hash": "d47350238a6b",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_observed": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
+        "observed": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号",
+        "condition_text": "新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 人民币存贷款利率管理规定 / 官方网页抓取 / 答记者问"
+      },
+      {
+        "id": "event-b32fdbd98a8c",
+        "type": "event_followup",
+        "title": "跟踪：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
+        "keywords": [
+          "macro",
+          "official",
+          "page",
+          "pboc",
+          "中国人民银行有关部门负责人就",
+          "大额存单管理办法",
+          "官方网页抓取",
+          "答记者问"
+        ],
+        "tokens": [
+          "macro",
+          "official",
+          "page",
+          "pboc",
+          "中国人民银行有关部门负责人就",
+          "大额存单管理办法",
+          "官方网页抓取",
+          "答记者问"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-27T21:50:45",
+        "expires_at_utc": "2026-12-04T21:50:45",
+        "status": "triggered",
+        "source": "auto_event",
+        "repeat": false,
+        "enabled": true,
+        "trigger_count": 1,
+        "definition_hash": "577eb9bbd86a",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_observed": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
+        "observed": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号",
+        "condition_text": "新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 大额存单管理办法 / 官方网页抓取 / 答记者问"
+      }
+    ],
+    "new_items": [
+      {
+        "id": "event-8eff6b45c6af",
+        "type": "event_followup",
+        "title": "跟踪：Dozens killed in Myanmar military strikes on wedding venue and school",
+        "keywords": [
+          "geopolitics",
+          "markets",
+          "across",
+          "air",
+          "asian",
+          "bbc",
+          "by",
+          "civilians",
+          "days",
+          "dozens"
+        ],
+        "tokens": [
+          "across",
+          "air",
+          "asian",
+          "bbc",
+          "by",
+          "civilians",
+          "days",
+          "dozens",
+          "east",
+          "geopolitics",
+          "government",
+          "have",
+          "in",
+          "killed",
+          "military",
+          "myanmar",
+          "nation",
+          "of",
+          "on",
+          "recent",
+          "school",
+          "south",
+          "strikes",
+          "venue",
+          "wedding",
+          "world",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
         "status": "active",
         "source": "auto_event",
         "repeat": false,
         "observed": "从本次日报新增",
-        "condition_text": "新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 人民币存贷款利率管理规定 / 官方网页抓取 / 答记者问"
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / markets / across / air / asian / bbc / by / civilians / days / dozens"
+      },
+      {
+        "id": "event-145252810286",
+        "type": "event_followup",
+        "title": "跟踪：UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+        "keywords": [
+          "geopolitics",
+          "markets",
+          "after",
+          "albanese",
+          "arrives",
+          "barred",
+          "costa",
+          "entry",
+          "finnhub"
+        ],
+        "tokens": [
+          "after",
+          "albanese",
+          "arrives",
+          "barred",
+          "costa",
+          "entry",
+          "finnhub",
+          "geopolitics",
+          "her",
+          "in",
+          "mexico",
+          "rapporteur",
+          "reuters",
+          "rica",
+          "un",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false,
+        "observed": "从本次日报新增",
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / markets / after / albanese / arrives / barred / costa / entry / finnhub"
+      },
+      {
+        "id": "event-38659b4b9787",
+        "type": "event_followup",
+        "title": "跟踪：U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "keywords": [
+          "geopolitics",
+          "energy",
+          "macro",
+          "abraham",
+          "aircraft",
+          "by",
+          "carrier",
+          "centcom",
+          "claim",
+          "claims",
+          "cnbc"
+        ],
+        "tokens": [
+          "abraham",
+          "aircraft",
+          "by",
+          "carrier",
+          "centcom",
+          "claim",
+          "claims",
+          "cnbc",
+          "country",
+          "day",
+          "denied",
+          "denies",
+          "energy",
+          "first",
+          "forces",
+          "geopolitics",
+          "head",
+          "his",
+          "hormuz",
+          "iran",
+          "lincoln",
+          "macro",
+          "navy",
+          "of",
+          "on",
+          "over",
+          "strike",
+          "struck",
+          "that",
+          "tolls",
+          "uss",
+          "war",
+          "world",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false,
+        "observed": "从本次日报新增",
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / energy / macro / abraham / aircraft / by / carrier / centcom / claim / claims / cnbc"
+      },
+      {
+        "id": "event-bae6b4f35755",
+        "type": "event_followup",
+        "title": "跟踪：The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "keywords": [
+          "geopolitics",
+          "energy",
+          "markets",
+          "as",
+          "began",
+          "cnbc",
+          "coming",
+          "could",
+          "east",
+          "expectations"
+        ],
+        "tokens": [
+          "as",
+          "began",
+          "cnbc",
+          "coming",
+          "could",
+          "east",
+          "energy",
+          "expectations",
+          "exports",
+          "first",
+          "geopolitics",
+          "have",
+          "in",
+          "investors",
+          "iran",
+          "leading",
+          "middle",
+          "months",
+          "november",
+          "of",
+          "off",
+          "oil",
+          "prices",
+          "recovery",
+          "rising",
+          "see",
+          "shatter",
+          "since",
+          "sold",
+          "supply",
+          "surplus",
+          "surpluses",
+          "time",
+          "to",
+          "war",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false,
+        "observed": "从本次日报新增",
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / energy / markets / as / began / cnbc / coming / could / east / expectations"
+      },
+      {
+        "id": "event-d91fda1d559f",
+        "type": "event_followup",
+        "title": "跟踪：Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+        "keywords": [
+          "geopolitics",
+          "after",
+          "as",
+          "attempts",
+          "bid",
+          "cling",
+          "coalition",
+          "compromise",
+          "eisenkot"
+        ],
+        "tokens": [
+          "after",
+          "as",
+          "attempts",
+          "bid",
+          "cling",
+          "coalition",
+          "compromise",
+          "eisenkot",
+          "election",
+          "first",
+          "ft",
+          "geopolitics",
+          "grand",
+          "he",
+          "in",
+          "inconclusive",
+          "israeli",
+          "minister",
+          "netanyahu",
+          "offers",
+          "potential",
+          "power",
+          "premier",
+          "presents",
+          "prime",
+          "results",
+          "rival",
+          "to",
+          "turn",
+          "world",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false,
+        "observed": "从本次日报新增",
+        "condition_text": "新闻再次出现或关键词命中：geopolitics / after / as / attempts / bid / cling / coalition / compromise / eisenkot"
       }
     ],
     "active_items": [
@@ -17975,7 +18058,7 @@
         "trigger_count": 31,
         "keywords": [],
         "definition_hash": "8409b5007718",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
         "last_triggered_at_utc": "2026-07-14T14:54:54",
         "last_observed": "growth_tech_pct=0.0"
       },
@@ -17995,7 +18078,7 @@
         "trigger_count": 39,
         "keywords": [],
         "definition_hash": "3020b554e980",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
         "last_triggered_at_utc": "2026-07-16T15:04:30",
         "last_observed": "direct_ai_pct=0.0"
       },
@@ -18012,11 +18095,11 @@
         "source": "config",
         "status": "active",
         "created_at_utc": "2026-04-26T02:31:49",
-        "trigger_count": 139,
+        "trigger_count": 140,
         "keywords": [],
         "definition_hash": "fdf37d368c7c",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
-        "last_triggered_at_utc": "2026-11-27T21:50:45",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
+        "last_triggered_at_utc": "2026-11-28T20:47:27",
         "last_observed": "gold_pct=0.0"
       },
       {
@@ -18035,196 +18118,274 @@
         "trigger_count": 5,
         "keywords": [],
         "definition_hash": "114e8c4085ea",
-        "last_checked_at_utc": "2026-11-27T21:50:45",
+        "last_checked_at_utc": "2026-11-28T20:47:27",
         "last_triggered_at_utc": "2026-06-27T14:44:18",
         "last_observed": "gold_pct=0.0"
       },
       {
-        "id": "event-4114c2f65563",
+        "id": "event-8eff6b45c6af",
         "type": "event_followup",
-        "title": "跟踪：Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+        "title": "跟踪：Dozens killed in Myanmar military strikes on wedding venue and school",
         "keywords": [
-          "energy",
-          "technology",
+          "geopolitics",
           "markets",
-          "macro",
-          "age",
-          "agency",
-          "anyway",
-          "are",
-          "birol",
-          "business",
-          "but",
-          "centers"
+          "across",
+          "air",
+          "asian",
+          "bbc",
+          "by",
+          "civilians",
+          "days",
+          "dozens"
         ],
         "tokens": [
-          "age",
-          "agency",
-          "anyway",
-          "are",
-          "birol",
-          "business",
-          "but",
-          "centers",
-          "chief",
-          "clean",
-          "climate",
-          "data",
-          "driving",
-          "electricity",
-          "energy",
-          "fatih",
-          "forces",
-          "head",
-          "imploded",
-          "international",
-          "macro",
-          "nyt",
+          "across",
+          "air",
+          "asian",
+          "bbc",
+          "by",
+          "civilians",
+          "days",
+          "dozens",
+          "east",
+          "geopolitics",
+          "government",
+          "have",
+          "in",
+          "killed",
+          "military",
+          "myanmar",
+          "nation",
           "of",
           "on",
-          "rolls",
-          "said",
-          "says",
-          "security",
-          "talks",
-          "technology",
-          "that",
-          "transition",
+          "recent",
+          "school",
+          "south",
+          "strikes",
+          "venue",
+          "wedding",
+          "world",
           "关键词"
         ],
         "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
         "status": "active",
         "source": "auto_event",
         "repeat": false
       },
       {
-        "id": "event-766dea40aac2",
+        "id": "event-d91fda1d559f",
         "type": "event_followup",
-        "title": "跟踪：Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
+        "title": "跟踪：Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+        "keywords": [
+          "geopolitics",
+          "after",
+          "as",
+          "attempts",
+          "bid",
+          "cling",
+          "coalition",
+          "compromise",
+          "eisenkot"
+        ],
+        "tokens": [
+          "after",
+          "as",
+          "attempts",
+          "bid",
+          "cling",
+          "coalition",
+          "compromise",
+          "eisenkot",
+          "election",
+          "first",
+          "ft",
+          "geopolitics",
+          "grand",
+          "he",
+          "in",
+          "inconclusive",
+          "israeli",
+          "minister",
+          "netanyahu",
+          "offers",
+          "potential",
+          "power",
+          "premier",
+          "presents",
+          "prime",
+          "results",
+          "rival",
+          "to",
+          "turn",
+          "world",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false
+      },
+      {
+        "id": "event-bae6b4f35755",
+        "type": "event_followup",
+        "title": "跟踪：The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "keywords": [
+          "geopolitics",
+          "energy",
+          "markets",
+          "as",
+          "began",
+          "cnbc",
+          "coming",
+          "could",
+          "east",
+          "expectations"
+        ],
+        "tokens": [
+          "as",
+          "began",
+          "cnbc",
+          "coming",
+          "could",
+          "east",
+          "energy",
+          "expectations",
+          "exports",
+          "first",
+          "geopolitics",
+          "have",
+          "in",
+          "investors",
+          "iran",
+          "leading",
+          "middle",
+          "months",
+          "november",
+          "of",
+          "off",
+          "oil",
+          "prices",
+          "recovery",
+          "rising",
+          "see",
+          "shatter",
+          "since",
+          "sold",
+          "supply",
+          "surplus",
+          "surpluses",
+          "time",
+          "to",
+          "war",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false
+      },
+      {
+        "id": "event-38659b4b9787",
+        "type": "event_followup",
+        "title": "跟踪：U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "keywords": [
+          "geopolitics",
+          "energy",
+          "macro",
+          "abraham",
+          "aircraft",
+          "by",
+          "carrier",
+          "centcom",
+          "claim",
+          "claims",
+          "cnbc"
+        ],
+        "tokens": [
+          "abraham",
+          "aircraft",
+          "by",
+          "carrier",
+          "centcom",
+          "claim",
+          "claims",
+          "cnbc",
+          "country",
+          "day",
+          "denied",
+          "denies",
+          "energy",
+          "first",
+          "forces",
+          "geopolitics",
+          "head",
+          "his",
+          "hormuz",
+          "iran",
+          "lincoln",
+          "macro",
+          "navy",
+          "of",
+          "on",
+          "over",
+          "strike",
+          "struck",
+          "that",
+          "tolls",
+          "uss",
+          "war",
+          "world",
+          "关键词"
+        ],
+        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
+        "status": "active",
+        "source": "auto_event",
+        "repeat": false
+      },
+      {
+        "id": "event-145252810286",
+        "type": "event_followup",
+        "title": "跟踪：UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
         "keywords": [
           "geopolitics",
           "markets",
-          "chief",
-          "finnhub",
-          "hamas",
-          "israeli",
-          "of",
-          "reuters",
-          "says"
+          "after",
+          "albanese",
+          "arrives",
+          "barred",
+          "costa",
+          "entry",
+          "finnhub"
         ],
         "tokens": [
-          "chief",
+          "after",
+          "albanese",
+          "arrives",
+          "barred",
+          "costa",
+          "entry",
           "finnhub",
           "geopolitics",
-          "hamas",
-          "israeli",
-          "of",
+          "her",
+          "in",
+          "mexico",
+          "rapporteur",
           "reuters",
-          "says",
-          "son",
-          "strike",
-          "survives",
+          "rica",
+          "un",
           "关键词"
         ],
         "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
-        "source": "auto_event",
-        "repeat": false
-      },
-      {
-        "id": "event-fe031014a2c8",
-        "type": "event_followup",
-        "title": "跟踪：中国人民银行发布《中国金融稳定报告（2026）》",
-        "keywords": [
-          "macro",
-          "2026",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行发布",
-          "中国金融稳定报告",
-          "关键词"
-        ],
-        "tokens": [
-          "2026",
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行发布",
-          "中国金融稳定报告",
-          "关键词",
-          "官方网页抓取"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
-        "source": "auto_event",
-        "repeat": false
-      },
-      {
-        "id": "event-65db707d4fdc",
-        "type": "event_followup",
-        "title": "跟踪：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问",
-        "keywords": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "人民币存贷款利率管理规定",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "tokens": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "人民币存贷款利率管理规定",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
-        "status": "active",
-        "source": "auto_event",
-        "repeat": false
-      },
-      {
-        "id": "event-b32fdbd98a8c",
-        "type": "event_followup",
-        "title": "跟踪：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问",
-        "keywords": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "大额存单管理办法",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "tokens": [
-          "macro",
-          "official",
-          "page",
-          "pboc",
-          "中国人民银行有关部门负责人就",
-          "大额存单管理办法",
-          "官方网页抓取",
-          "答记者问"
-        ],
-        "action": "如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-        "created_at_utc": "2026-11-27T21:50:45",
-        "expires_at_utc": "2026-12-04T21:50:45",
+        "created_at_utc": "2026-11-28T20:47:27",
+        "expires_at_utc": "2026-12-05T20:47:27",
         "status": "active",
         "source": "auto_event",
         "repeat": false
@@ -18232,17 +18393,17 @@
     ],
     "lines": [
       "- 已触发｜黄金仓位低于保险仓下限｜条件：gold_pct < 10｜当前：gold_pct=0.0｜动作：复核是否需要把新增资金的一部分补回黄金保险仓；仍需看价格、溢价和组合整体仓位。",
-      "- 已触发｜跟踪：Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations - Reuters｜条件：新闻再次出现或关键词命中：energy / markets / aramco / attack / finnhub / halts / jazan / kills / on｜当前：Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 已触发｜跟踪：Jensen Huang Is Back, and So Is His Plaque at Denny’s｜条件：新闻再次出现或关键词命中：technology / macro / above / after / at / back / booth / business / calif / chain｜当前：Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》；中国人民银行有关部门负责人就 《大额存单管理办法》答记者问｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 已触发｜跟踪：Sandisk’s 8-for-1 Split Is Done. Here’s What Investors Should Do Next.｜条件：新闻再次出现或关键词命中：technology / markets / 19 / 2026 / 2027 / 2028 / 378 / 52 / 6x / 70｜当前：Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 已触发｜跟踪：Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify｜条件：新闻再次出现或关键词命中：geopolitics / energy / macro / actions / as / attacks / avoid / called / caution / chief / cnbc｜当前：Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；中国人民银行发布《中国金融稳定报告（2026）》｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 已触发｜跟踪：Two Italians killed in drone strike on Kuwait｜条件：新闻再次出现或关键词命中：geopolitics / are / deaths / drone / exchanging / fire / first / ft｜当前：Son of Hamas chief survives Israeli strike, Hamas says - Reuters；Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says；Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 新增跟踪｜跟踪：Son of Hamas chief survives Israeli strike, Hamas says - Reuters｜条件：新闻再次出现或关键词命中：geopolitics / markets / chief / finnhub / hamas / israeli / of / reuters / says｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 新增跟踪｜跟踪：Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says｜条件：新闻再次出现或关键词命中：energy / technology / markets / macro / age / agency / anyway / are / birol / business / but / centers｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 新增跟踪｜跟踪：中国人民银行发布《中国金融稳定报告（2026）》｜条件：新闻再次出现或关键词命中：macro / 2026 / official / page / pboc / 中国人民银行发布 / 中国金融稳定报告 / 关键词｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 新增跟踪｜跟踪：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问｜条件：新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 大额存单管理办法 / 官方网页抓取 / 答记者问｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 新增跟踪｜跟踪：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问｜条件：新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 人民币存贷款利率管理规定 / 官方网页抓取 / 答记者问｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
-      "- 继续盯：9 条有效提醒；其中前 5 条：广义成长科技暴露触及上限；直接 AI 暴露触及上限；黄金仓位低于保险仓下限；黄金仓位高于保险仓上限；跟踪：Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says"
+      "- 已触发｜跟踪：Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says｜条件：新闻再次出现或关键词命中：energy / technology / markets / macro / age / agency / anyway / are / birol / business / but / centers｜当前：Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 已触发｜跟踪：Son of Hamas chief survives Israeli strike, Hamas says - Reuters｜条件：新闻再次出现或关键词命中：geopolitics / markets / chief / finnhub / hamas / israeli / of / reuters / says｜当前：Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 已触发｜跟踪：中国人民银行发布《中国金融稳定报告（2026）》｜条件：新闻再次出现或关键词命中：macro / 2026 / official / page / pboc / 中国人民银行发布 / 中国金融稳定报告 / 关键词｜当前：Dozens killed in Myanmar military strikes on wedding venue and school；UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 已触发｜跟踪：中国人民银行有关部门负责人就 《人民币存贷款利率管理规定》答记者问｜条件：新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 人民币存贷款利率管理规定 / 官方网页抓取 / 答记者问｜当前：U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 已触发｜跟踪：中国人民银行有关部门负责人就 《大额存单管理办法》答记者问｜条件：新闻再次出现或关键词命中：macro / official / page / pboc / 中国人民银行有关部门负责人就 / 大额存单管理办法 / 官方网页抓取 / 答记者问｜当前：U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；中国人民银行公告﹝2026﹞第29号｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 新增跟踪｜跟踪：Dozens killed in Myanmar military strikes on wedding venue and school｜条件：新闻再次出现或关键词命中：geopolitics / markets / across / air / asian / bbc / by / civilians / days / dozens｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 新增跟踪｜跟踪：UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters｜条件：新闻再次出现或关键词命中：geopolitics / markets / after / albanese / arrives / barred / costa / entry / finnhub｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 新增跟踪｜跟踪：U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls｜条件：新闻再次出现或关键词命中：geopolitics / energy / macro / abraham / aircraft / by / carrier / centcom / claim / claims / cnbc｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 新增跟踪｜跟踪：The Iran war could shatter rising expectations of surplus oil supply in coming months｜条件：新闻再次出现或关键词命中：geopolitics / energy / markets / as / began / cnbc / coming / could / east / expectations｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 新增跟踪｜跟踪：Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid｜条件：新闻再次出现或关键词命中：geopolitics / after / as / attempts / bid / cling / coalition / compromise / eisenkot｜当前：从本次日报新增｜动作：如果下次再次出现，检查是否已经从新闻走向价格确认；未确认则继续观察，不自动行动。",
+      "- 继续盯：9 条有效提醒；其中前 5 条：广义成长科技暴露触及上限；直接 AI 暴露触及上限；黄金仓位低于保险仓下限；黄金仓位高于保险仓上限；跟踪：Dozens killed in Myanmar military strikes on wedding venue and school"
     ]
   },
   "feishu_receipts": {
@@ -18274,14 +18435,14 @@
     "dashboard_html_path": "dashboard.html",
     "dashboard_html_uri": "",
     "dashboard_html_url": "https://qiqi-bi.github.io/daily-news-bot/",
-    "archive_url": "https://qiqi-bi.github.io/daily-news-bot/runs/2026-11-28-055042-run-2767-attempt-1/",
+    "archive_url": "https://qiqi-bi.github.io/daily-news-bot/runs/2026-11-29-044723-run-2768-attempt-1/",
     "archive_index_url": "https://qiqi-bi.github.io/daily-news-bot/archive.html"
   },
   "dashboard": {
     "enabled": true,
     "output_path": "dashboard.html",
     "public_url": "https://qiqi-bi.github.io/daily-news-bot/",
-    "archive_url": "https://qiqi-bi.github.io/daily-news-bot/runs/2026-11-28-055042-run-2767-attempt-1/",
+    "archive_url": "https://qiqi-bi.github.io/daily-news-bot/runs/2026-11-29-044723-run-2768-attempt-1/",
     "archive_index_url": "https://qiqi-bi.github.io/daily-news-bot/archive.html"
   }
 }
