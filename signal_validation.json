@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-11-28T20:47:27",
+  "updated_at_utc": "2026-11-29T21:11:13",
   "signals": [
+    {
+      "id": "20261129211113-industry_radar-wind_power_aidc-561560",
+      "created_at_utc": "2026-11-29T21:11:13",
+      "source": "industry_radar",
+      "theme": "风电/算力绿电",
+      "theme_key": "wind_power_aidc",
+      "priority": "今日关注",
+      "score": 3.0,
+      "code": "561560",
+      "name": "电力ETF",
+      "start_price": 1.252,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.162,
+      "observations": {}
+    },
     {
       "id": "20261128204727-industry_radar-wind_power_aidc-560390",
       "created_at_utc": "2026-11-28T20:47:27",
@@ -4976,7 +4992,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-candidate_pool-semiconductor-588200",
@@ -4992,7 +5022,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-semiconductor_materials-512480",
@@ -5008,7 +5052,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-semiconductor_materials-588200",
@@ -5024,7 +5082,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-helium_supply_chain-512480",
@@ -5040,7 +5112,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-helium_supply_chain-588200",
@@ -5056,7 +5142,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-tungsten_hexafluoride-512480",
@@ -5072,7 +5172,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-tungsten_hexafluoride-588200",
@@ -5088,7 +5202,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-photoresist_materials-512480",
@@ -5104,7 +5232,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-photoresist_materials-588200",
@@ -5120,7 +5262,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-advanced_packaging-512480",
@@ -5136,7 +5292,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-advanced_packaging-588200",
@@ -5152,7 +5322,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-optical_interconnect-512480",
@@ -5168,7 +5352,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.766,
+          "return_pct": 6.389,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 4.003,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261030182752-industry_radar-optical_interconnect-588200",
@@ -5184,7 +5382,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.065,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-11-29T21:11:13",
+          "elapsed_days": 30.11,
+          "price": 0.926,
+          "return_pct": 19.484,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 2.386,
+          "relative_return_pct": 17.098,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261029185008-candidate_pool-metals_gold-512400",
@@ -5208,7 +5420,11 @@
           "return_pct": -7.941,
           "hit": false,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -9.182,
+          "relative_hit": false
         }
       }
     },
@@ -5234,7 +5450,11 @@
           "return_pct": 0.89,
           "hit": true,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -0.351,
+          "relative_hit": false
         }
       }
     },
@@ -5260,7 +5480,11 @@
           "return_pct": 1.807,
           "hit": true,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": 0.566,
+          "relative_hit": true
         }
       }
     },
@@ -5286,7 +5510,11 @@
           "return_pct": -3.099,
           "hit": false,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -4.34,
+          "relative_hit": false
         }
       }
     },
@@ -5312,7 +5540,11 @@
           "return_pct": -3.404,
           "hit": false,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -4.645,
+          "relative_hit": false
         }
       }
     },
@@ -5338,7 +5570,11 @@
           "return_pct": 0.89,
           "hit": true,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -0.351,
+          "relative_hit": false
         }
       }
     },
@@ -5364,7 +5600,11 @@
           "return_pct": 1.807,
           "hit": true,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": 0.566,
+          "relative_hit": true
         }
       }
     },
@@ -5390,7 +5630,11 @@
           "return_pct": -7.941,
           "hit": false,
           "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF"
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.162,
+          "benchmark_return_pct": 1.241,
+          "relative_return_pct": -9.182,
+          "relative_hit": false
         }
       }
     },
@@ -10403,36 +10647,6 @@
           "relative_hit": false
         }
       }
-    },
-    {
-      "id": "20261013194655-industry_radar-wind_power_aidc-561560",
-      "created_at_utc": "2026-10-13T19:46:55",
-      "source": "industry_radar",
-      "theme": "风电/算力绿电",
-      "theme_key": "wind_power_aidc",
-      "priority": "今日关注",
-      "score": 3.0,
-      "code": "561560",
-      "name": "电力ETF",
-      "start_price": 1.264,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.114,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-12T20:41:12",
-          "elapsed_days": 30.04,
-          "price": 1.248,
-          "return_pct": -1.266,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.114,
-          "benchmark_return_pct": 0.0,
-          "relative_return_pct": -1.266,
-          "relative_hit": false
-        }
-      }
     }
   ],
   "rows": [
@@ -10624,13 +10838,13 @@
         "samples": 10,
         "hits": 0,
         "sum_return_pct": -115.41000000000001,
-        "relative_samples": 9,
+        "relative_samples": 10,
         "relative_hits": 0,
-        "sum_relative_return_pct": -73.742,
+        "sum_relative_return_pct": -82.924,
         "win_rate_pct": 0.0,
         "avg_return_pct": -11.541,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.194
+        "avg_relative_return_pct": -8.292
       },
       "t60": {
         "samples": 0,
@@ -10669,13 +10883,13 @@
         "samples": 10,
         "hits": 10,
         "sum_return_pct": 29.205000000000002,
-        "relative_samples": 8,
-        "relative_hits": 8,
-        "sum_relative_return_pct": 60.418,
+        "relative_samples": 10,
+        "relative_hits": 9,
+        "sum_relative_return_pct": 60.633,
         "win_rate_pct": 100.0,
         "avg_return_pct": 2.921,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 7.552
+        "relative_win_rate_pct": 90.0,
+        "avg_relative_return_pct": 6.063
       },
       "t60": {
         "samples": 0,
@@ -10714,13 +10928,13 @@
         "samples": 10,
         "hits": 10,
         "sum_return_pct": 29.205000000000002,
-        "relative_samples": 8,
-        "relative_hits": 8,
-        "sum_relative_return_pct": 60.418,
+        "relative_samples": 10,
+        "relative_hits": 9,
+        "sum_relative_return_pct": 60.633,
         "win_rate_pct": 100.0,
         "avg_return_pct": 2.921,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 7.552
+        "relative_win_rate_pct": 90.0,
+        "avg_relative_return_pct": 6.063
       },
       "t60": {
         "samples": 0,
@@ -10752,20 +10966,20 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "wind_power_aidc",
-      "theme": "风电/算力绿电",
-      "signals": 26,
+      "theme_key": "semiconductor",
+      "theme": "半导体",
+      "signals": 24,
       "t30": {
-        "samples": 9,
-        "hits": 3,
-        "sum_return_pct": -38.145,
-        "relative_samples": 9,
-        "relative_hits": 4,
-        "sum_relative_return_pct": -4.600999999999999,
-        "win_rate_pct": 33.3,
-        "avg_return_pct": -4.238,
-        "relative_win_rate_pct": 44.4,
-        "avg_relative_return_pct": -0.511
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
       },
       "t60": {
         "samples": 0,
@@ -10791,8 +11005,278 @@
         "relative_win_rate_pct": null,
         "avg_relative_return_pct": null
       },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "semiconductor_materials",
+      "theme": "半导体材料/卡脖子链",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "helium_supply_chain",
+      "theme": "氦气/电子特气",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "tungsten_hexafluoride",
+      "theme": "六氟化钨/前驱体",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "photoresist_materials",
+      "theme": "光刻胶/靶材",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "advanced_packaging",
+      "theme": "先进封装/玻璃基板",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "optical_interconnect",
+      "theme": "光通信/空心光纤/CPO",
+      "signals": 24,
+      "t30": {
+        "samples": 10,
+        "hits": 2,
+        "sum_return_pct": -63.537,
+        "relative_samples": 10,
+        "relative_hits": 2,
+        "sum_relative_return_pct": -40.641,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
       "score_delta": -2,
       "adjustment_basis": "T30"
     },
@@ -10804,13 +11288,13 @@
         "samples": 9,
         "hits": 0,
         "sum_return_pct": -109.433,
-        "relative_samples": 8,
+        "relative_samples": 9,
         "relative_hits": 0,
-        "sum_relative_return_pct": -67.765,
+        "sum_relative_return_pct": -76.947,
         "win_rate_pct": 0.0,
         "avg_return_pct": -12.159,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.471
+        "avg_relative_return_pct": -8.55
       },
       "t60": {
         "samples": 0,
@@ -10849,13 +11333,13 @@
         "samples": 9,
         "hits": 0,
         "sum_return_pct": -70.384,
-        "relative_samples": 7,
+        "relative_samples": 9,
         "relative_hits": 0,
-        "sum_relative_return_pct": -39.815000000000005,
+        "sum_relative_return_pct": -48.8,
         "win_rate_pct": 0.0,
         "avg_return_pct": -7.82,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -5.688
+        "avg_relative_return_pct": -5.422
       },
       "t60": {
         "samples": 0,
@@ -10887,20 +11371,20 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "semiconductor",
-      "theme": "半导体",
-      "signals": 24,
+      "theme_key": "wind_power_aidc",
+      "theme": "风电/算力绿电",
+      "signals": 26,
       "t30": {
         "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
+        "hits": 3,
+        "sum_return_pct": -36.879000000000005,
         "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
+        "relative_hits": 4,
+        "sum_relative_return_pct": -3.3349999999999995,
+        "win_rate_pct": 37.5,
+        "avg_return_pct": -4.61,
+        "relative_win_rate_pct": 50.0,
+        "avg_relative_return_pct": -0.417
       },
       "t60": {
         "samples": 0,
@@ -10926,278 +11410,8 @@
         "relative_win_rate_pct": null,
         "avg_relative_return_pct": null
       },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "semiconductor_materials",
-      "theme": "半导体材料/卡脖子链",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "helium_supply_chain",
-      "theme": "氦气/电子特气",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "tungsten_hexafluoride",
-      "theme": "六氟化钨/前驱体",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "photoresist_materials",
-      "theme": "光刻胶/靶材",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "advanced_packaging",
-      "theme": "先进封装/玻璃基板",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "optical_interconnect",
-      "theme": "光通信/空心光纤/CPO",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 0,
-        "sum_return_pct": -89.41,
-        "relative_samples": 8,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -61.742000000000004,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
       "score_delta": -2,
       "adjustment_basis": "T30"
     },
@@ -11392,9 +11606,9 @@
         "samples": 10,
         "win_rate_pct": 100.0,
         "avg_return_pct": 2.921,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 7.552,
-        "rank_score": 19.707,
+        "relative_win_rate_pct": 90.0,
+        "avg_relative_return_pct": 6.063,
+        "rank_score": 18.665,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11406,11 +11620,25 @@
         "samples": 10,
         "win_rate_pct": 100.0,
         "avg_return_pct": 2.921,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 7.552,
-        "rank_score": 19.707,
+        "relative_win_rate_pct": 90.0,
+        "avg_relative_return_pct": 6.063,
+        "rank_score": 18.665,
         "verdict": "保留加权",
         "action": "优先保留权重"
+      },
+      {
+        "theme_key": "wind_power_aidc",
+        "theme": "风电/算力绿电",
+        "signals": 26,
+        "basis": "T30",
+        "samples": 8,
+        "win_rate_pct": 37.5,
+        "avg_return_pct": -4.61,
+        "relative_win_rate_pct": 50.0,
+        "avg_relative_return_pct": -0.417,
+        "rank_score": 0.348,
+        "verdict": "降权观察",
+        "action": "降权复盘"
       },
       {
         "theme_key": "grid_storage_power",
@@ -11423,20 +11651,6 @@
         "relative_win_rate_pct": 50.0,
         "avg_relative_return_pct": -0.417,
         "rank_score": 0.348,
-        "verdict": "降权观察",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "wind_power_aidc",
-        "theme": "风电/算力绿电",
-        "signals": 26,
-        "basis": "T30",
-        "samples": 9,
-        "win_rate_pct": 33.3,
-        "avg_return_pct": -4.238,
-        "relative_win_rate_pct": 44.4,
-        "avg_relative_return_pct": -0.511,
-        "rank_score": 0.234,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
@@ -11497,6 +11711,104 @@
         "action": "降权复盘"
       },
       {
+        "theme_key": "semiconductor",
+        "theme": "半导体",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "semiconductor_materials",
+        "theme": "半导体材料/卡脖子链",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "helium_supply_chain",
+        "theme": "氦气/电子特气",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "tungsten_hexafluoride",
+        "theme": "六氟化钨/前驱体",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "photoresist_materials",
+        "theme": "光刻胶/靶材",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "advanced_packaging",
+        "theme": "先进封装/玻璃基板",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "optical_interconnect",
+        "theme": "光通信/空心光纤/CPO",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 10,
+        "win_rate_pct": 20.0,
+        "avg_return_pct": -6.354,
+        "relative_win_rate_pct": 20.0,
+        "avg_relative_return_pct": -4.064,
+        "rank_score": -5.699,
+        "verdict": "跑输基准降权",
+        "action": "降权复盘"
+      },
+      {
         "theme_key": "gold_real_rates",
         "theme": "黄金/实际利率",
         "signals": 14,
@@ -11533,8 +11845,8 @@
         "win_rate_pct": 0.0,
         "avg_return_pct": -7.82,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -5.688,
-        "rank_score": -10.302,
+        "avg_relative_return_pct": -5.422,
+        "rank_score": -10.115,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       },
@@ -11553,104 +11865,6 @@
         "action": "降权复盘"
       },
       {
-        "theme_key": "semiconductor",
-        "theme": "半导体",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "semiconductor_materials",
-        "theme": "半导体材料/卡脖子链",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "helium_supply_chain",
-        "theme": "氦气/电子特气",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "tungsten_hexafluoride",
-        "theme": "六氟化钨/前驱体",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "photoresist_materials",
-        "theme": "光刻胶/靶材",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "advanced_packaging",
-        "theme": "先进封装/玻璃基板",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "optical_interconnect",
-        "theme": "光通信/空心光纤/CPO",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -11.176,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.718,
-        "rank_score": -15.079,
-        "verdict": "跑输基准降权",
-        "action": "降权复盘"
-      },
-      {
         "theme_key": "metals_gold",
         "theme": "有色/黄金",
         "signals": 27,
@@ -11659,8 +11873,8 @@
         "win_rate_pct": 0.0,
         "avg_return_pct": -11.541,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.194,
-        "rank_score": -15.777,
+        "avg_relative_return_pct": -8.292,
+        "rank_score": -15.845,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       },
@@ -11673,16 +11887,16 @@
         "win_rate_pct": 0.0,
         "avg_return_pct": -12.159,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.471,
-        "rank_score": -16.589,
+        "avg_relative_return_pct": -8.55,
+        "rank_score": -16.644,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       }
     ],
     "lines": [
-      "- 红利低波：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。",
-      "- 红利低波/防御：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。",
-      "- 电网/储能/火电调峰：T30 样本 8，胜率 38%，均值 -4.61%，相对基准 -0.42%，动作：降权复盘。"
+      "- 红利低波：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +6.06%，动作：优先保留权重。",
+      "- 红利低波/防御：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +6.06%，动作：优先保留权重。",
+      "- 风电/算力绿电：T30 样本 8，胜率 38%，均值 -4.61%，相对基准 -0.42%，动作：降权复盘。"
     ],
     "best": {
       "theme_key": "dividend_lowvol",
@@ -11692,9 +11906,9 @@
       "samples": 10,
       "win_rate_pct": 100.0,
       "avg_return_pct": 2.921,
-      "relative_win_rate_pct": 100.0,
-      "avg_relative_return_pct": 7.552,
-      "rank_score": 19.707,
+      "relative_win_rate_pct": 90.0,
+      "avg_relative_return_pct": 6.063,
+      "rank_score": 18.665,
       "verdict": "保留加权",
       "action": "优先保留权重"
     },
@@ -11707,8 +11921,8 @@
       "win_rate_pct": 0.0,
       "avg_return_pct": -12.159,
       "relative_win_rate_pct": 0.0,
-      "avg_relative_return_pct": -8.471,
-      "rank_score": -16.589,
+      "avg_relative_return_pct": -8.55,
+      "rank_score": -16.644,
       "verdict": "跑输基准降权",
       "action": "降权复盘"
     }
@@ -11946,27 +12160,6 @@
       "score_delta": 1,
       "basis": "T30"
     },
-    "wind_power_aidc": {
-      "theme": "风电/算力绿电",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "resource_metals": {
-      "theme": "资源品/关键矿产",
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "hk_tech": {
-      "theme": "港股科技ETF",
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
     "semiconductor": {
       "theme": "半导体",
       "verdict": "跑输基准降权",
@@ -12013,6 +12206,27 @@
       "theme": "光通信/空心光纤/CPO",
       "verdict": "跑输基准降权",
       "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "resource_metals": {
+      "theme": "资源品/关键矿产",
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "hk_tech": {
+      "theme": "港股科技ETF",
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "wind_power_aidc": {
+      "theme": "风电/算力绿电",
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
       "score_delta": -2,
       "basis": "T30"
     },

@@ -4,11 +4,11 @@
 
 ## 30 秒总览
 
-- Dozens killed in Myanmar military strikes on wedding venue and school；主要影响：geopolitics, markets；方向：中性。
-- UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters；主要影响：geopolitics, markets；方向：中性。
-- U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls；主要影响：geopolitics, energy, macro；方向：分化。
-- The Iran war could shatter rising expectations of surplus oil supply in coming months；主要影响：geopolitics, energy, markets；方向：分化。
-- Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid；主要影响：geopolitics；方向：中性。
+- No breakthrough in Israel unity government talks；主要影响：geopolitics；方向：中性。
+- Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington；主要影响：geopolitics, macro；方向：中性。
+- Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction；主要影响：geopolitics, macro；方向：中性。
+- No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End；主要影响：geopolitics；方向：中性。
+- Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports；主要影响：geopolitics, markets；方向：分化。
 
 ## 市场价格快照
 
@@ -23,58 +23,46 @@
 
 ## 今日最重要的事件
 
-### 1. Dozens killed in Myanmar military strikes on wedding venue and school
-**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
+### 1. No breakthrough in Israel unity government talks
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 4 家；官方确认：否。
+**发生了什么：** Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority
+**为什么重要：** 该事件被 4 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters
-**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 3. U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 分化。
+### 2. Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington
+**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.
+**发生了什么：** Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. The Iran war could shatter rising expectations of surplus oil supply in coming months
-**一句话结论：** 这是一个与 geopolitics, energy, markets 相关的重要事件，市场方向偏向 分化。
+### 3. Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction
+**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.
+**发生了什么：** Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, markets 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：investingLive Americas FX news wrap 24 Nov: It’s a Wrap. Chip stocks slide. Anthropic breaks IPO price. USD lower.。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid
+### 4. No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End
 **一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results
+**发生了什么：** Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.
 **为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -83,32 +71,44 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 6. 中国人民银行公告﹝2026﹞第29号
-**一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 1 家；官方确认：是。
-**发生了什么：** 官方网页抓取：中国人民银行公告﹝2026﹞第29号
+### 5. Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports
+**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. " target="_self"> " title="" target="_blank"> " title="" target="_blank"> -->
+**一句话结论：** 这是一个与 markets 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 1 家；官方确认：是。
+**发生了什么：** 官方网页抓取：" target="_self"> " title="" target="_blank"> " title="" target="_blank"> -->
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中国人民银行发布《中国金融稳定报告（2026）》 / 2026年11月26日国内成品油价格调整 / 中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智 / 2026年11月26日国内成品油价格调整。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- Dozens killed in Myanmar military strikes on wedding venue and school ｜ 关键词：dozens / school / air / killed | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters ｜ 关键词：costa / albanese / rapporteur / barred | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls ｜ 关键词：struck / tolls / his / forces | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- The Iran war could shatter rising expectations of surplus oil supply in coming months ｜ 关键词：war / investors / middle / see | 近 7 天出现 1 次 | 上次出现：2026-11-24T22:56:23 | 近期标题：investingLive Americas FX news wrap 24 Nov: It’s a Wrap. Chip stocks slide. Anthropic breaks IPO price. USD lower.
-- Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid ｜ 关键词：netanyahu / offers / prime / israeli | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- 中国人民银行公告﹝2026﹞第29号 ｜ 关键词：2026 | 近 7 天出现 4 次 | 上次出现：2026-11-27T21:50:45 | 近期标题：中国人民银行发布《中国金融稳定报告（2026）》 / 2026年11月26日国内成品油价格调整 / 中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智
+- No breakthrough in Israel unity government talks ｜ 关键词：eisenkot / netanyahu / meeting / unity | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington ｜ 关键词：closer / madrid / pull / election | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction ｜ 关键词：used / forces / starlink / alleged | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End ｜ 关键词：talks / israel / minister / eisenkot | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports ｜ 关键词：war / group / february / iran | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- " target="_self"> " title="" target="_blank"> " title="" target="_blank"> --> ｜ 关键词：title / self / target / blank | 近 7 天出现 2 次 | 上次出现：2026-11-26T22:09:55 | 近期标题：中国人民银行行长潘功胜会见汇丰集团行政总裁艾桥智 / 2026年11月26日国内成品油价格调整
 
 ## 明天最该盯的 5 个信号
 
-1. Dozens killed in Myanmar military strikes on wedding venue and school 是否获得更多官方确认或实质性进展。
-2. UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters 是否获得更多官方确认或实质性进展。
-3. U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls 是否获得更多官方确认或实质性进展。
+1. No breakthrough in Israel unity government talks 是否获得更多官方确认或实质性进展。
+2. Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington 是否获得更多官方确认或实质性进展。
+3. Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -126,41 +126,46 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
-- 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
+- 宏观爆破风险低：暂未看到政策换挡、油价、美元、VIX和高估值资产形成共振。
+- 纪律：继续观察，不自动买卖。
 
-| 风险线 | 事实 | 推测 | 验证 | 失效 |
-|---|---|---|---|---|
-| 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
+### 固定框架
+
+- 先问谁被迫交易：谁要补保证金、谁现金流紧、谁必须卖资产换美元。
+- 再问谁有现金等打折：现金方只需要等，缺钱方才会被迫接受折价。
+- 政策只看传导链：降息、缩表、油价、美元、美债和VIX必须放在一起看。
+- 黄金短跌不等于避险失效：美元荒时，黄金可能先被卖掉换现金。
+- 用途是风险闸门：只决定追不追、等不等、留不留现金，不自动生成买卖。
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
+- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 最先看：航运/港口通道｜通道成本会不会变成全产业链成本？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| The Iran war could shatter rising expectations of surplus oil supply in coming months | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Dozens killed in Myanmar military strikes on wedding venue and school | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
-| UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| No breakthrough in Israel unity government talks | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；美元指数 +0.35% 上涨；VIX -11.16% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
-- 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
-- 最先盯：汇率+反内卷：涨价权｜1-3个月｜置信度 低。
-- 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
+- 今天没有生成强发酵预警卡；继续按核心事件、资源博弈和纪律面板观察。
+- 如果只有单一叙事，没有政策、订单或价格确认，先不升级。
 
-| 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
-|---|---|---|---|---|---|
-| 汇率+反内卷：涨价权（低） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 -0.72% 下跌；布伦特原油 -3.98% 下跌；黄金 +3.75% 上涨；美元指数 +0.35% 上涨。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
+### 固定框架
+
+- 左侧线索：先找约束变化，不等所有人都确认后再追。
+- 预测对象：只预测可能发酵的主线和验证条件，不预测必涨必跌。
+- 验证顺序：政策/订单/产能/价格/相对强弱，至少两项同向才升级。
+- 失效条件：如果核心约束被解除，或价格不确认，就降级观察。
+- 组合纪律：预测卡片只提醒你看什么，不直接替你买卖。
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -198,23 +203,23 @@
 | 电力 | 28 | 10次｜胜率 30%｜均值 -4.49%｜相对基准 -1.14% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | A股宽基/中国宏观 | 28 | 10次｜胜率 0%｜均值 -4.05%｜相对基准 -0.69% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 能源电力链 | 28 | 10次｜胜率 30%｜均值 -4.49%｜相对基准 -1.14% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 有色/黄金 | 27 | 10次｜胜率 0%｜均值 -11.54%｜相对基准 -8.19% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 红利低波 | 26 | 10次｜胜率 100%｜均值 +2.92%｜相对基准 +7.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
-| 红利低波/防御 | 26 | 10次｜胜率 100%｜均值 +2.92%｜相对基准 +7.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
-| 风电/算力绿电 | 26 | 9次｜胜率 33%｜均值 -4.24%｜相对基准 -0.51% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 有色/黄金 | 27 | 10次｜胜率 0%｜均值 -11.54%｜相对基准 -8.29% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
+| 红利低波 | 26 | 10次｜胜率 100%｜均值 +2.92%｜相对基准 +6.06% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 红利低波/防御 | 26 | 10次｜胜率 100%｜均值 +2.92%｜相对基准 +6.06% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 半导体 | 24 | 10次｜胜率 20%｜均值 -6.35%｜相对基准 -4.06% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
 
 ## 行业雷达命中率榜
 
-- 红利低波：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。
-- 红利低波/防御：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +7.55%，动作：优先保留权重。
-- 电网/储能/火电调峰：T30 样本 8，胜率 38%，均值 -4.61%，相对基准 -0.42%，动作：降权复盘。
+- 红利低波：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +6.06%，动作：优先保留权重。
+- 红利低波/防御：T30 样本 10，胜率 100%，均值 +2.92%，相对基准 +6.06%，动作：优先保留权重。
+- 风电/算力绿电：T30 样本 8，胜率 38%，均值 -4.61%，相对基准 -0.42%，动作：降权复盘。
 
 | 行业 | 窗口 | 样本 | 胜率 | 均值 | 相对基准 | 动作 |
 |---|---|---:|---:|---:|---:|---|
-| 红利低波 | T30 | 10 | 100% | +2.92% | +7.55% | 优先保留权重 |
-| 红利低波/防御 | T30 | 10 | 100% | +2.92% | +7.55% | 优先保留权重 |
+| 红利低波 | T30 | 10 | 100% | +2.92% | +6.06% | 优先保留权重 |
+| 红利低波/防御 | T30 | 10 | 100% | +2.92% | +6.06% | 优先保留权重 |
+| 风电/算力绿电 | T30 | 8 | 38% | -4.61% | -0.42% | 降权复盘 |
 | 电网/储能/火电调峰 | T30 | 8 | 38% | -4.61% | -0.42% | 降权复盘 |
-| 风电/算力绿电 | T30 | 9 | 33% | -4.24% | -0.51% | 降权复盘 |
 | AI电力底座 | T30 | 10 | 30% | -4.49% | -1.14% | 降权复盘 |
 | 电力 | T30 | 10 | 30% | -4.49% | -1.14% | 降权复盘 |
 | 能源电力链 | T30 | 10 | 30% | -4.49% | -1.14% | 降权复盘 |
@@ -241,13 +246,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-11-28T20:47:27 UTC / 2026-11-29T04:47:27 BJT。
-- 抓取窗口：2026-11-27T20:47:27 UTC → 2026-11-28T20:47:27 UTC。
-- 实际新闻：共 103 条；最早 2026-11-27T21:02:25，最新 2026-11-28T20:57:05；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 13/39；API 4/5；官方源 2/28；官方网页 4 条。
+- 生成时间：2026-11-29T21:11:13 UTC / 2026-11-30T05:11:13 BJT。
+- 抓取窗口：2026-11-28T21:11:13 UTC → 2026-11-29T21:11:13 UTC。
+- 实际新闻：共 91 条；最早 2026-11-28T21:11:15，最新 2026-11-29T21:11:13；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 14/39；API 4/5；官方源 2/28；官方网页 2 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：35 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 时间窗内无新内容的来源：33 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
 - 真实性过滤：已在聚类前拦截 1 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 5｜中 71｜低 27。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 剩余文章可信度分布：高 2｜中 73｜低 16。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
