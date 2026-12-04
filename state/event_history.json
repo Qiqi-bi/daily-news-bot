@@ -86253,5 +86253,237 @@
       "set",
       "关键词"
     ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "trumpsayshes",
+    "theme": "Trump says he ‘saw nothing criminal’ in Huang testimony ｜ 关键词：congress / trump / huang / nvidia",
+    "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+    "summary": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
+    "tags": [
+      "technology"
+    ],
+    "direction": "偏利多",
+    "importance": "★★★★★",
+    "score": 9.14,
+    "tokens": [
+      "bruising",
+      "chief",
+      "congress",
+      "criminal",
+      "defends",
+      "executive",
+      "he",
+      "hearing",
+      "huang",
+      "in",
+      "nothing",
+      "nvidia",
+      "president",
+      "saw",
+      "says",
+      "testimony",
+      "trump",
+      "us",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "johnboltonfo",
+    "theme": "John Bolton sentenced to six months in prison for mishandling classified documents ｜ 关键词：john / bolton / trump / six",
+    "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+    "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+    "tags": [],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.91,
+    "tokens": [
+      "asked",
+      "bolton",
+      "classified",
+      "department",
+      "district",
+      "documents",
+      "five",
+      "former",
+      "had",
+      "in",
+      "john",
+      "judge",
+      "justice",
+      "mishandling",
+      "months",
+      "of",
+      "official",
+      "order",
+      "prison",
+      "sentenced",
+      "serve",
+      "six",
+      "to",
+      "trump",
+      "us",
+      "years",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "event",
+    "theme": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+    "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+    "summary": "官方网页抓取：中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”...",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "中国人民银行和国际货币基金组织联合举办",
+      "人工智能",
+      "官方网页抓取",
+      "货币政策和金融稳定"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "event",
+    "theme": "中国人民银行举行新任局处级干部宪法宣誓仪式",
+    "title": "中国人民银行举行新任局处级干部宪法宣誓仪式",
+    "summary": "官方网页抓取：中国人民银行举行新任局处级干部宪法宣誓仪式",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "中国人民银行举行新任局处级干部宪法宣誓仪式",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "iranseekscol",
+    "theme": "Iran seeks collective cooperation as it hosts ECO summit months into war ｜ 关键词：nations / summit / officials / months",
+    "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+    "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+    "tags": [
+      "macro",
+      "geopolitics"
+    ],
+    "direction": "分化",
+    "importance": "★★★★★",
+    "score": 8.73,
+    "tokens": [
+      "10",
+      "as",
+      "blockade",
+      "by",
+      "collective",
+      "conflict",
+      "convene",
+      "cooperation",
+      "eco",
+      "hosts",
+      "in",
+      "inflation",
+      "into",
+      "iran",
+      "it",
+      "months",
+      "nations",
+      "naval",
+      "officials",
+      "sanctions",
+      "seeks",
+      "senior",
+      "summit",
+      "tehran",
+      "us",
+      "war",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "treasuryyiel",
+    "theme": "Treasury yields are falling Friday, but don’t blame the ugly jobs report ｜ 关键词：one / portfolio / fed / ugly",
+    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+    "tags": [
+      "macro",
+      "markets"
+    ],
+    "direction": "偏利空",
+    "importance": "★★★★★",
+    "score": 8.56,
+    "tokens": [
+      "are",
+      "blame",
+      "but",
+      "does",
+      "don",
+      "falling",
+      "fed",
+      "friday",
+      "in",
+      "it",
+      "jobs",
+      "manager",
+      "not",
+      "number",
+      "of",
+      "one",
+      "payroll",
+      "portfolio",
+      "recent",
+      "report",
+      "said",
+      "selloff",
+      "soft",
+      "some",
+      "tightening",
+      "treasury",
+      "ugly",
+      "yields",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "event",
+    "theme": "国家发展改革委举办第十六届中青年干部经济研讨会",
+    "title": "国家发展改革委举办第十六届中青年干部经济研讨会",
+    "summary": "官方网页抓取：国家发展改革委举办第十六届中青年干部经济研讨会",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.55,
+    "tokens": [
+      "国家发展改革委举办第十六届中青年干部经济研讨会",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-04T21:24:20",
+    "cluster_id": "event",
+    "theme": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+    "title": "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+    "summary": "官方网页抓取：国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.55,
+    "tokens": [
+      "国家发展改革委召开黄河流域生态保护和高质量发展重大项目谋划储备工作部署会",
+      "官方网页抓取"
+    ]
   }
 ]
