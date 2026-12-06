@@ -4,11 +4,11 @@
 
 ## 30 秒总览
 
-- US military executes Fort Hood murderer by firing squad；主要影响：geopolitics；方向：中性。
-- At least 5 killed in separatist attack on Pakistan copper mine；主要影响：markets；方向：中性。
-- US pilot rescued after F-16 fighter jet downed near Iran；主要影响：geopolitics, energy；方向：中性。
-- 中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议；主要影响：macro；方向：中性。
-- Bitcoin trades below $41,000, cut in half in one month from AI encryption fears；主要影响：technology, markets, macro；方向：偏利多。
+- Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district；主要影响：geopolitics；方向：中性。
+- Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel；主要影响：geopolitics；方向：中性。
+- Gambian president wins third term in tight election；主要影响：geopolitics；方向：中性。
+- Democratic Senate leader Chuck Schumer will not seek re-election in 2028；主要影响：geopolitics；方向：中性。
+- AI is changing the labor market — even if it’s not killing jobs；主要影响：technology, markets, macro；方向：偏利多。
 
 ## 市场价格快照
 
@@ -23,11 +23,11 @@
 
 ## 今日最重要的事件
 
-### 1. US military executes Fort Hood murderer by firing squad
+### 1. Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district
 **一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 5 家；官方确认：否。
-**发生了什么：** Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009
-**为什么重要：** 该事件被 5 条报道覆盖，重要性为 ★★★★★。
+**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
+**发生了什么：** Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital
+**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
@@ -35,46 +35,46 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. At least 5 killed in separatist attack on Pakistan copper mine
-**一句话结论：** 这是一个与 markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 4 家；官方确认：否。
-**发生了什么：** Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick
-**为什么重要：** 该事件被 4 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 3. US pilot rescued after F-16 fighter jet downed near Iran
-**一句话结论：** 这是一个与 geopolitics, energy 相关的重要事件，市场方向偏向 中性。
+### 2. Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy 重新定价。
+**发生了什么：** After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.
+**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. 中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议
-**一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 1 家；官方确认：是。
-**发生了什么：** 官方网页抓取：中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro 重新定价。
+### 3. Gambian president wins third term in tight election
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”... / 中国人民银行举行新任局处级干部宪法宣誓仪式 / 国家发展改革委举办第十六届中青年干部经济研讨会。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. Bitcoin trades below $41,000, cut in half in one month from AI encryption fears
+### 4. Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** The incoming Senate majority leader, who first won office in 1974, says that "this is where I pass the baton".
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. AI is changing the labor market — even if it’s not killing jobs
 **一句话结论：** 这是一个与 technology, markets, macro 相关的重要事件，市场方向偏向 偏利多。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.
+**发生了什么：** AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → technology, markets, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -83,32 +83,32 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 6. Is Iran’s influence weakening in Iraq?
-**一句话结论：** 这是一个与 geopolitics, energy 相关的重要事件，市场方向偏向 中性。
+### 6. Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters
+**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Drive for state control of oil and arms rises tension with Tehran.
+**发生了什么：** Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：No breakthrough in Israel unity government talks / No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- US military executes Fort Hood murderer by firing squad ｜ 关键词：hood / fort / squad / nidal | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- At least 5 killed in separatist attack on Pakistan copper mine ｜ 关键词：pakistan / attack / project / killed | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- US pilot rescued after F-16 fighter jet downed near Iran ｜ 关键词：trump / downed / jet / pilot | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- 中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议 | 近 7 天出现 9 次 | 上次出现：2026-12-04T21:24:20 | 近期标题：中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”... / 中国人民银行举行新任局处级干部宪法宣誓仪式 / 国家发展改革委举办第十六届中青年干部经济研讨会
-- Bitcoin trades below $41,000, cut in half in one month from AI encryption fears ｜ 关键词：existential / intelligence / cracking / month | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Is Iran’s influence weakening in Iraq? ｜ 关键词：oil / arms / drive / influence | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district ｜ 关键词：attack / drone / tower / houthi | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel ｜ 关键词：israel / form / government / gadi | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Gambian president wins third term in tight election ｜ 关键词：wins / president / adama / barrow | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Democratic Senate leader Chuck Schumer will not seek re-election in 2028 ｜ 关键词：chuck / leader / senate / democratic | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- AI is changing the labor market — even if it’s not killing jobs ｜ 关键词：caused / not / hiring / jobs | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters ｜ 关键词：israel / netanyahu / set / reuters | 近 7 天出现 2 次 | 上次出现：2026-11-29T21:11:13 | 近期标题：No breakthrough in Israel unity government talks / No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End
 
 ## 明天最该盯的 5 个信号
 
-1. US military executes Fort Hood murderer by firing squad 是否获得更多官方确认或实质性进展。
-2. At least 5 killed in separatist attack on Pakistan copper mine 是否获得更多官方确认或实质性进展。
-3. US pilot rescued after F-16 fighter jet downed near Iran 是否获得更多官方确认或实质性进展。
+1. Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district 是否获得更多官方确认或实质性进展。
+2. Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel 是否获得更多官方确认或实质性进展。
+3. Gambian president wins third term in tight election 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -127,27 +127,28 @@
 ## 宏观爆破风险
 
 - 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 4：正常观察；该框架只做风险提示，不自动买卖。
+- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
 - 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
 | 美股去杠杆 | 纳斯达克100期货 -2.60% 下跌；VIX +17.39% 上涨 | 高估值资产放量下跌时，先看去杠杆和保证金压力，不急着抄底。 | 看纳指/标普继续下行，VIX和信用利差是否扩大。 | 股指收复跌幅，VIX回落，成交没有继续放大。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 2 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
-- 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
-- 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
+- 今天没有识别到很强的资源/产业约束线；仍可用三问法检查前几条核心事件。
+- 三问法：谁被卡、谁拿筹码、钱在让谁完成什么任务。
+- 没有价格、政策或订单确认时，只记录观察，不做动作。
 
-| 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
-|---|---|---|---|---|
-| US pilot rescued after F-16 fighter jet downed near Iran | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.43% 下跌；布伦特原油 -1.41% 下跌；黄金 +0.33% 震荡；美元指数 -0.09% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Is Iran’s influence weakening in Iraq? | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.43% 下跌；布伦特原油 -1.41% 下跌；黄金 +0.33% 震荡；美元指数 -0.09% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+### 三问框架
+
+- 谁被卡：供给、技术、运输、结算或政策许可，到底哪个环节变成瓶颈。
+- 谁拿筹码：扩产、库存、长协、替代路线或出口限制，是否改变谈判能力。
+- 钱在办什么事：是追求利润、保供、换时间，还是给产业链兜底。
+- 价格有没有确认：油气、黄金、美元、利率、VIX和相关ETF是否同步验证。
+- 操作纪律：先升级观察和等待触发，不把叙事直接变成买入/卖出。
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
@@ -188,33 +189,33 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 7 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 1 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - 电力：T+30 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 -2.02%｜相对基准 +0.10%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- 能源电力链：T+30 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 有色/黄金：T+30 10次｜胜率 0%｜均值 -10.68%｜相对基准 -8.99%；T+60 样本不足；T+90 样本不足；结论：跑输基准降权。
 
 | 主题 | 信号数 | T+30 | T+60 | T+90 | 结论 | 权重 |
 |---|---:|---|---|---|---|---|
 | AI电力底座 | 28 | 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 电力 | 28 | 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | A股宽基/中国宏观 | 28 | 10次｜胜率 40%｜均值 -2.02%｜相对基准 +0.10% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 能源电力链 | 28 | 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 有色/黄金 | 27 | 10次｜胜率 0%｜均值 -10.68%｜相对基准 -8.99% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
 | 风电/算力绿电 | 27 | 10次｜胜率 40%｜均值 -2.73%｜相对基准 -0.60% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 有色/黄金 | 27 | 9次｜胜率 0%｜均值 -10.62%｜相对基准 -8.87% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 资源品/关键矿产 | 26 | 8次｜胜率 0%｜均值 -10.21%｜相对基准 -8.84% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 红利低波 | 26 | 8次｜胜率 100%｜均值 +2.58%｜相对基准 +3.87% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 红利低波 | 26 | 10次｜胜率 90%｜均值 +2.10%｜相对基准 +3.34% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 红利低波/防御 | 26 | 10次｜胜率 90%｜均值 +2.10%｜相对基准 +3.34% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 能源电力链 | 27 | 9次｜胜率 44%｜均值 -1.68%｜相对基准 +0.16% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
 
 ## 行业雷达命中率榜
 
-- 红利低波：T30 样本 8，胜率 100%，均值 +2.58%，相对基准 +3.87%，动作：优先保留权重。
-- 红利低波/防御：T30 样本 8，胜率 100%，均值 +2.58%，相对基准 +3.87%，动作：优先保留权重。
+- 红利低波：T30 样本 10，胜率 90%，均值 +2.10%，相对基准 +3.34%，动作：优先保留权重。
+- 红利低波/防御：T30 样本 10，胜率 90%，均值 +2.10%，相对基准 +3.34%，动作：优先保留权重。
 - 半导体：T30 样本 8，胜率 50%，均值 +2.25%，相对基准 +4.04%，动作：等待二次确认。
 
 | 行业 | 窗口 | 样本 | 胜率 | 均值 | 相对基准 | 动作 |
 |---|---|---:|---:|---:|---:|---|
-| 红利低波 | T30 | 8 | 100% | +2.58% | +3.87% | 优先保留权重 |
-| 红利低波/防御 | T30 | 8 | 100% | +2.58% | +3.87% | 优先保留权重 |
+| 红利低波 | T30 | 10 | 90% | +2.10% | +3.34% | 优先保留权重 |
+| 红利低波/防御 | T30 | 10 | 90% | +2.10% | +3.34% | 优先保留权重 |
 | 半导体 | T30 | 8 | 50% | +2.25% | +4.04% | 等待二次确认 |
 | 半导体材料/卡脖子链 | T30 | 8 | 50% | +2.25% | +4.04% | 等待二次确认 |
 | 氦气/电子特气 | T30 | 8 | 50% | +2.25% | +4.04% | 等待二次确认 |
@@ -235,21 +236,20 @@
 | 资源品/关键矿产 | 有色ETF | T30 | -17.20% | -13.21% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | 有色/黄金 | 有色ETF | T30 | -16.21% | -12.74% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
 | 资源品/关键矿产 | 有色ETF | T30 | -16.21% | -12.74% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
+| 港股科技ETF | 恒生科技指数ETF | T30 | -15.49% | -14.42% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
+| 港股科技ETF | 港股科技ETF | T30 | -15.21% | -14.14% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
 | 新能源价格周期 | 创业板ETF易方达 | T30 | -15.17% | +0.00% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
-| AI基础设施链 | 科创人工智能ETF银华 | T30 | -14.55% | -10.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
-| 港股科技ETF | 港股科技ETF | T30 | -13.93% | -9.14% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
 
 > 这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-05T21:10:46 UTC / 2026-12-06T05:10:46 BJT。
-- 抓取窗口：2026-12-04T21:10:46 UTC → 2026-12-05T21:10:46 UTC。
-- 实际新闻：共 106 条；最早 2026-12-04T21:10:53，最新 2026-12-05T21:10:46；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 15/39；API 4/5；官方源 4/28；官方网页 6 条。
+- 生成时间：2026-12-06T21:08:04 UTC / 2026-12-07T05:08:04 BJT。
+- 抓取窗口：2026-12-05T21:08:04 UTC → 2026-12-06T21:08:04 UTC。
+- 实际新闻：共 98 条；最早 2026-12-05T21:18:36，最新 2026-12-06T20:56:11；最新距生成约 0.20小时，状态：新鲜。
+- 来源覆盖：RSS 13/39；API 3/5；官方源 1/28；官方网页 1 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
-- 抓取失败样例：SSE Official Page、Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：30 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 5 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 7｜中 83｜低 16。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
+- 时间窗内无新内容的来源：36 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 剩余文章可信度分布：高 1｜中 78｜低 19。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
