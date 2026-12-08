@@ -4,65 +4,77 @@
 
 ## 30 秒总览
 
-- 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy；主要影响：technology, macro；方向：偏利多。
-- CNBC's The China Connection newsletter: The rising dilemma for global companies；主要影响：geopolitics, macro；方向：中性。
-- Elon Musk's Tesla and SpaceX call off talks over mega-merger；主要影响：macro；方向：中性。
-- China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next；主要影响：geopolitics, macro；方向：中性。
-- US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters；主要影响：geopolitics, macro；方向：分化。
+- US diesel prices expected to remain elevated in 2027 as Iran war reverberates；主要影响：macro, geopolitics, energy；方向：分化。
+- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China；主要影响：geopolitics, technology；方向：偏利多。
+- Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf；主要影响：geopolitics, energy, macro；方向：中性。
+- Trump’s communications director to step down in new year；主要影响：geopolitics；方向：中性。
+- Jensen Huang spotlight hides bigger shift in U.S.-China tech race；主要影响：geopolitics, macro；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：81.120 USD | 日变动 -0.576% | 下跌
-- 布伦特原油：89.450 USD | 日变动 -0.489% | 下跌
-- 黄金：3,813.20 USD | 日变动 +0.750% | 上涨
-- 美元指数：104.72 USD | 日变动 +0.077% | 震荡
-- 美国10Y国债收益率：5.004 USD | 日变动 -0.358% | 下跌
-- VIX：23.260 USD | 日变动 +7.337% | 上涨
-- 标普500期货：7,238.75 USD | 日变动 +0.104% | 震荡
-- 纳斯达克100期货：26,635.25 USD | 日变动 +0.545% | 上涨
+- WTI原油：82.140 USD | 日变动 +0.674% | 上涨
+- 布伦特原油：90.670 USD | 日变动 +0.868% | 上涨
+- 黄金：3,778.40 USD | 日变动 -0.169% | 震荡
+- 美元指数：104.75 USD | 日变动 +0.108% | 震荡
+- 美国10Y国债收益率：5.004 USD | 日变动 -0.000% | 震荡
+- VIX：21.830 USD | 日变动 -6.148% | 下跌
+- 标普500期货：7,234.25 USD | 日变动 +0.041% | 震荡
+- 纳斯达克100期货：26,586.50 USD | 日变动 +0.361% | 上涨
 
 ## 今日最重要的事件
 
-### 1. 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy
-**一句话结论：** 这是一个与 technology, macro 相关的重要事件，市场方向偏向 偏利多。
-**真实性状态：** 中；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → technology, macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 2. CNBC's The China Connection newsletter: The rising dilemma for global companies
-**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
+### 1. US diesel prices expected to remain elevated in 2027 as Iran war reverberates
+**一句话结论：** 这是一个与 macro, geopolitics, energy 相关的重要事件，市场方向偏向 分化。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.
+**发生了什么：** Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. Elon Musk's Tesla and SpaceX call off talks over mega-merger
-**一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
+### 2. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+**一句话结论：** 这是一个与 geopolitics, technology 相关的重要事件，市场方向偏向 偏利多。
 **真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** A combination of the two companies would have marked one of the largest mergers in history.
-**为什么重要：** 该事件被 4 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro 重新定价。
+**发生了什么：** Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.
+**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, technology 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next
+### 3. Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf
+**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 4. Trump’s communications director to step down in new year
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Steven Cheung announces his departure weeks after the Republicans’ heavy midterm election losses
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. Jensen Huang spotlight hides bigger shift in U.S.-China tech race
 **一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.
+**发生了什么：** China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -71,46 +83,34 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters
-**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 分化。
+### 6. What Did Jensen Huang Know, and When?
+**一句话结论：** 这是一个与 geopolitics, technology, macro 相关的重要事件，市场方向偏向 偏利多。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping Reuters
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
+**发生了什么：** Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, technology, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 6. Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow
-**一句话结论：** 这是一个与 markets, macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → markets, macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy ｜ 关键词：was / affair / lawyer / jensen | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- CNBC's The China Connection newsletter: The rising dilemma for global companies ｜ 关键词：geopolitical / newsletter / economic / rising | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Elon Musk's Tesla and SpaceX call off talks over mega-merger ｜ 关键词：tesla / talks / spacex / companies | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next ｜ 关键词：orbit / foreign / next / beijing | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters ｜ 关键词：clear / removes / linked / tankers | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow ｜ 关键词：put / grow / computing / shifts | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- US diesel prices expected to remain elevated in 2027 as Iran war reverberates ｜ 关键词：remain / 2027 / war / inflation | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China ｜ 关键词：chips / megaspeed / china / nvidia | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf ｜ 关键词：risks / condemned / gulf / fresh | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Trump’s communications director to step down in new year ｜ 关键词：director / cheung / step / steven | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Jensen Huang spotlight hides bigger shift in U.S.-China tech race ｜ 关键词：spotlight / race / tech / spent | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- What Did Jensen Huang Know, and When? ｜ 关键词：counsel / general / teter / huang | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. 'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy 是否获得更多官方确认或实质性进展。
-2. CNBC's The China Connection newsletter: The rising dilemma for global companies 是否获得更多官方确认或实质性进展。
-3. Elon Musk's Tesla and SpaceX call off talks over mega-merger 是否获得更多官方确认或实质性进展。
-4. WTI原油 是否延续当前 下跌 方向。
-5. 布伦特原油 是否延续当前 下跌 方向。
+1. US diesel prices expected to remain elevated in 2027 as Iran war reverberates 是否获得更多官方确认或实质性进展。
+2. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China 是否获得更多官方确认或实质性进展。
+3. Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf 是否获得更多官方确认或实质性进展。
+4. WTI原油 是否延续当前 上涨 方向。
+5. 布伦特原油 是否延续当前 上涨 方向。
 
 ## 哪些消息不要过度解读
 
@@ -126,40 +126,45 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
-- 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
+- 宏观爆破风险低：暂未看到政策换挡、油价、美元、VIX和高估值资产形成共振。
+- 纪律：继续观察，不自动买卖。
 
-| 风险线 | 事实 | 推测 | 验证 | 失效 |
-|---|---|---|---|---|
-| AI资本开支压力 | 新闻命中：valuation | AI方向可以长期成立，但高估值叠加现金流压力时，好资产也可能先打折。 | 看云厂商资本开支、自由现金流、信用利差和纳指是否一起承压。 | 业绩和现金流继续兑现，纳指相对强势，信用利差没有扩大。 |
+### 固定框架
+
+- 先问谁被迫交易：谁要补保证金、谁现金流紧、谁必须卖资产换美元。
+- 再问谁有现金等打折：现金方只需要等，缺钱方才会被迫接受折价。
+- 政策只看传导链：降息、缩表、油价、美元、美债和VIX必须放在一起看。
+- 黄金短跌不等于避险失效：美元荒时，黄金可能先被卖掉换现金。
+- 用途是风险闸门：只决定追不追、等不等、留不留现金，不自动生成买卖。
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：制裁/关税/结算｜规则改变后，谁的交易成本上升？
+- 今天识别到 5 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 最先看：半导体供应链｜这条新闻卡住的是技术、设备、材料还是客户需求？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.58% 下跌；布伦特原油 -0.49% 下跌；黄金 +0.75% 上涨；美元指数 +0.08% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
-| CNBC's The China Connection newsletter: The rising dilemma for global companies | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.58% 下跌；布伦特原油 -0.49% 下跌；黄金 +0.75% 上涨；美元指数 +0.08% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
-| Elon Musk's Tesla and SpaceX call off talks over mega-merger | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.58% 下跌；布伦特原油 -0.49% 下跌；美元指数 +0.08% 震荡；VIX +7.34% 上涨。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.11% 震荡；美国10Y国债收益率 -0.00% 震荡；VIX -6.15% 下跌；标普500期货 +0.04% 震荡。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
+| Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +0.67% 上涨；布伦特原油 +0.87% 上涨；黄金 -0.17% 震荡；美元指数 +0.11% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| What Did Jensen Huang Know, and When? | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.11% 震荡；美国10Y国债收益率 -0.00% 震荡；VIX -6.15% 下跌；标普500期货 +0.04% 震荡。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
+| US diesel prices expected to remain elevated in 2027 as Iran war reverberates | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +0.67% 上涨；布伦特原油 +0.87% 上涨；黄金 -0.17% 震荡；美元指数 +0.11% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Jensen Huang spotlight hides bigger shift in U.S.-China tech race | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 +0.67% 上涨；布伦特原油 +0.87% 上涨；黄金 -0.17% 震荡；美元指数 +0.11% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
 - 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
-- 最先盯：右侧拥挤/普通人劣势｜立即｜置信度 低。
+- 最先盯：政策压价/格局行业｜立即-1个季度｜置信度 中。
 - 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
 
 | 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
 |---|---|---|---|---|---|
-| 右侧拥挤/普通人劣势（低） | 立即 | 当好消息已经变成大众确定性，普通投资者通常很难拿到真正便宜的筹码。 资金、信息和准入有层级；等所有人都看见右侧，优势资金可能已经完成抢筹或抬价。 | 看成交放量、估值分位、融资/杠杆、情绪指标、政策放松后是否被快速抢筹。 价格验证：美国10Y国债收益率 -0.36% 下跌；VIX +7.34% 上涨；标普500期货 +0.10% 震荡；纳斯达克100期货 +0.55% 上涨。 | 如果价格仍低、成交未放量、政策还未被充分交易，仍可保持观察。 | 这是追高刹车：系统应提前建观察线，右侧确认后只做纪律复核，不盲目补仓。 |
+| 政策压价/格局行业（中） | 立即-1个季度 | 有些行业看起来成本上涨、海外涨价，但利润可能被政策压价或保供任务吃掉。 当行业承担民生、农业、运输或保供任务时，价格传导不一定完整；商品涨价不等于相关资产一定受益。 | 看官方定价/限价、出口限制、补贴兑现、库存、企业毛利率和现金流。 价格验证：WTI原油 +0.67% 上涨；布伦特原油 +0.87% 上涨；美元指数 +0.11% 震荡；美国10Y国债收益率 -0.00% 震荡。 | 如果政策允许涨价、补贴覆盖成本，或出口限制解除，行业利润弹性重新上修。 | 这是负面过滤器：先排除“该涨但不能涨”的行业，避免被表面涨价误导。 |
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -185,22 +190,22 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 31 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 7 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - 电力：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- 红利低波：T+30 10次｜胜率 90%｜均值 +2.10%｜相对基准 +3.34%；T+60 样本不足；T+90 样本不足；结论：保留加权。
 - A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 -1.26%｜相对基准 +0.17%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 能源电力链：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 
 | 主题 | 信号数 | T+30 | T+60 | T+90 | 结论 | 权重 |
 |---|---:|---|---|---|---|---|
 | AI电力底座 | 28 | 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 电力 | 28 | 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 红利低波 | 28 | 10次｜胜率 90%｜均值 +2.10%｜相对基准 +3.34% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
 | A股宽基/中国宏观 | 28 | 10次｜胜率 40%｜均值 -1.26%｜相对基准 +0.17% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 能源电力链 | 28 | 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 有色/黄金 | 27 | 10次｜胜率 0%｜均值 -9.97%｜相对基准 -8.63% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 风电/算力绿电 | 26 | 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 电网/储能/火电调峰 | 24 | 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 有色/黄金 | 27 | 9次｜胜率 0%｜均值 -9.16%｜相对基准 -8.12% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
+| 风电/算力绿电 | 26 | 9次｜胜率 33%｜均值 -1.37%｜相对基准 -0.19% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 资源品/关键矿产 | 26 | 8次｜胜率 0%｜均值 -9.09%｜相对基准 -8.38% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
+| 红利低波 | 26 | 8次｜胜率 88%｜均值 +1.49%｜相对基准 +2.04% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
 
 ## 行业雷达命中率榜
 
@@ -217,17 +222,16 @@
 | 光刻胶/靶材 | T30 | 8 | 75% | +6.46% | +7.58% | 优先保留权重 |
 | 先进封装/玻璃基板 | T30 | 8 | 75% | +6.46% | +7.58% | 优先保留权重 |
 | 光通信/空心光纤/CPO | T30 | 8 | 75% | +6.46% | +7.58% | 优先保留权重 |
-| 红利低波 | T30 | 10 | 90% | +2.10% | +3.34% | 优先保留权重 |
+| 红利低波 | T30 | 8 | 88% | +1.49% | +2.04% | 优先保留权重 |
 
 ## 错误复盘库
 
 - 错误复盘库记录 12 条负向样本；最多的问题是：行业逻辑未兑现。
-- 有色/黄金 / 有色ETF：T30 -17.20%，相对基准 -13.21%，信号升级过早；先留在观察层，等价格和新闻复核后再提高权重。
 - 有色/黄金 / 有色ETF：T30 -16.21%，相对基准 -12.74%，信号升级过早；先留在观察层，等价格和新闻复核后再提高权重。
+- 资源品/关键矿产 / 有色ETF：T30 -16.21%，相对基准 -12.74%，行业逻辑未兑现；同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。
 
 | 主题 | 标的 | 窗口 | 结果 | 相对基准 | 原因 | 下次规则 |
 |---|---|---|---:|---:|---|---|
-| 有色/黄金 | 有色ETF | T30 | -17.20% | -13.21% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
 | 有色/黄金 | 有色ETF | T30 | -16.21% | -12.74% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
 | 资源品/关键矿产 | 有色ETF | T30 | -16.21% | -12.74% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | 港股科技ETF | 恒生科技指数ETF | T30 | -15.49% | -14.42% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
@@ -235,18 +239,19 @@
 | 新能源价格周期 | 创业板ETF易方达 | T30 | -15.17% | +0.00% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | AI基础设施链 | 科创人工智能ETF银华 | T30 | -14.55% | -10.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | AI基础设施链 | 科创人工智能ETF银华 | T30 | -13.65% | -9.68% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
+| 半导体 | 半导体ETF | T30 | -13.11% | -7.84% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
 
 > 这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-08T02:49:44 UTC / 2026-12-08T10:49:44 BJT。
-- 抓取窗口：2026-12-07T02:49:44 UTC → 2026-12-08T02:49:44 UTC。
-- 实际新闻：共 119 条；最早 2026-12-07T02:49:45，最新 2026-12-08T02:38:08；最新距生成约 0.19小时，状态：新鲜。
-- 来源覆盖：RSS 15/39；API 4/5；官方源 2/28；官方网页 2 条。
+- 生成时间：2026-12-08T23:57:25 UTC / 2026-12-09T07:57:25 BJT。
+- 抓取窗口：2026-12-07T23:57:25 UTC → 2026-12-08T23:57:25 UTC。
+- 实际新闻：共 123 条；最早 2026-12-07T23:57:39，最新 2026-12-08T23:57:25；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 17/39；API 4/5；官方源 5/28；官方网页 4 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：32 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 7 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 2｜中 93｜低 24。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 时间窗内无新内容的来源：29 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 10 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 6｜中 96｜低 21。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。

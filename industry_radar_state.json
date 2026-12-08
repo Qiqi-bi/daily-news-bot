@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-08T02:49:44",
+  "updated_at_utc": "2026-12-08T23:57:25",
   "items": {
     "china_broad_core": {
       "id": "china_broad_core",
@@ -16,10 +16,12 @@
     "gold_real_rates": {
       "id": "gold_real_rates",
       "name": "黄金/实际利率",
-      "hit_streak": 0,
-      "last_hit_date": "2026-12-05",
-      "last_status": "每日必看",
-      "last_hits": [],
+      "hit_streak": 1,
+      "last_hit_date": "2026-12-08",
+      "last_status": "今日关注",
+      "last_hits": [
+        "inflation"
+      ],
       "last_missed_date": "2026-12-08",
       "last_weekly_review_date": "2026-11-26",
       "weekly_review_cooldown_until": "2026-12-02",
@@ -33,7 +35,8 @@
       "last_status": "今日关注",
       "last_hits": [
         "ai",
-        "nvidia"
+        "nvidia",
+        "chip"
       ],
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
@@ -78,7 +81,9 @@
       "hit_streak": 1,
       "last_hit_date": "2026-12-08",
       "last_status": "今日关注",
-      "last_hits": [],
+      "last_hits": [
+        "gas"
+      ],
       "last_weekly_review_date": "2026-11-13",
       "weekly_review_cooldown_until": "2026-11-19",
       "last_weekly_review_gate": "周报评估",
@@ -276,9 +281,7 @@
       "hit_streak": 1,
       "last_hit_date": "2026-12-08",
       "last_status": "今日关注",
-      "last_hits": [
-        "sanction"
-      ],
+      "last_hits": [],
       "last_missed_date": "2026-10-18"
     },
     "new_energy_cycle": {
