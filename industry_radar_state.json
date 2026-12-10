@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-08T23:57:25",
+  "updated_at_utc": "2026-12-10T03:58:18",
   "items": {
     "china_broad_core": {
       "id": "china_broad_core",
       "name": "A股宽基/中国宏观",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [
         "china"
@@ -17,10 +17,11 @@
       "id": "gold_real_rates",
       "name": "黄金/实际利率",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [
-        "inflation"
+        "dollar",
+        "fed"
       ],
       "last_missed_date": "2026-12-08",
       "last_weekly_review_date": "2026-11-26",
@@ -31,12 +32,11 @@
       "id": "ai_infra",
       "name": "AI基础设施链",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [
         "ai",
-        "nvidia",
-        "chip"
+        "nvidia"
       ],
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
@@ -46,7 +46,7 @@
       "id": "ai_power_base",
       "name": "AI电力底座/算电协同",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-20",
@@ -57,7 +57,7 @@
       "id": "data_center_power_cooling",
       "name": "AIDC电源/液冷/800V",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-20",
@@ -68,7 +68,7 @@
       "id": "power_trading_vpp",
       "name": "电力交易/虚拟电厂/绿证",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-20",
@@ -79,10 +79,10 @@
       "id": "energy_power",
       "name": "能源电力链",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [
-        "gas"
+        "oil"
       ],
       "last_weekly_review_date": "2026-11-13",
       "weekly_review_cooldown_until": "2026-11-19",
@@ -93,7 +93,7 @@
       "id": "wind_power_aidc",
       "name": "风电/算力绿电",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-13",
@@ -105,7 +105,7 @@
       "id": "grid_storage_power",
       "name": "电网/储能/火电调峰",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-13",
@@ -117,7 +117,7 @@
       "id": "resource_metals",
       "name": "资源品/关键矿产",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-11-26",
@@ -129,7 +129,7 @@
       "id": "embodied_robotics",
       "name": "机器人/具身智能",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-11-29"
@@ -138,7 +138,7 @@
       "id": "defense_low_altitude",
       "name": "军工/低空/无人机",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-11-29"
@@ -147,7 +147,7 @@
       "id": "chemicals_fertilizer",
       "name": "化工/化肥/农药",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-10-18"
@@ -156,7 +156,7 @@
       "id": "coal_power_security",
       "name": "煤炭/火电/电力安全",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-12-01"
@@ -165,7 +165,7 @@
       "id": "anti_involution_policy",
       "name": "政策/反内卷链",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-12-06"
@@ -174,7 +174,7 @@
       "id": "hk_tech",
       "name": "港股科技/互联网",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-11-29",
@@ -186,7 +186,7 @@
       "id": "dividend_defense",
       "name": "红利低波/防御",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_weekly_review_date": "2026-12-04",
@@ -201,7 +201,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -213,7 +213,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -225,7 +225,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -237,7 +237,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -249,7 +249,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -261,7 +261,7 @@
       "last_missed_date": "2026-11-29",
       "last_status": "今日关注",
       "last_hits": [],
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_weekly_review_date": "2026-11-17",
       "weekly_review_cooldown_until": "2026-11-23",
       "last_weekly_review_gate": "周报评估"
@@ -270,16 +270,18 @@
       "id": "shipping_routes",
       "name": "航运/通道风险",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
-      "last_hits": [],
+      "last_hits": [
+        "hormuz"
+      ],
       "last_missed_date": "2026-12-03"
     },
     "sanctions_tariffs": {
       "id": "sanctions_tariffs",
       "name": "制裁/关税/结算规则",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-10-18"
@@ -288,7 +290,7 @@
       "id": "new_energy_cycle",
       "name": "新能源价格周期",
       "hit_streak": 1,
-      "last_hit_date": "2026-12-08",
+      "last_hit_date": "2026-12-10",
       "last_status": "今日关注",
       "last_hits": [
         "ev"
@@ -302,7 +304,7 @@
       "id": "story_only",
       "name": "纯题材小作文",
       "hit_streak": 0,
-      "last_missed_date": "2026-12-08",
+      "last_missed_date": "2026-12-10",
       "last_status": "降噪",
       "last_hits": []
     },
@@ -310,7 +312,7 @@
       "id": "crowded_right_side",
       "name": "高拥挤右侧追涨",
       "hit_streak": 0,
-      "last_missed_date": "2026-12-08",
+      "last_missed_date": "2026-12-10",
       "last_status": "降噪",
       "last_hits": []
     }
