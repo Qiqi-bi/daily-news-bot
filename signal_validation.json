@@ -1,7 +1,167 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-10T03:58:18",
+  "updated_at_utc": "2026-12-11T06:26:48",
   "signals": [
+    {
+      "id": "20261211062648-candidate_pool-ai_power_base-561560",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "candidate_pool",
+      "theme": "AI电力底座",
+      "theme_key": "ai_power_base",
+      "priority": "高",
+      "score": 6.0,
+      "code": "561560",
+      "name": "电力ETF",
+      "start_price": 1.245,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-candidate_pool-power-561560",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "candidate_pool",
+      "theme": "电力",
+      "theme_key": "power",
+      "priority": "高",
+      "score": 5.0,
+      "code": "561560",
+      "name": "电力ETF",
+      "start_price": 1.245,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-candidate_pool-metals_gold-512400",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "candidate_pool",
+      "theme": "有色/黄金",
+      "theme_key": "metals_gold",
+      "priority": "高",
+      "score": 5.0,
+      "code": "512400",
+      "name": "有色ETF",
+      "start_price": 1.316,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-candidate_pool-dividend_lowvol-512890",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "candidate_pool",
+      "theme": "红利低波",
+      "theme_key": "dividend_lowvol",
+      "priority": "高",
+      "score": 5.0,
+      "code": "512890",
+      "name": "红利低波ETF",
+      "start_price": 1.244,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-candidate_pool-dividend_lowvol-515100",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "candidate_pool",
+      "theme": "红利低波",
+      "theme_key": "dividend_lowvol",
+      "priority": "高",
+      "score": 5.0,
+      "code": "515100",
+      "name": "红利100ETF",
+      "start_price": 1.503,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-industry_radar-china_broad_core-510310",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "industry_radar",
+      "theme": "A股宽基/中国宏观",
+      "theme_key": "china_broad_core",
+      "priority": "每日必看",
+      "score": 3.0,
+      "code": "510310",
+      "name": "沪深300ETF易方达",
+      "start_price": 3.956,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-industry_radar-energy_power-561560",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "industry_radar",
+      "theme": "能源电力链",
+      "theme_key": "energy_power",
+      "priority": "今日关注",
+      "score": 9.0,
+      "code": "561560",
+      "name": "电力ETF",
+      "start_price": 1.245,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-industry_radar-dividend_defense-512890",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "industry_radar",
+      "theme": "红利低波/防御",
+      "theme_key": "dividend_defense",
+      "priority": "今日关注",
+      "score": 5.0,
+      "code": "512890",
+      "name": "红利低波ETF",
+      "start_price": 1.244,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-industry_radar-dividend_defense-515100",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "industry_radar",
+      "theme": "红利低波/防御",
+      "theme_key": "dividend_defense",
+      "priority": "今日关注",
+      "score": 5.0,
+      "code": "515100",
+      "name": "红利100ETF",
+      "start_price": 1.503,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
+    {
+      "id": "20261211062648-industry_radar-wind_power_aidc-561560",
+      "created_at_utc": "2026-12-11T06:26:48",
+      "source": "industry_radar",
+      "theme": "风电/算力绿电",
+      "theme_key": "wind_power_aidc",
+      "priority": "今日关注",
+      "score": 3.0,
+      "code": "561560",
+      "name": "电力ETF",
+      "start_price": 1.245,
+      "benchmark_code": "510300",
+      "benchmark_name": "沪深300ETF",
+      "benchmark_start_price": 4.07,
+      "observations": {}
+    },
     {
       "id": "20261210035818-industry_radar-new_energy_cycle-159915",
       "created_at_utc": "2026-12-10T03:58:18",
@@ -4720,7 +4880,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 1.245,
+          "return_pct": -1.269,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.303,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-candidate_pool-ai_power_base-560390",
@@ -4752,7 +4926,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 1.245,
+          "return_pct": -1.269,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.303,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-candidate_pool-power-560390",
@@ -4784,7 +4972,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 7.452,
+          "return_pct": -11.265,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": -9.693,
+          "relative_hit": false
+        }
+      }
     },
     {
       "id": "20261110201945-candidate_pool-semiconductor-512480",
@@ -4800,7 +5002,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-candidate_pool-semiconductor-588200",
@@ -4816,7 +5032,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-ai_infra-588930",
@@ -4848,7 +5078,21 @@
       "benchmark_code": "518880",
       "benchmark_name": "黄金ETF",
       "benchmark_start_price": 8.398,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 7.452,
+          "return_pct": -11.265,
+          "hit": false,
+          "benchmark_code": "518880",
+          "benchmark_name": "黄金ETF",
+          "benchmark_price": 7.452,
+          "benchmark_return_pct": -11.265,
+          "relative_return_pct": 0.0,
+          "relative_hit": false
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-china_broad_core-510310",
@@ -4864,7 +5108,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 3.956,
+          "return_pct": -1.543,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.029,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-china_broad_core-510210",
@@ -4896,7 +5154,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 1.245,
+          "return_pct": -1.269,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.303,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-energy_power-560390",
@@ -4928,7 +5200,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-semiconductor_materials-588200",
@@ -4944,7 +5230,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-helium_supply_chain-512480",
@@ -4960,7 +5260,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-helium_supply_chain-588200",
@@ -4976,7 +5290,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-tungsten_hexafluoride-512480",
@@ -4992,7 +5320,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-tungsten_hexafluoride-588200",
@@ -5008,7 +5350,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-photoresist_materials-512480",
@@ -5024,7 +5380,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-photoresist_materials-588200",
@@ -5040,7 +5410,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-advanced_packaging-512480",
@@ -5056,7 +5440,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-advanced_packaging-588200",
@@ -5072,7 +5470,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-optical_interconnect-512480",
@@ -5088,7 +5500,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.806,
+          "return_pct": 2.675,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 4.247,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-optical_interconnect-588200",
@@ -5104,7 +5530,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 0.915,
+          "return_pct": 7.268,
+          "hit": true,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 8.84,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-wind_power_aidc-561560",
@@ -5120,7 +5560,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 1.245,
+          "return_pct": -1.269,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.303,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-wind_power_aidc-560390",
@@ -5152,7 +5606,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 1.245,
+          "return_pct": -1.269,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": 0.303,
+          "relative_hit": true
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-grid_storage_power-560390",
@@ -5184,7 +5652,21 @@
       "benchmark_code": "510300",
       "benchmark_name": "沪深300ETF",
       "benchmark_start_price": 4.135,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 7.452,
+          "return_pct": -11.265,
+          "hit": false,
+          "benchmark_code": "510300",
+          "benchmark_name": "沪深300ETF",
+          "benchmark_price": 4.07,
+          "benchmark_return_pct": -1.572,
+          "relative_return_pct": -9.693,
+          "relative_hit": false
+        }
+      }
     },
     {
       "id": "20261110201945-industry_radar-new_energy_cycle-159915",
@@ -5200,7 +5682,21 @@
       "benchmark_code": "159915",
       "benchmark_name": "创业板ETF",
       "benchmark_start_price": 2.509,
-      "observations": {}
+      "observations": {
+        "t30": {
+          "observed_at_utc": "2026-12-11T06:26:48",
+          "elapsed_days": 30.42,
+          "price": 2.342,
+          "return_pct": -6.656,
+          "hit": false,
+          "benchmark_code": "159915",
+          "benchmark_name": "创业板ETF",
+          "benchmark_price": 2.342,
+          "benchmark_return_pct": -6.656,
+          "relative_return_pct": 0.0,
+          "relative_hit": false
+        }
+      }
     },
     {
       "id": "20261109225435-candidate_pool-metals_gold-512400",
@@ -10151,306 +10647,6 @@
           "relative_hit": true
         }
       }
-    },
-    {
-      "id": "20261024162755-candidate_pool-ai_power_base-560390",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "candidate_pool",
-      "theme": "AI电力底座",
-      "theme_key": "ai_power_base",
-      "priority": "高",
-      "score": 6.0,
-      "code": "560390",
-      "name": "电网设备ETF易方达",
-      "start_price": 0.75,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 0.675,
-          "return_pct": -10.0,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": -6.29,
-          "relative_hit": false
-        }
-      }
-    },
-    {
-      "id": "20261024162755-candidate_pool-power-561560",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "candidate_pool",
-      "theme": "电力",
-      "theme_key": "power",
-      "priority": "高",
-      "score": 5.0,
-      "code": "561560",
-      "name": "电力ETF",
-      "start_price": 1.238,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 1.253,
-          "return_pct": 1.212,
-          "hit": true,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": 4.922,
-          "relative_hit": true
-        }
-      }
-    },
-    {
-      "id": "20261024162755-candidate_pool-power-560390",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "candidate_pool",
-      "theme": "电力",
-      "theme_key": "power",
-      "priority": "高",
-      "score": 5.0,
-      "code": "560390",
-      "name": "电网设备ETF易方达",
-      "start_price": 0.75,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 0.675,
-          "return_pct": -10.0,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": -6.29,
-          "relative_hit": false
-        }
-      }
-    },
-    {
-      "id": "20261024162755-candidate_pool-metals_gold-518880",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "candidate_pool",
-      "theme": "有色/黄金",
-      "theme_key": "metals_gold",
-      "priority": "高",
-      "score": 5.0,
-      "code": "518880",
-      "name": "黄金ETF",
-      "start_price": 8.199,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 7.396,
-          "return_pct": -9.794,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": -6.084,
-          "relative_hit": false
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-gold_real_rates-518880",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "黄金/实际利率",
-      "theme_key": "gold_real_rates",
-      "priority": "今日关注",
-      "score": 8.0,
-      "code": "518880",
-      "name": "黄金ETF",
-      "start_price": 8.199,
-      "benchmark_code": "518880",
-      "benchmark_name": "黄金ETF",
-      "benchmark_start_price": 8.199,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 7.396,
-          "return_pct": -9.794,
-          "hit": false,
-          "benchmark_code": "518880",
-          "benchmark_name": "黄金ETF",
-          "benchmark_price": 7.396,
-          "benchmark_return_pct": -9.794,
-          "relative_return_pct": 0.0,
-          "relative_hit": false
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-ai_infra-588930",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "AI基础设施链",
-      "theme_key": "ai_infra",
-      "priority": "今日关注",
-      "score": 6.0,
-      "code": "588930",
-      "name": "科创人工智能ETF银华",
-      "start_price": 1.423,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 1.216,
-          "return_pct": -14.547,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": -10.837,
-          "relative_hit": false
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-china_broad_core-510310",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "A股宽基/中国宏观",
-      "theme_key": "china_broad_core",
-      "priority": "每日必看",
-      "score": 3.0,
-      "code": "510310",
-      "name": "沪深300ETF易方达",
-      "start_price": 4.058,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 3.91,
-          "return_pct": -3.647,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": 0.063,
-          "relative_hit": true
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-china_broad_core-510210",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "A股宽基/中国宏观",
-      "theme_key": "china_broad_core",
-      "priority": "每日必看",
-      "score": 3.0,
-      "code": "510210",
-      "name": "上证指数ETF富国",
-      "start_price": 0.952,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 0.917,
-          "return_pct": -3.676,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": 0.034,
-          "relative_hit": true
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-energy_power-561560",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "能源电力链",
-      "theme_key": "energy_power",
-      "priority": "今日关注",
-      "score": 5.0,
-      "code": "561560",
-      "name": "电力ETF",
-      "start_price": 1.238,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 1.253,
-          "return_pct": 1.212,
-          "hit": true,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": 4.922,
-          "relative_hit": true
-        }
-      }
-    },
-    {
-      "id": "20261024162755-industry_radar-energy_power-560390",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "theme": "能源电力链",
-      "theme_key": "energy_power",
-      "priority": "今日关注",
-      "score": 5.0,
-      "code": "560390",
-      "name": "电网设备ETF易方达",
-      "start_price": 0.75,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.178,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-24T00:37:56",
-          "elapsed_days": 30.34,
-          "price": 0.675,
-          "return_pct": -10.0,
-          "hit": false,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.023,
-          "benchmark_return_pct": -3.71,
-          "relative_return_pct": -6.29,
-          "relative_hit": false
-        }
-      }
     }
   ],
   "rows": [
@@ -10461,14 +10657,14 @@
       "t30": {
         "samples": 10,
         "hits": 3,
-        "sum_return_pct": -22.344,
+        "sum_return_pct": -13.613000000000003,
         "relative_samples": 10,
-        "relative_hits": 3,
-        "sum_relative_return_pct": -7.996,
+        "relative_hits": 4,
+        "sum_relative_return_pct": -1.4030000000000014,
         "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8
+        "avg_return_pct": -1.361,
+        "relative_win_rate_pct": 40.0,
+        "avg_relative_return_pct": -0.14
       },
       "t60": {
         "samples": 0,
@@ -10496,193 +10692,13 @@
       },
       "verdict": "降权观察",
       "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "power",
-      "theme": "电力",
-      "signals": 28,
-      "t30": {
-        "samples": 10,
-        "hits": 3,
-        "sum_return_pct": -22.344,
-        "relative_samples": 10,
-        "relative_hits": 3,
-        "sum_relative_return_pct": -7.996,
-        "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "china_broad_core",
-      "theme": "A股宽基/中国宏观",
-      "signals": 28,
-      "t30": {
-        "samples": 10,
-        "hits": 4,
-        "sum_return_pct": -12.594999999999999,
-        "relative_samples": 10,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 1.7529999999999997,
-        "win_rate_pct": 40.0,
-        "avg_return_pct": -1.259,
-        "relative_win_rate_pct": 60.0,
-        "avg_relative_return_pct": 0.175
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "energy_power",
-      "theme": "能源电力链",
-      "signals": 28,
-      "t30": {
-        "samples": 10,
-        "hits": 3,
-        "sum_return_pct": -22.344,
-        "relative_samples": 10,
-        "relative_hits": 3,
-        "sum_relative_return_pct": -7.996,
-        "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "metals_gold",
-      "theme": "有色/黄金",
-      "signals": 27,
-      "t30": {
-        "samples": 10,
-        "hits": 0,
-        "sum_return_pct": -89.546,
-        "relative_samples": 10,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -79.983,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -8.955,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.998
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
       "score_delta": -2,
       "adjustment_basis": "T30"
     },
     {
       "theme_key": "dividend_lowvol",
       "theme": "红利低波",
-      "signals": 26,
+      "signals": 28,
       "t30": {
         "samples": 10,
         "hits": 8,
@@ -10722,6 +10738,141 @@
       "verdict": "保留加权",
       "adjustment": "小幅加权",
       "score_delta": 1,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "dividend_defense",
+      "theme": "红利低波/防御",
+      "signals": 28,
+      "t30": {
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 12.588000000000001,
+        "relative_samples": 10,
+        "relative_hits": 6,
+        "sum_relative_return_pct": 17.366,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 1.259,
+        "relative_win_rate_pct": 60.0,
+        "avg_relative_return_pct": 1.737
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "保留加权",
+      "adjustment": "小幅加权",
+      "score_delta": 1,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "metals_gold",
+      "theme": "有色/黄金",
+      "signals": 27,
+      "t30": {
+        "samples": 10,
+        "hits": 0,
+        "sum_return_pct": -91.017,
+        "relative_samples": 10,
+        "relative_hits": 0,
+        "sum_relative_return_pct": -83.592,
+        "win_rate_pct": 0.0,
+        "avg_return_pct": -9.102,
+        "relative_win_rate_pct": 0.0,
+        "avg_relative_return_pct": -8.359
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "resource_metals",
+      "theme": "资源品/关键矿产",
+      "signals": 26,
+      "t30": {
+        "samples": 10,
+        "hits": 0,
+        "sum_return_pct": -91.017,
+        "relative_samples": 10,
+        "relative_hits": 0,
+        "sum_relative_return_pct": -83.592,
+        "win_rate_pct": 0.0,
+        "avg_return_pct": -9.102,
+        "relative_win_rate_pct": 0.0,
+        "avg_relative_return_pct": -8.359
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
       "adjustment_basis": "T30"
     },
     {
@@ -10770,200 +10921,20 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "dividend_defense",
-      "theme": "红利低波/防御",
-      "signals": 26,
-      "t30": {
-        "samples": 10,
-        "hits": 8,
-        "sum_return_pct": 12.588000000000001,
-        "relative_samples": 10,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 17.366,
-        "win_rate_pct": 80.0,
-        "avg_return_pct": 1.259,
-        "relative_win_rate_pct": 60.0,
-        "avg_relative_return_pct": 1.737
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "保留加权",
-      "adjustment": "小幅加权",
-      "score_delta": 1,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "resource_metals",
-      "theme": "资源品/关键矿产",
-      "signals": 26,
-      "t30": {
-        "samples": 9,
-        "hits": 0,
-        "sum_return_pct": -79.75200000000001,
-        "relative_samples": 9,
-        "relative_hits": 0,
-        "sum_relative_return_pct": -73.899,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -8.861,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.211
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "wind_power_aidc",
-      "theme": "风电/算力绿电",
-      "signals": 25,
-      "t30": {
-        "samples": 8,
-        "hits": 2,
-        "sum_return_pct": -13.556,
-        "relative_samples": 8,
-        "relative_hits": 2,
-        "sum_relative_return_pct": -6.628,
-        "win_rate_pct": 25.0,
-        "avg_return_pct": -1.694,
-        "relative_win_rate_pct": 25.0,
-        "avg_relative_return_pct": -0.829
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
-      "theme_key": "grid_storage_power",
-      "theme": "电网/储能/火电调峰",
-      "signals": 24,
-      "t30": {
-        "samples": 8,
-        "hits": 2,
-        "sum_return_pct": -13.556,
-        "relative_samples": 8,
-        "relative_hits": 2,
-        "sum_relative_return_pct": -6.628,
-        "win_rate_pct": 25.0,
-        "avg_return_pct": -1.694,
-        "relative_win_rate_pct": 25.0,
-        "avg_relative_return_pct": -0.829
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "adjustment_basis": "T30"
-    },
-    {
       "theme_key": "semiconductor",
       "theme": "半导体",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -10999,16 +10970,16 @@
       "theme": "半导体材料/卡脖子链",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11044,16 +11015,16 @@
       "theme": "氦气/电子特气",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11089,16 +11060,16 @@
       "theme": "六氟化钨/前驱体",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11134,16 +11105,16 @@
       "theme": "光刻胶/靶材",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11179,16 +11150,16 @@
       "theme": "先进封装/玻璃基板",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11224,16 +11195,16 @@
       "theme": "光通信/空心光纤/CPO",
       "signals": 24,
       "t30": {
-        "samples": 8,
-        "hits": 6,
-        "sum_return_pct": 51.63900000000001,
-        "relative_samples": 8,
-        "relative_hits": 6,
-        "sum_relative_return_pct": 60.599,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575
+        "samples": 10,
+        "hits": 8,
+        "sum_return_pct": 61.582000000000015,
+        "relative_samples": 10,
+        "relative_hits": 8,
+        "sum_relative_return_pct": 73.686,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369
       },
       "t60": {
         "samples": 0,
@@ -11265,20 +11236,20 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "gold_real_rates",
-      "theme": "黄金/实际利率",
-      "signals": 14,
+      "theme_key": "power",
+      "theme": "电力",
+      "signals": 27,
       "t30": {
-        "samples": 5,
-        "hits": 0,
-        "sum_return_pct": -44.036,
-        "relative_samples": 5,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": 0.0,
-        "avg_return_pct": -8.807,
-        "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": 0.0
+        "samples": 9,
+        "hits": 2,
+        "sum_return_pct": -14.825000000000003,
+        "relative_samples": 9,
+        "relative_hits": 3,
+        "sum_relative_return_pct": -6.325000000000001,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703
       },
       "t60": {
         "samples": 0,
@@ -11310,20 +11281,200 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "ai_infra",
-      "theme": "AI基础设施链",
-      "signals": 14,
+      "theme_key": "china_broad_core",
+      "theme": "A股宽基/中国宏观",
+      "signals": 27,
+      "t30": {
+        "samples": 9,
+        "hits": 4,
+        "sum_return_pct": -6.8149999999999995,
+        "relative_samples": 9,
+        "relative_hits": 5,
+        "sum_relative_return_pct": 1.6849999999999996,
+        "win_rate_pct": 44.4,
+        "avg_return_pct": -0.757,
+        "relative_win_rate_pct": 55.6,
+        "avg_relative_return_pct": 0.187
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "维持观察",
+      "adjustment": "不调整",
+      "score_delta": 0,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "energy_power",
+      "theme": "能源电力链",
+      "signals": 27,
+      "t30": {
+        "samples": 9,
+        "hits": 2,
+        "sum_return_pct": -14.825000000000003,
+        "relative_samples": 9,
+        "relative_hits": 3,
+        "sum_relative_return_pct": -6.325000000000001,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "wind_power_aidc",
+      "theme": "风电/算力绿电",
+      "signals": 26,
+      "t30": {
+        "samples": 9,
+        "hits": 2,
+        "sum_return_pct": -14.825000000000003,
+        "relative_samples": 9,
+        "relative_hits": 3,
+        "sum_relative_return_pct": -6.325000000000001,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "grid_storage_power",
+      "theme": "电网/储能/火电调峰",
+      "signals": 24,
+      "t30": {
+        "samples": 9,
+        "hits": 2,
+        "sum_return_pct": -14.825000000000003,
+        "relative_samples": 9,
+        "relative_hits": 3,
+        "sum_relative_return_pct": -6.325000000000001,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "gold_real_rates",
+      "theme": "黄金/实际利率",
+      "signals": 13,
       "t30": {
         "samples": 5,
-        "hits": 2,
-        "sum_return_pct": -12.850000000000001,
+        "hits": 0,
+        "sum_return_pct": -45.507000000000005,
         "relative_samples": 5,
-        "relative_hits": 2,
-        "sum_relative_return_pct": -5.676,
-        "win_rate_pct": 40.0,
-        "avg_return_pct": -2.57,
-        "relative_win_rate_pct": 40.0,
-        "avg_relative_return_pct": -1.135
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": 0.0,
+        "avg_return_pct": -9.101,
+        "relative_win_rate_pct": 0.0,
+        "avg_relative_return_pct": 0.0
       },
       "t60": {
         "samples": 0,
@@ -11359,14 +11510,14 @@
       "theme": "新能源价格周期",
       "signals": 12,
       "t30": {
-        "samples": 4,
+        "samples": 5,
         "hits": 0,
-        "sum_return_pct": -25.442999999999998,
-        "relative_samples": 4,
+        "sum_return_pct": -32.099000000000004,
+        "relative_samples": 5,
         "relative_hits": 0,
         "sum_relative_return_pct": 0.0,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -6.361,
+        "avg_return_pct": -6.42,
         "relative_win_rate_pct": 0.0,
         "avg_relative_return_pct": 0.0
       },
@@ -11398,6 +11549,51 @@
       "adjustment": "自动降权",
       "score_delta": -2,
       "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "ai_infra",
+      "theme": "AI基础设施链",
+      "signals": 13,
+      "t30": {
+        "samples": 4,
+        "hits": 2,
+        "sum_return_pct": 1.6969999999999992,
+        "relative_samples": 4,
+        "relative_hits": 2,
+        "sum_relative_return_pct": 5.161,
+        "win_rate_pct": 50.0,
+        "avg_return_pct": 0.424,
+        "relative_win_rate_pct": 50.0,
+        "avg_relative_return_pct": 1.29
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "维持观察",
+      "adjustment": "不调整",
+      "score_delta": 0,
+      "adjustment_basis": "T30"
     }
   ],
   "industry_leaderboard": {
@@ -11407,12 +11603,12 @@
         "theme": "半导体",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11421,12 +11617,12 @@
         "theme": "半导体材料/卡脖子链",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11435,12 +11631,12 @@
         "theme": "氦气/电子特气",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11449,12 +11645,12 @@
         "theme": "六氟化钨/前驱体",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11463,12 +11659,12 @@
         "theme": "光刻胶/靶材",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11477,12 +11673,12 @@
         "theme": "先进封装/玻璃基板",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11491,19 +11687,19 @@
         "theme": "光通信/空心光纤/CPO",
         "signals": 24,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 75.0,
-        "avg_return_pct": 6.455,
-        "relative_win_rate_pct": 75.0,
-        "avg_relative_return_pct": 7.575,
-        "rank_score": 20.758,
+        "samples": 10,
+        "win_rate_pct": 80.0,
+        "avg_return_pct": 6.158,
+        "relative_win_rate_pct": 80.0,
+        "avg_relative_return_pct": 7.369,
+        "rank_score": 20.816,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
       {
         "theme_key": "dividend_lowvol",
         "theme": "红利低波",
-        "signals": 26,
+        "signals": 28,
         "basis": "T30",
         "samples": 10,
         "win_rate_pct": 80.0,
@@ -11517,7 +11713,7 @@
       {
         "theme_key": "dividend_defense",
         "theme": "红利低波/防御",
-        "signals": 26,
+        "signals": 28,
         "basis": "T30",
         "samples": 10,
         "win_rate_pct": 80.0,
@@ -11529,60 +11725,32 @@
         "action": "优先保留权重"
       },
       {
-        "theme_key": "china_broad_core",
-        "theme": "A股宽基/中国宏观",
-        "signals": 28,
-        "basis": "T30",
-        "samples": 10,
-        "win_rate_pct": 40.0,
-        "avg_return_pct": -1.259,
-        "relative_win_rate_pct": 60.0,
-        "avg_relative_return_pct": 0.175,
-        "rank_score": 4.364,
-        "verdict": "降权观察",
-        "action": "降权复盘"
-      },
-      {
         "theme_key": "ai_infra",
         "theme": "AI基础设施链",
-        "signals": 14,
+        "signals": 13,
         "basis": "T30",
-        "samples": 5,
-        "win_rate_pct": 40.0,
-        "avg_return_pct": -2.57,
-        "relative_win_rate_pct": 40.0,
-        "avg_relative_return_pct": -1.135,
-        "rank_score": 1.886,
-        "verdict": "降权观察",
-        "action": "降权复盘"
+        "samples": 4,
+        "win_rate_pct": 50.0,
+        "avg_return_pct": 0.424,
+        "relative_win_rate_pct": 50.0,
+        "avg_relative_return_pct": 1.29,
+        "rank_score": 7.327,
+        "verdict": "维持观察",
+        "action": "等待二次确认"
       },
       {
-        "theme_key": "wind_power_aidc",
-        "theme": "风电/算力绿电",
-        "signals": 25,
+        "theme_key": "china_broad_core",
+        "theme": "A股宽基/中国宏观",
+        "signals": 27,
         "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 25.0,
-        "avg_return_pct": -1.694,
-        "relative_win_rate_pct": 25.0,
-        "avg_relative_return_pct": -0.829,
-        "rank_score": 1.726,
-        "verdict": "降权观察",
-        "action": "降权复盘"
-      },
-      {
-        "theme_key": "grid_storage_power",
-        "theme": "电网/储能/火电调峰",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 8,
-        "win_rate_pct": 25.0,
-        "avg_return_pct": -1.694,
-        "relative_win_rate_pct": 25.0,
-        "avg_relative_return_pct": -0.829,
-        "rank_score": 1.726,
-        "verdict": "降权观察",
-        "action": "降权复盘"
+        "samples": 9,
+        "win_rate_pct": 44.4,
+        "avg_return_pct": -0.757,
+        "relative_win_rate_pct": 55.6,
+        "avg_relative_return_pct": 0.187,
+        "rank_score": 5.314,
+        "verdict": "维持观察",
+        "action": "等待二次确认"
       },
       {
         "theme_key": "ai_power_base",
@@ -11591,38 +11759,66 @@
         "basis": "T30",
         "samples": 10,
         "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8,
-        "rank_score": 1.706,
+        "avg_return_pct": -1.361,
+        "relative_win_rate_pct": 40.0,
+        "avg_relative_return_pct": -0.14,
+        "rank_score": 3.041,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
       {
         "theme_key": "power",
         "theme": "电力",
-        "signals": 28,
+        "signals": 27,
         "basis": "T30",
-        "samples": 10,
-        "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8,
-        "rank_score": 1.706,
+        "samples": 9,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703,
+        "rank_score": 1.581,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
       {
         "theme_key": "energy_power",
         "theme": "能源电力链",
-        "signals": 28,
+        "signals": 27,
         "basis": "T30",
-        "samples": 10,
-        "win_rate_pct": 30.0,
-        "avg_return_pct": -2.234,
-        "relative_win_rate_pct": 30.0,
-        "avg_relative_return_pct": -0.8,
-        "rank_score": 1.706,
+        "samples": 9,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703,
+        "rank_score": 1.581,
+        "verdict": "降权观察",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "wind_power_aidc",
+        "theme": "风电/算力绿电",
+        "signals": 26,
+        "basis": "T30",
+        "samples": 9,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703,
+        "rank_score": 1.581,
+        "verdict": "降权观察",
+        "action": "降权复盘"
+      },
+      {
+        "theme_key": "grid_storage_power",
+        "theme": "电网/储能/火电调峰",
+        "signals": 24,
+        "basis": "T30",
+        "samples": 9,
+        "win_rate_pct": 22.2,
+        "avg_return_pct": -1.647,
+        "relative_win_rate_pct": 33.3,
+        "avg_relative_return_pct": -0.703,
+        "rank_score": 1.581,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
@@ -11631,26 +11827,26 @@
         "theme": "新能源价格周期",
         "signals": 12,
         "basis": "T30",
-        "samples": 4,
+        "samples": 5,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -6.361,
+        "avg_return_pct": -6.42,
         "relative_win_rate_pct": 0.0,
         "avg_relative_return_pct": 0.0,
-        "rank_score": -5.361,
+        "rank_score": -5.17,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
       {
         "theme_key": "gold_real_rates",
         "theme": "黄金/实际利率",
-        "signals": 14,
+        "signals": 13,
         "basis": "T30",
         "samples": 5,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -8.807,
+        "avg_return_pct": -9.101,
         "relative_win_rate_pct": 0.0,
         "avg_relative_return_pct": 0.0,
-        "rank_score": -7.557,
+        "rank_score": -7.851,
         "verdict": "降权观察",
         "action": "降权复盘"
       },
@@ -11661,10 +11857,10 @@
         "basis": "T30",
         "samples": 10,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -8.955,
+        "avg_return_pct": -9.102,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -7.998,
-        "rank_score": -13.054,
+        "avg_relative_return_pct": -8.359,
+        "rank_score": -13.453,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       },
@@ -11673,12 +11869,12 @@
         "theme": "资源品/关键矿产",
         "signals": 26,
         "basis": "T30",
-        "samples": 9,
+        "samples": 10,
         "win_rate_pct": 0.0,
-        "avg_return_pct": -8.861,
+        "avg_return_pct": -9.102,
         "relative_win_rate_pct": 0.0,
-        "avg_relative_return_pct": -8.211,
-        "rank_score": -13.109,
+        "avg_relative_return_pct": -8.359,
+        "rank_score": -13.453,
         "verdict": "跑输基准降权",
         "action": "降权复盘"
       },
@@ -11698,21 +11894,21 @@
       }
     ],
     "lines": [
-      "- 半导体：T30 样本 8，胜率 75%，均值 +6.46%，相对基准 +7.58%，动作：优先保留权重。",
-      "- 半导体材料/卡脖子链：T30 样本 8，胜率 75%，均值 +6.46%，相对基准 +7.58%，动作：优先保留权重。",
-      "- 氦气/电子特气：T30 样本 8，胜率 75%，均值 +6.46%，相对基准 +7.58%，动作：优先保留权重。"
+      "- 半导体：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。",
+      "- 半导体材料/卡脖子链：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。",
+      "- 氦气/电子特气：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。"
     ],
     "best": {
       "theme_key": "semiconductor",
       "theme": "半导体",
       "signals": 24,
       "basis": "T30",
-      "samples": 8,
-      "win_rate_pct": 75.0,
-      "avg_return_pct": 6.455,
-      "relative_win_rate_pct": 75.0,
-      "avg_relative_return_pct": 7.575,
-      "rank_score": 20.758,
+      "samples": 10,
+      "win_rate_pct": 80.0,
+      "avg_return_pct": 6.158,
+      "relative_win_rate_pct": 80.0,
+      "avg_relative_return_pct": 7.369,
+      "rank_score": 20.816,
       "verdict": "保留加权",
       "action": "优先保留权重"
     },
@@ -11807,20 +12003,6 @@
       "theme": "AI基础设施链",
       "code": "588930",
       "name": "科创人工智能ETF银华",
-      "created_at_utc": "2026-10-24T16:27:55",
-      "source": "industry_radar",
-      "horizon": "T30",
-      "return_pct": -14.547,
-      "relative_return_pct": -10.837,
-      "reason": "行业逻辑未兑现",
-      "lesson": "同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。",
-      "status": "待复盘"
-    },
-    {
-      "theme_key": "ai_infra",
-      "theme": "AI基础设施链",
-      "code": "588930",
-      "name": "科创人工智能ETF银华",
       "created_at_utc": "2026-10-27T18:35:17",
       "source": "industry_radar",
       "horizon": "T30",
@@ -11899,6 +12081,20 @@
       "reason": "行业逻辑未兑现",
       "lesson": "同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。",
       "status": "待复盘"
+    },
+    {
+      "theme_key": "advanced_packaging",
+      "theme": "先进封装/玻璃基板",
+      "code": "512480",
+      "name": "半导体ETF",
+      "created_at_utc": "2026-10-26T19:04:05",
+      "source": "industry_radar",
+      "horizon": "T30",
+      "return_pct": -13.109,
+      "relative_return_pct": -7.845,
+      "reason": "行业逻辑未兑现",
+      "lesson": "同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。",
+      "status": "待复盘"
     }
   ],
   "mistake_summary": {
@@ -11922,46 +12118,11 @@
       "score_delta": -2,
       "basis": "T30"
     },
-    "power": {
-      "theme": "电力",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "china_broad_core": {
-      "theme": "A股宽基/中国宏观",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "energy_power": {
-      "theme": "能源电力链",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "metals_gold": {
-      "theme": "有色/黄金",
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
     "dividend_lowvol": {
       "theme": "红利低波",
       "verdict": "保留加权",
       "adjustment": "小幅加权",
       "score_delta": 1,
-      "basis": "T30"
-    },
-    "hk_tech": {
-      "theme": "港股科技ETF",
-      "verdict": "跑输基准降权",
-      "adjustment": "相对收益降权",
-      "score_delta": -2,
       "basis": "T30"
     },
     "dividend_defense": {
@@ -11971,6 +12132,13 @@
       "score_delta": 1,
       "basis": "T30"
     },
+    "metals_gold": {
+      "theme": "有色/黄金",
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
     "resource_metals": {
       "theme": "资源品/关键矿产",
       "verdict": "跑输基准降权",
@@ -11978,17 +12146,10 @@
       "score_delta": -2,
       "basis": "T30"
     },
-    "wind_power_aidc": {
-      "theme": "风电/算力绿电",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
-      "score_delta": -2,
-      "basis": "T30"
-    },
-    "grid_storage_power": {
-      "theme": "电网/储能/火电调峰",
-      "verdict": "降权观察",
-      "adjustment": "自动降权",
+    "hk_tech": {
+      "theme": "港股科技ETF",
+      "verdict": "跑输基准降权",
+      "adjustment": "相对收益降权",
       "score_delta": -2,
       "basis": "T30"
     },
@@ -12041,15 +12202,36 @@
       "score_delta": 1,
       "basis": "T30"
     },
-    "gold_real_rates": {
-      "theme": "黄金/实际利率",
+    "power": {
+      "theme": "电力",
       "verdict": "降权观察",
       "adjustment": "自动降权",
       "score_delta": -2,
       "basis": "T30"
     },
-    "ai_infra": {
-      "theme": "AI基础设施链",
+    "energy_power": {
+      "theme": "能源电力链",
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "wind_power_aidc": {
+      "theme": "风电/算力绿电",
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "grid_storage_power": {
+      "theme": "电网/储能/火电调峰",
+      "verdict": "降权观察",
+      "adjustment": "自动降权",
+      "score_delta": -2,
+      "basis": "T30"
+    },
+    "gold_real_rates": {
+      "theme": "黄金/实际利率",
       "verdict": "降权观察",
       "adjustment": "自动降权",
       "score_delta": -2,
@@ -12064,13 +12246,13 @@
     }
   },
   "lines": [
-    "- 本次新增待验证信号 1 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
-    "- AI电力底座：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
-    "- 电力：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
-    "- A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 -1.26%｜相对基准 +0.17%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
-    "- 能源电力链：T+30 10次｜胜率 30%｜均值 -2.23%｜相对基准 -0.80%；T+60 样本不足；T+90 样本不足；结论：降权观察。"
+    "- 本次新增待验证信号 10 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
+    "- AI电力底座：T+30 10次｜胜率 30%｜均值 -1.36%｜相对基准 -0.14%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
+    "- 红利低波：T+30 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74%；T+60 样本不足；T+90 样本不足；结论：保留加权。",
+    "- 红利低波/防御：T+30 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74%；T+60 样本不足；T+90 样本不足；结论：保留加权。",
+    "- 有色/黄金：T+30 10次｜胜率 0%｜均值 -9.10%｜相对基准 -8.36%；T+60 样本不足；T+90 样本不足；结论：跑输基准降权。"
   ],
-  "added_count": 1,
+  "added_count": 10,
   "signal_count": 500,
   "note": "这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。"
 }
