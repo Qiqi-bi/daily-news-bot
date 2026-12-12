@@ -4,41 +4,65 @@
 
 ## 30 秒总览
 
-- Asian markets and oil fall on fears of further US rate rises；主要影响：macro, energy, markets；方向：偏利空。
-- Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation；主要影响：geopolitics, energy, macro；方向：分化。
-- Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu；主要影响：geopolitics；方向：中性。
-- Adventures in central bank bond buying；主要影响：macro, markets；方向：中性。
-- Rice prices surge as extreme weather hits global harvests；主要影响：macro, markets；方向：偏利空。
+- Oil tumbles to four-month low over Iran peace hopes；主要影响：geopolitics, energy, markets；方向：分化。
+- Oil price falls to lowest since August on US-Iran war peace hopes；主要影响：macro, geopolitics, energy；方向：分化。
+- Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires；主要影响：geopolitics；方向：中性。
+- U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue；主要影响：geopolitics, energy, macro；方向：中性。
+- Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups；主要影响：markets；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：79.180 USD | 日变动 -3.333% | 下跌
-- 布伦特原油：87.350 USD | 日变动 -3.138% | 下跌
-- 黄金：3,673.10 USD | 日变动 -1.941% | 下跌
-- 美元指数：105.57 USD | 日变动 -0.092% | 震荡
-- 美国10Y国债收益率：4.929 USD | 日变动 -0.162% | 震荡
-- VIX：26.230 USD | 日变动 +26.532% | 上涨
-- 标普500期货：7,022.50 USD | 日变动 -0.432% | 下跌
-- 纳斯达克100期货：25,783.00 USD | 日变动 -0.892% | 下跌
+- WTI原油：77.200 USD | 日变动 -5.750% | 下跌
+- 布伦特原油：83.040 USD | 日变动 -7.917% | 下跌
+- 黄金：3,743.70 USD | 日变动 -0.056% | 震荡
+- 美元指数：105.49 USD | 日变动 -0.168% | 震荡
+- 美国10Y国债收益率：4.883 USD | 日变动 -0.933% | 下跌
+- VIX：23.250 USD | 日变动 -11.361% | 下跌
+- 标普500期货：7,068.75 USD | 日变动 +0.223% | 震荡
+- 纳斯达克100期货：26,322.50 USD | 日变动 +1.182% | 上涨
 
 ## 今日最重要的事件
 
-### 1. Asian markets and oil fall on fears of further US rate rises
-**一句话结论：** 这是一个与 macro, energy, markets 相关的重要事件，市场方向偏向 偏利空。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Weakness follows sharp declines on Wall Street on Thursday
+### 1. Oil tumbles to four-month low over Iran peace hopes
+**一句话结论：** 这是一个与 geopolitics, energy, markets 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement
 **为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, energy, markets 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 2. Oil price falls to lowest since August on US-Iran war peace hopes
+**一句话结论：** 这是一个与 macro, geopolitics, energy 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 3. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 分化。
+### 4. U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
+**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.
+**发生了什么：** A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -47,68 +71,44 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
-**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
+### 5. Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups
+**一句话结论：** 这是一个与 markets 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
+**发生了什么：** Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.
 **为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**影响链条：** 事件发生 → 预期变化 → markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine
+**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 4. Adventures in central bank bond buying
-**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** None dare call it QE
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 5. Rice prices surge as extreme weather hits global harvests
-**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 偏利空。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Falling production and higher consumption threaten to drive up food inflation in Asia and west Africa
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 6. U.S. House advances resolution to halt Iran war as government shutdown looms
-**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** The White House has opposed the resolution, claiming "immediate, material risks to U.S. forces and missions."
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- Asian markets and oil fall on fears of further US rate rises ｜ 关键词：rate / fall / rises / wall | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation ｜ 关键词：raise / hopes / slide / israel | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu ｜ 关键词：military / eisenkot / former / chief | 近 7 天出现 1 次 | 上次出现：2026-12-06T21:08:04 | 近期标题：Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters
-- Adventures in central bank bond buying ｜ 关键词：central / bank / buying / call | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Rice prices surge as extreme weather hits global harvests ｜ 关键词：food / asia / global / falling | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- U.S. House advances resolution to halt Iran war as government shutdown looms ｜ 关键词：claiming / resolution / advances / white | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Oil tumbles to four-month low over Iran peace hopes ｜ 关键词：iran / falls / house / oil | 近 7 天出现 1 次 | 上次出现：2026-12-11T06:26:48 | 近期标题：Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- Oil price falls to lowest since August on US-Iran war peace hopes ｜ 关键词：iran / august / lowest / since | 近 7 天出现 1 次 | 上次出现：2026-12-11T06:26:48 | 近期标题：Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires ｜ 关键词：trump / ukraine / backed / ceasefires | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue ｜ 关键词：iran / trigger / blockade / erase | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups ｜ 关键词：rights / world / broadcast / billion | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine ｜ 关键词：trump / ukraine / president / putin | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. Asian markets and oil fall on fears of further US rate rises 是否获得更多官方确认或实质性进展。
-2. Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation 是否获得更多官方确认或实质性进展。
-3. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu 是否获得更多官方确认或实质性进展。
+1. Oil tumbles to four-month low over Iran peace hopes 是否获得更多官方确认或实质性进展。
+2. Oil price falls to lowest since August on US-Iran war peace hopes 是否获得更多官方确认或实质性进展。
+3. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -126,42 +126,45 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险中：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 6：不追涨，降低单次动作，等美元、VIX、油价和股指至少两项缓和。
+- 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
+- 当前分数 4：正常观察；该框架只做风险提示，不自动买卖。
 - 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 美联储/政策换挡 | 新闻命中：fed | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
-| 能源/通道冲击 | 新闻命中：oil | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
-| 美股去杠杆 | 纳斯达克100期货 -0.89% 下跌；VIX +26.53% 上涨 | 高估值资产放量下跌时，先看去杠杆和保证金压力，不急着抄底。 | 看纳指/标普继续下行，VIX和信用利差是否扩大。 | 股指收复跌幅，VIX回落，成交没有继续放大。 |
+| 美联储/政策换挡 | 新闻命中：interest rate | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+| 能源/通道冲击 | 新闻命中：oil / crude / brent | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
 - 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -3.33% 下跌；布伦特原油 -3.14% 下跌；黄金 -1.94% 下跌；美元指数 -0.09% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Asian markets and oil fall on fears of further US rate rises | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -3.33% 下跌；布伦特原油 -3.14% 下跌；黄金 -1.94% 下跌；美元指数 -0.09% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| U.S. House advances resolution to halt Iran war as government shutdown looms | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -3.33% 下跌；布伦特原油 -3.14% 下跌；黄金 -1.94% 下跌；美元指数 -0.09% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
+| Oil tumbles to four-month low over Iran peace hopes | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -5.75% 下跌；布伦特原油 -7.92% 下跌；黄金 -0.06% 震荡；美元指数 -0.17% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -5.75% 下跌；布伦特原油 -7.92% 下跌；黄金 -0.06% 震荡；美元指数 -0.17% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -5.75% 下跌；布伦特原油 -7.92% 下跌；美元指数 -0.17% 震荡；VIX -11.36% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -5.75% 下跌；布伦特原油 -7.92% 下跌；美元指数 -0.17% 震荡；VIX -11.36% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
-- 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
-- 最先盯：政策压价/格局行业｜立即-1个季度｜置信度 低。
-- 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
+- 今天没有生成强发酵预警卡；继续按核心事件、资源博弈和纪律面板观察。
+- 如果只有单一叙事，没有政策、订单或价格确认，先不升级。
 
-| 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
-|---|---|---|---|---|---|
-| 政策压价/格局行业（低） | 立即-1个季度 | 有些行业看起来成本上涨、海外涨价，但利润可能被政策压价或保供任务吃掉。 当行业承担民生、农业、运输或保供任务时，价格传导不一定完整；商品涨价不等于相关资产一定受益。 | 看官方定价/限价、出口限制、补贴兑现、库存、企业毛利率和现金流。 价格验证：WTI原油 -3.33% 下跌；布伦特原油 -3.14% 下跌；美元指数 -0.09% 震荡；美国10Y国债收益率 -0.16% 震荡。 | 如果政策允许涨价、补贴覆盖成本，或出口限制解除，行业利润弹性重新上修。 | 这是负面过滤器：先排除“该涨但不能涨”的行业，避免被表面涨价误导。 |
+### 固定框架
+
+- 左侧线索：先找约束变化，不等所有人都确认后再追。
+- 预测对象：只预测可能发酵的主线和验证条件，不预测必涨必跌。
+- 验证顺序：政策/订单/产能/价格/相对强弱，至少两项同向才升级。
+- 失效条件：如果核心约束被解除，或价格不确认，就降级观察。
+- 组合纪律：预测卡片只提醒你看什么，不直接替你买卖。
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -187,68 +190,68 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 10 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
-- AI电力底座：T+30 10次｜胜率 30%｜均值 -1.36%｜相对基准 -0.14%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- 红利低波：T+30 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74%；T+60 样本不足；T+90 样本不足；结论：保留加权。
-- 红利低波/防御：T+30 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74%；T+60 样本不足；T+90 样本不足；结论：保留加权。
-- 有色/黄金：T+30 10次｜胜率 0%｜均值 -9.10%｜相对基准 -8.36%；T+60 样本不足；T+90 样本不足；结论：跑输基准降权。
+- 本次新增待验证信号 12 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- AI电力底座：T+30 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 电力：T+30 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 -0.76%｜相对基准 +0.26%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 能源电力链：T+30 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 
 | 主题 | 信号数 | T+30 | T+60 | T+90 | 结论 | 权重 |
 |---|---:|---|---|---|---|---|
-| AI电力底座 | 28 | 10次｜胜率 30%｜均值 -1.36%｜相对基准 -0.14% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 红利低波 | 28 | 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
-| 红利低波/防御 | 28 | 10次｜胜率 80%｜均值 +1.26%｜相对基准 +1.74% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
-| 有色/黄金 | 27 | 10次｜胜率 0%｜均值 -9.10%｜相对基准 -8.36% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 资源品/关键矿产 | 26 | 10次｜胜率 0%｜均值 -9.10%｜相对基准 -8.36% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
-| 港股科技ETF | 26 | 10次｜胜率 0%｜均值 -10.01%｜相对基准 -9.54% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
+| AI电力底座 | 28 | 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 电力 | 28 | 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| A股宽基/中国宏观 | 28 | 10次｜胜率 40%｜均值 -0.76%｜相对基准 +0.26% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 能源电力链 | 28 | 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 风电/算力绿电 | 27 | 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 电网/储能/火电调峰 | 26 | 10次｜胜率 20%｜均值 -1.93%｜相对基准 -0.91% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 半导体 | 24 | 10次｜胜率 80%｜均值 +6.16%｜相对基准 +7.37% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
 | 半导体材料/卡脖子链 | 24 | 10次｜胜率 80%｜均值 +6.16%｜相对基准 +7.37% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
 
 ## 行业雷达命中率榜
 
+- 光通信/空心光纤/CPO：T30 样本 8，胜率 100%，均值 +10.87%，相对基准 +11.06%，动作：优先保留权重。
 - 半导体：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。
 - 半导体材料/卡脖子链：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。
-- 氦气/电子特气：T30 样本 10，胜率 80%，均值 +6.16%，相对基准 +7.37%，动作：优先保留权重。
 
 | 行业 | 窗口 | 样本 | 胜率 | 均值 | 相对基准 | 动作 |
 |---|---|---:|---:|---:|---:|---|
+| 光通信/空心光纤/CPO | T30 | 8 | 100% | +10.87% | +11.06% | 优先保留权重 |
 | 半导体 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
 | 半导体材料/卡脖子链 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
 | 氦气/电子特气 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
 | 六氟化钨/前驱体 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
 | 光刻胶/靶材 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
 | 先进封装/玻璃基板 | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
-| 光通信/空心光纤/CPO | T30 | 10 | 80% | +6.16% | +7.37% | 优先保留权重 |
-| 红利低波 | T30 | 10 | 80% | +1.26% | +1.74% | 优先保留权重 |
+| 红利低波 | T30 | 8 | 75% | +0.52% | +0.25% | 优先保留权重 |
 
 ## 错误复盘库
 
 - 错误复盘库记录 12 条负向样本；最多的问题是：行业逻辑未兑现。
-- 有色/黄金 / 有色ETF：T30 -16.21%，相对基准 -12.74%，信号升级过早；先留在观察层，等价格和新闻复核后再提高权重。
-- 资源品/关键矿产 / 有色ETF：T30 -16.21%，相对基准 -12.74%，行业逻辑未兑现；同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。
+- 港股科技ETF / 恒生科技指数ETF：T30 -15.49%，相对基准 -14.42%，价格确认失败；降低该主题权重，避免把短期叙事当作趋势。
+- 港股科技ETF / 港股科技ETF：T30 -15.21%，相对基准 -14.14%，价格确认失败；降低该主题权重，避免把短期叙事当作趋势。
 
 | 主题 | 标的 | 窗口 | 结果 | 相对基准 | 原因 | 下次规则 |
 |---|---|---|---:|---:|---|---|
-| 有色/黄金 | 有色ETF | T30 | -16.21% | -12.74% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
-| 资源品/关键矿产 | 有色ETF | T30 | -16.21% | -12.74% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | 港股科技ETF | 恒生科技指数ETF | T30 | -15.49% | -14.42% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
 | 港股科技ETF | 港股科技ETF | T30 | -15.21% | -14.14% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
-| 新能源价格周期 | 创业板ETF易方达 | T30 | -15.17% | +0.00% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | AI基础设施链 | 科创人工智能ETF银华 | T30 | -13.65% | -9.68% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | 半导体 | 半导体ETF | T30 | -13.11% | -7.84% | 价格确认失败 | 降低该主题权重，避免把短期叙事当作趋势。 |
 | 半导体材料/卡脖子链 | 半导体ETF | T30 | -13.11% | -7.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
+| 氦气/电子特气 | 半导体ETF | T30 | -13.11% | -7.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
+| 六氟化钨/前驱体 | 半导体ETF | T30 | -13.11% | -7.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
+| 光刻胶/靶材 | 半导体ETF | T30 | -13.11% | -7.84% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 
 > 这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-11T06:26:48 UTC / 2026-12-11T14:26:48 BJT。
-- 抓取窗口：2026-12-10T06:26:48 UTC → 2026-12-11T06:26:48 UTC。
-- 实际新闻：共 128 条；最早 2026-12-10T06:26:49，最新 2026-12-11T06:26:48；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 17/39；API 4/5；官方源 5/28；官方网页 8 条。
+- 生成时间：2026-12-12T06:24:25 UTC / 2026-12-12T14:24:25 BJT。
+- 抓取窗口：2026-12-11T06:24:25 UTC → 2026-12-12T06:24:25 UTC。
+- 实际新闻：共 125 条；最早 2026-12-11T06:24:35，最新 2026-12-12T06:02:53；最新距生成约 0.36小时，状态：新鲜。
+- 来源覆盖：RSS 17/39；API 4/5；官方源 6/28；官方网页 6 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：29 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 7 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 10｜中 93｜低 25。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 时间窗内无新内容的来源：28 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 6 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 8｜中 89｜低 28。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
