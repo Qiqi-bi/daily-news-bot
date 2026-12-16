@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-16T06:22:45",
+  "updated_at_utc": "2026-12-16T21:33:51",
   "signals": [
+    {
+      "id": "20261216213351-industry_radar-new_energy_cycle-159915",
+      "created_at_utc": "2026-12-16T21:33:51",
+      "source": "industry_radar",
+      "theme": "新能源价格周期",
+      "theme_key": "new_energy_cycle",
+      "priority": "今日关注",
+      "score": 2.0,
+      "code": "159915",
+      "name": "创业板ETF易方达",
+      "start_price": 2.378,
+      "benchmark_code": "159915",
+      "benchmark_name": "创业板ETF",
+      "benchmark_start_price": 2.378,
+      "observations": {}
+    },
     {
       "id": "20261216062245-candidate_pool-semiconductor-512480",
       "created_at_utc": "2026-12-16T06:22:45",
@@ -10519,36 +10535,6 @@
           "relative_hit": true
         }
       }
-    },
-    {
-      "id": "20261030182752-industry_radar-photoresist_materials-588200",
-      "created_at_utc": "2026-10-30T18:27:52",
-      "source": "industry_radar",
-      "theme": "光刻胶/靶材",
-      "theme_key": "photoresist_materials",
-      "priority": "今日关注",
-      "score": 6.0,
-      "code": "588200",
-      "name": "科创芯片ETF",
-      "start_price": 0.775,
-      "benchmark_code": "510300",
-      "benchmark_name": "沪深300ETF",
-      "benchmark_start_price": 4.065,
-      "observations": {
-        "t30": {
-          "observed_at_utc": "2026-11-29T21:11:13",
-          "elapsed_days": 30.11,
-          "price": 0.926,
-          "return_pct": 19.484,
-          "hit": true,
-          "benchmark_code": "510300",
-          "benchmark_name": "沪深300ETF",
-          "benchmark_price": 4.162,
-          "benchmark_return_pct": 2.386,
-          "relative_return_pct": 17.098,
-          "relative_hit": true
-        }
-      }
     }
   ],
   "rows": [
@@ -11003,51 +10989,6 @@
       "adjustment_basis": "T30"
     },
     {
-      "theme_key": "photoresist_materials",
-      "theme": "光刻胶/靶材",
-      "signals": 24,
-      "t30": {
-        "samples": 10,
-        "hits": 10,
-        "sum_return_pct": 93.53,
-        "relative_samples": 10,
-        "relative_hits": 10,
-        "sum_relative_return_pct": 95.988,
-        "win_rate_pct": 100.0,
-        "avg_return_pct": 9.353,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 9.599
-      },
-      "t60": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "t90": {
-        "samples": 0,
-        "hits": 0,
-        "sum_return_pct": 0.0,
-        "relative_samples": 0,
-        "relative_hits": 0,
-        "sum_relative_return_pct": 0.0,
-        "win_rate_pct": null,
-        "avg_return_pct": null,
-        "relative_win_rate_pct": null,
-        "avg_relative_return_pct": null
-      },
-      "verdict": "保留加权",
-      "adjustment": "小幅加权",
-      "score_delta": 1,
-      "adjustment_basis": "T30"
-    },
-    {
       "theme_key": "metals_gold",
       "theme": "有色/黄金",
       "signals": 27,
@@ -11135,6 +11076,51 @@
       "verdict": "跑输基准降权",
       "adjustment": "相对收益降权",
       "score_delta": -2,
+      "adjustment_basis": "T30"
+    },
+    {
+      "theme_key": "photoresist_materials",
+      "theme": "光刻胶/靶材",
+      "signals": 23,
+      "t30": {
+        "samples": 9,
+        "hits": 9,
+        "sum_return_pct": 74.04599999999999,
+        "relative_samples": 9,
+        "relative_hits": 9,
+        "sum_relative_return_pct": 78.89,
+        "win_rate_pct": 100.0,
+        "avg_return_pct": 8.227,
+        "relative_win_rate_pct": 100.0,
+        "avg_relative_return_pct": 8.766
+      },
+      "t60": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "t90": {
+        "samples": 0,
+        "hits": 0,
+        "sum_return_pct": 0.0,
+        "relative_samples": 0,
+        "relative_hits": 0,
+        "sum_relative_return_pct": 0.0,
+        "win_rate_pct": null,
+        "avg_return_pct": null,
+        "relative_win_rate_pct": null,
+        "avg_relative_return_pct": null
+      },
+      "verdict": "保留加权",
+      "adjustment": "小幅加权",
+      "score_delta": 1,
       "adjustment_basis": "T30"
     },
     {
@@ -11455,7 +11441,7 @@
     {
       "theme_key": "new_energy_cycle",
       "theme": "新能源价格周期",
-      "signals": 11,
+      "signals": 12,
       "t30": {
         "samples": 4,
         "hits": 0,
@@ -11557,20 +11543,6 @@
         "action": "优先保留权重"
       },
       {
-        "theme_key": "photoresist_materials",
-        "theme": "光刻胶/靶材",
-        "signals": 24,
-        "basis": "T30",
-        "samples": 10,
-        "win_rate_pct": 100.0,
-        "avg_return_pct": 9.353,
-        "relative_win_rate_pct": 100.0,
-        "avg_relative_return_pct": 9.599,
-        "rank_score": 27.572,
-        "verdict": "保留加权",
-        "action": "优先保留权重"
-      },
-      {
         "theme_key": "advanced_packaging",
         "theme": "先进封装/玻璃基板",
         "signals": 22,
@@ -11595,6 +11567,20 @@
         "relative_win_rate_pct": 100.0,
         "avg_relative_return_pct": 9.361,
         "rank_score": 26.51,
+        "verdict": "保留加权",
+        "action": "优先保留权重"
+      },
+      {
+        "theme_key": "photoresist_materials",
+        "theme": "光刻胶/靶材",
+        "signals": 23,
+        "basis": "T30",
+        "samples": 9,
+        "win_rate_pct": 100.0,
+        "avg_return_pct": 8.227,
+        "relative_win_rate_pct": 100.0,
+        "avg_relative_return_pct": 8.766,
+        "rank_score": 25.863,
         "verdict": "保留加权",
         "action": "优先保留权重"
       },
@@ -11727,7 +11713,7 @@
       {
         "theme_key": "new_energy_cycle",
         "theme": "新能源价格周期",
-        "signals": 11,
+        "signals": 12,
         "basis": "T30",
         "samples": 4,
         "win_rate_pct": 0.0,
@@ -12076,13 +12062,6 @@
       "score_delta": 1,
       "basis": "T30"
     },
-    "photoresist_materials": {
-      "theme": "光刻胶/靶材",
-      "verdict": "保留加权",
-      "adjustment": "小幅加权",
-      "score_delta": 1,
-      "basis": "T30"
-    },
     "metals_gold": {
       "theme": "有色/黄金",
       "verdict": "跑输基准降权",
@@ -12095,6 +12074,13 @@
       "verdict": "跑输基准降权",
       "adjustment": "相对收益降权",
       "score_delta": -2,
+      "basis": "T30"
+    },
+    "photoresist_materials": {
+      "theme": "光刻胶/靶材",
+      "verdict": "保留加权",
+      "adjustment": "小幅加权",
+      "score_delta": 1,
       "basis": "T30"
     },
     "hk_tech": {
@@ -12148,13 +12134,13 @@
     }
   },
   "lines": [
-    "- 本次新增待验证信号 16 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
+    "- 本次新增待验证信号 1 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。",
     "- AI电力底座：T+30 10次｜胜率 30%｜均值 -0.96%｜相对基准 -0.65%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
     "- 电力：T+30 10次｜胜率 30%｜均值 -0.96%｜相对基准 -0.65%；T+60 样本不足；T+90 样本不足；结论：降权观察。",
     "- A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 +0.06%｜相对基准 +0.37%；T+60 样本不足；T+90 样本不足；结论：维持观察。",
     "- 能源电力链：T+30 10次｜胜率 30%｜均值 -0.96%｜相对基准 -0.65%；T+60 样本不足；T+90 样本不足；结论：降权观察。"
   ],
-  "added_count": 16,
+  "added_count": 1,
   "signal_count": 500,
   "note": "这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。"
 }

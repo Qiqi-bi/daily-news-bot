@@ -4,29 +4,29 @@
 
 ## 30 秒总览
 
-- Nvidia’s Huang admitted to affairs with more foreign nationals, sources say；主要影响：geopolitics, technology, macro；方向：偏利多。
-- Trump closes G20 summit saying Putin wants a deal, but Zelensky does not；主要影响：geopolitics, technology；方向：分化。
-- FirstFT: US rebuffs Ukraine in fractious G20；主要影响：geopolitics, technology；方向：偏利多。
-- Gas prices fall to the lowest since early March but are stubbornly high for mid-December；主要影响：geopolitics, energy, macro；方向：中性。
-- Australia's Origin Energy probes second cybersecurity incident in a week - Reuters；主要影响：energy, technology, markets；方向：中性。
+- Another Jensen Huang Bombshell；主要影响：geopolitics, technology, macro；方向：偏利多。
+- Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade；主要影响：geopolitics, energy, markets；方向：分化。
+- Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says；主要影响：geopolitics；方向：中性。
+- Alleged conman inserted himself into US-Iran talks；主要影响：macro, geopolitics；方向：中性。
+- China Fends Off Another Push to Curb Its Cheap Exports；主要影响：geopolitics, macro；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：76.400 USD | 日变动 +0.421% | 上涨
-- 布伦特原油：82.260 USD | 日变动 -1.094% | 下跌
-- 黄金：3,697.60 USD | 日变动 -1.083% | 下跌
-- 美元指数：106.04 USD | 日变动 +0.114% | 震荡
-- 美国10Y国债收益率：4.839 USD | 日变动 -0.901% | 下跌
-- VIX：25.400 USD | 日变动 +9.247% | 上涨
-- 标普500期货：6,997.25 USD | 日变动 +1.424% | 上涨
-- 纳斯达克100期货：26,268.50 USD | 日变动 +2.020% | 上涨
+- WTI原油：78.800 USD | 日变动 +3.575% | 上涨
+- 布伦特原油：84.960 USD | 日变动 +2.152% | 上涨
+- 黄金：3,678.00 USD | 日变动 -1.608% | 下跌
+- 美元指数：106.59 USD | 日变动 +0.823% | 上涨
+- 美国10Y国债收益率：4.895 USD | 日变动 +1.157% | 上涨
+- VIX：23.770 USD | 日变动 -6.417% | 下跌
+- 标普500期货：7,040.00 USD | 日变动 +2.044% | 上涨
+- 纳斯达克100期货：26,552.75 USD | 日变动 +3.123% | 上涨
 
 ## 今日最重要的事件
 
-### 1. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
+### 1. Another Jensen Huang Bombshell
 **一句话结论：** 这是一个与 geopolitics, technology, macro 相关的重要事件，市场方向偏向 偏利多。
 **真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.
+**发生了什么：** Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.
 **为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, technology, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -35,82 +35,82 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-**一句话结论：** 这是一个与 geopolitics, technology 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, technology 重新定价。
+### 2. Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade
+**一句话结论：** 这是一个与 geopolitics, energy, markets 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters / investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6% / Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 3. Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. FirstFT: US rebuffs Ukraine in fractious G20
-**一句话结论：** 这是一个与 geopolitics, technology 相关的重要事件，市场方向偏向 偏利多。
+### 4. Alleged conman inserted himself into US-Iran talks
+**一句话结论：** 这是一个与 macro, geopolitics 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Also in today’s newsletter: betting on Norwegian bonds, and AI bootleggers
+**发生了什么：** Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, technology 重新定价。
+**影响链条：** 事件发生 → 预期变化 → macro, geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. Gas prices fall to the lowest since early March but are stubbornly high for mid-December
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
+### 5. China Fends Off Another Push to Curb Its Cheap Exports
+**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.
+**发生了什么：** President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
+**一句话结论：** 这是一个与 macro, technology, markets 相关的重要事件，市场方向偏向 偏利空。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → macro, technology, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：是；近期相似标题：investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. Australia's Origin Energy probes second cybersecurity incident in a week - Reuters
-**一句话结论：** 这是一个与 energy, technology, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Australia's Origin Energy probes second cybersecurity incident in a week Reuters
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → energy, technology, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 6. Japan exports growth in November sharply misses estimates, imports overshoot expectations
-**一句话结论：** 这是一个与 markets, macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → markets, macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
 ## 连续事件追踪
 
-- Nvidia’s Huang admitted to affairs with more foreign nationals, sources say ｜ 关键词：huang / nvidia / jensen / ceo | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Trump closes G20 summit saying Putin wants a deal, but Zelensky does not ｜ 关键词：summit / war / g20 / trump | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- FirstFT: US rebuffs Ukraine in fractious G20 ｜ 关键词：rebuffs / bonds / newsletter / g20 | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Gas prices fall to the lowest since early March but are stubbornly high for mid-December ｜ 关键词：supply / middle / lowest / stubbornly | 近 7 天出现 1 次 | 上次出现：2026-12-12T06:24:25 | 近期标题：investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%
-- Australia's Origin Energy probes second cybersecurity incident in a week - Reuters ｜ 关键词：second / cybersecurity / australia / reuters | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Japan exports growth in November sharply misses estimates, imports overshoot expectations ｜ 关键词：november / exports / sharply / japan | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Another Jensen Huang Bombshell ｜ 关键词：jensen / nvidia / admitted / huang | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade ｜ 关键词：tankers / latest / attacks / around | 近 7 天出现 3 次 | 上次出现：2026-12-14T04:11:54 | 近期标题：Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters / investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6% / Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
+- Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says ｜ 关键词：fire / four / peacekeepers / artillery | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Alleged conman inserted himself into US-Iran talks ｜ 关键词：alleged / srivastava / inserted / treasury | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- China Fends Off Another Push to Curb Its Cheap Exports ｜ 关键词：push / cheap / another / jinping | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry ｜ 关键词：worries / bank / streak / close | 近 7 天出现 1 次 | 上次出现：2026-12-12T06:24:25 | 近期标题：investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%
 
 ## 明天最该盯的 5 个信号
 
-1. Nvidia’s Huang admitted to affairs with more foreign nationals, sources say 是否获得更多官方确认或实质性进展。
-2. Trump closes G20 summit saying Putin wants a deal, but Zelensky does not 是否获得更多官方确认或实质性进展。
-3. FirstFT: US rebuffs Ukraine in fractious G20 是否获得更多官方确认或实质性进展。
+1. Another Jensen Huang Bombshell 是否获得更多官方确认或实质性进展。
+2. Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade 是否获得更多官方确认或实质性进展。
+3. Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 上涨 方向。
-5. 布伦特原油 是否延续当前 下跌 方向。
+5. 布伦特原油 是否延续当前 上涨 方向。
 
 ## 哪些消息不要过度解读
 
@@ -126,45 +126,42 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险低：暂未看到政策换挡、油价、美元、VIX和高估值资产形成共振。
-- 纪律：继续观察，不自动买卖。
+- 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
+- 当前分数 4：正常观察；该框架只做风险提示，不自动买卖。
+- 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
-### 固定框架
-
-- 先问谁被迫交易：谁要补保证金、谁现金流紧、谁必须卖资产换美元。
-- 再问谁有现金等打折：现金方只需要等，缺钱方才会被迫接受折价。
-- 政策只看传导链：降息、缩表、油价、美元、美债和VIX必须放在一起看。
-- 黄金短跌不等于避险失效：美元荒时，黄金可能先被卖掉换现金。
-- 用途是风险闸门：只决定追不追、等不等、留不留现金，不自动生成买卖。
+| 风险线 | 事实 | 推测 | 验证 | 失效 |
+|---|---|---|---|---|
+| 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
+| 油价/美元压力 | 布伦特原油 +2.15% 上涨；美元指数 +0.82% 上涨 | 油价和美元同步走强时，小国、企业融资和风险资产会先承压。 | 看油价、美元指数和通胀预期是否继续同步上行。 | 油价回落或美元转弱，VIX没有继续放大。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 5 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
 - 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| Gas prices fall to the lowest since early March but are stubbornly high for mid-December | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +0.42% 上涨；布伦特原油 -1.09% 下跌；黄金 -1.08% 下跌；美元指数 +0.11% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Nvidia’s Huang admitted to affairs with more foreign nationals, sources say | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.11% 震荡；美国10Y国债收益率 -0.90% 下跌；VIX +9.25% 上涨；标普500期货 +1.42% 上涨。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
-| Trump closes G20 summit saying Putin wants a deal, but Zelensky does not | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.11% 震荡；美国10Y国债收益率 -0.90% 下跌；VIX +9.25% 上涨；标普500期货 +1.42% 上涨。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
-| Australia's Origin Energy probes second cybersecurity incident in a week - Reuters | 氦气/工业气体 | 这件事是在解决谁的供给约束？ 如果扩产只是为了保住关键产线，它的价值可能是稳定供应和谈判筹码，而不是马上赚大钱。 | 价格确认看：黄金 -1.08% 下跌；美元指数 +0.11% 震荡；标普500期货 +1.42% 上涨；纳斯达克100期货 +2.02% 上涨。 | 只把它升级为资源安全观察线；没有价格和订单确认前，不因为概念单独加仓。 |
-| Japan exports growth in November sharply misses estimates, imports overshoot expectations | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 +0.42% 上涨；布伦特原油 -1.09% 下跌；美元指数 +0.11% 震荡；VIX +9.25% 上涨。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +3.58% 上涨；布伦特原油 +2.15% 上涨；黄金 -1.61% 下跌；美元指数 +0.82% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| China Fends Off Another Push to Curb Its Cheap Exports | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 +3.58% 上涨；布伦特原油 +2.15% 上涨；美元指数 +0.82% 上涨；VIX -6.42% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Another Jensen Huang Bombshell | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.82% 上涨；美国10Y国债收益率 +1.16% 上涨；VIX -6.42% 下跌；标普500期货 +2.04% 上涨。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
+| Alleged conman inserted himself into US-Iran talks | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 +3.58% 上涨；布伦特原油 +2.15% 上涨；黄金 -1.61% 下跌；美元指数 +0.82% 上涨。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
 - 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
-- 最先盯：汇率+反内卷：涨价权｜1-3个月｜置信度 低。
+- 最先盯：汇率+反内卷：涨价权｜1-3个月｜置信度 中。
 - 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
 
 | 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
 |---|---|---|---|---|---|
-| 汇率+反内卷：涨价权（低） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 +0.42% 上涨；布伦特原油 -1.09% 下跌；黄金 -1.08% 下跌；美元指数 +0.11% 震荡。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
+| 汇率+反内卷：涨价权（中） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 +3.58% 上涨；布伦特原油 +2.15% 上涨；黄金 -1.61% 下跌；美元指数 +0.82% 上涨。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -190,7 +187,7 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 16 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 1 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 10次｜胜率 30%｜均值 -0.96%｜相对基准 -0.65%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - 电力：T+30 10次｜胜率 30%｜均值 -0.96%｜相对基准 -0.65%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 +0.06%｜相对基准 +0.37%；T+60 样本不足；T+90 样本不足；结论：维持观察。
@@ -219,9 +216,9 @@
 | 半导体材料/卡脖子链 | T30 | 10 | 100% | +9.35% | +9.60% | 优先保留权重 |
 | 氦气/电子特气 | T30 | 10 | 100% | +9.35% | +9.60% | 优先保留权重 |
 | 六氟化钨/前驱体 | T30 | 10 | 100% | +9.35% | +9.60% | 优先保留权重 |
-| 光刻胶/靶材 | T30 | 10 | 100% | +9.35% | +9.60% | 优先保留权重 |
 | 先进封装/玻璃基板 | T30 | 8 | 100% | +8.46% | +9.36% | 优先保留权重 |
 | 光通信/空心光纤/CPO | T30 | 8 | 100% | +8.46% | +9.36% | 优先保留权重 |
+| 光刻胶/靶材 | T30 | 9 | 100% | +8.23% | +8.77% | 优先保留权重 |
 | 红利低波 | T30 | 8 | 75% | +0.82% | +0.97% | 优先保留权重 |
 
 ## 错误复盘库
@@ -245,13 +242,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-16T06:22:45 UTC / 2026-12-16T14:22:45 BJT。
-- 抓取窗口：2026-12-15T06:22:45 UTC → 2026-12-16T06:22:45 UTC。
-- 实际新闻：共 127 条；最早 2026-12-15T06:40:00，最新 2026-12-16T06:37:15；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 16/39；API 4/5；官方源 3/28；官方网页 2 条。
+- 生成时间：2026-12-16T21:33:51 UTC / 2026-12-17T05:33:51 BJT。
+- 抓取窗口：2026-12-15T21:33:51 UTC → 2026-12-16T21:33:51 UTC。
+- 实际新闻：共 134 条；最早 2026-12-15T21:35:16，最新 2026-12-16T21:33:51；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 16/39；API 4/5；官方源 3/28；官方网页 4 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
-- 抓取失败样例：CSRC Official Page、Alpha Vantage；失败不会中断报告，但会降低覆盖度。
+- 抓取失败样例：SSE Official Page、Alpha Vantage；失败不会中断报告，但会降低覆盖度。
 - 时间窗内无新内容的来源：30 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 11 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 3｜中 94｜低 30。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 真实性过滤：已在聚类前拦截 7 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 5｜中 99｜低 30。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。

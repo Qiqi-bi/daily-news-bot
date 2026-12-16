@@ -1,14 +1,16 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-16T06:22:45",
+  "updated_at_utc": "2026-12-16T21:33:51",
   "items": {
     "china_broad_core": {
       "id": "china_broad_core",
       "name": "A股宽基/中国宏观",
-      "hit_streak": 0,
-      "last_hit_date": "2026-12-15",
-      "last_status": "每日必看",
-      "last_hits": [],
+      "hit_streak": 1,
+      "last_hit_date": "2026-12-16",
+      "last_status": "今日关注",
+      "last_hits": [
+        "china"
+      ],
       "last_missed_date": "2026-12-16"
     },
     "gold_real_rates": {
@@ -18,6 +20,7 @@
       "last_hit_date": "2026-12-16",
       "last_status": "今日关注",
       "last_hits": [
+        "treasury",
         "yield"
       ],
       "last_missed_date": "2026-12-08",
@@ -82,7 +85,7 @@
       "last_hit_date": "2026-12-16",
       "last_status": "今日关注",
       "last_hits": [
-        "gas"
+        "oil"
       ],
       "last_weekly_review_date": "2026-12-12",
       "weekly_review_cooldown_until": "2026-12-18",
@@ -137,9 +140,9 @@
     "defense_low_altitude": {
       "id": "defense_low_altitude",
       "name": "军工/低空/无人机",
-      "hit_streak": 0,
-      "last_hit_date": "2026-12-15",
-      "last_status": "静默观察",
+      "hit_streak": 1,
+      "last_hit_date": "2026-12-16",
+      "last_status": "今日关注",
       "last_hits": [],
       "last_missed_date": "2026-12-16"
     },
@@ -190,7 +193,9 @@
       "hit_streak": 7,
       "last_hit_date": "2026-12-16",
       "last_status": "今日关注",
-      "last_hits": [],
+      "last_hits": [
+        "bank"
+      ],
       "last_weekly_review_date": "2026-12-12",
       "weekly_review_cooldown_until": "2026-12-18",
       "last_weekly_review_gate": "周报评估",
@@ -274,7 +279,9 @@
       "hit_streak": 7,
       "last_hit_date": "2026-12-16",
       "last_status": "今日关注",
-      "last_hits": [],
+      "last_hits": [
+        "hormuz"
+      ],
       "last_missed_date": "2026-12-03"
     },
     "sanctions_tariffs": {
@@ -289,10 +296,12 @@
     "new_energy_cycle": {
       "id": "new_energy_cycle",
       "name": "新能源价格周期",
-      "hit_streak": 0,
-      "last_hit_date": "2026-12-15",
-      "last_status": "静默观察",
-      "last_hits": [],
+      "hit_streak": 1,
+      "last_hit_date": "2026-12-16",
+      "last_status": "今日关注",
+      "last_hits": [
+        "ev"
+      ],
       "last_missed_date": "2026-12-16",
       "last_weekly_review_date": "2026-11-26",
       "weekly_review_cooldown_until": "2026-12-02",
