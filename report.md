@@ -4,113 +4,113 @@
 
 ## 30 秒总览
 
-- AI boom is driving up the cost of critical U.S. imports at the fastest pace on record；主要影响：macro, geopolitics, energy, technology, markets；方向：分化。
-- Chip stocks rally ahead of Lutnick's Nvidia grilling；主要影响：geopolitics, technology, markets；方向：分化。
-- Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says；主要影响：macro, geopolitics；方向：分化。
-- Oil prices surge 3% as Iran escalates attacks on Middle East tankers；主要影响：geopolitics, energy, macro；方向：中性。
-- House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law；主要影响：macro；方向：中性。
+- Prediction market odds of Lutnick leaving Commerce fall after Senate hearing；主要影响：geopolitics, technology, markets；方向：分化。
+- How Carl Icahn’s $25 Billion Fortune Practically Vanished；主要影响：energy, markets, macro；方向：中性。
+- New York Fed President Williams says AI-driven inflation likely will require higher interest rates；主要影响：macro, technology, markets；方向：偏利空。
+- The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?；主要影响：macro, markets；方向：中性。
+- 国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会；主要影响：macro；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：80.760 USD | 日变动 +3.089% | 上涨
-- 布伦特原油：87.380 USD | 日变动 +1.392% | 上涨
-- 黄金：3,731.10 USD | 日变动 +2.537% | 上涨
-- 美元指数：106.18 USD | 日变动 -0.415% | 下跌
-- 美国10Y国债收益率：4.979 USD | 日变动 +1.716% | 上涨
-- VIX：20.630 USD | 日变动 -13.210% | 下跌
-- 标普500期货：7,248.50 USD | 日变动 +3.962% | 上涨
-- 纳斯达克100期货：27,602.25 USD | 日变动 +5.155% | 上涨
+- WTI原油：81.160 USD | 日变动 -0.429% | 下跌
+- 布伦特原油：88.090 USD | 日变动 -1.751% | 下跌
+- 黄金：3,680.00 USD | 日变动 -1.462% | 下跌
+- 美元指数：106.27 USD | 日变动 +0.211% | 震荡
+- 美国10Y国债收益率：4.979 USD | 日变动 +0.161% | 震荡
+- VIX：18.210 USD | 日变动 -10.648% | 下跌
+- 标普500期货：7,355.25 USD | 日变动 +2.209% | 上涨
+- 纳斯达克100期货：27,995.25 USD | 日变动 +2.226% | 上涨
 
 ## 今日最重要的事件
 
-### 1. AI boom is driving up the cost of critical U.S. imports at the fastest pace on record
-**一句话结论：** 这是一个与 macro, geopolitics, energy, technology, markets 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy, technology, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 2. Chip stocks rally ahead of Lutnick's Nvidia grilling
+### 1. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
 **一句话结论：** 这是一个与 geopolitics, technology, markets 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Commerce Secretary Howard Lutnick is due to provide his public testimony on his department's enforcement of chip export controls.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
+**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
+**发生了什么：** Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
+**为什么重要：** 该事件被 5 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, technology, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
-**一句话结论：** 这是一个与 macro, geopolitics 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was "taking Russia's side".
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, geopolitics 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 4. Oil prices surge 3% as Iran escalates attacks on Middle East tankers
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
+### 2. How Carl Icahn’s $25 Billion Fortune Practically Vanished
+**一句话结论：** 这是一个与 energy, markets, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.
+**发生了什么：** His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → energy, markets, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters / investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 5. House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law
-**一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** Trump vetoed a bill that would let Epstein survivors sue over withheld records.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 6. TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’
+### 3. New York Fed President Williams says AI-driven inflation likely will require higher interest rates
+**一句话结论：** 这是一个与 macro, technology, markets 相关的重要事件，市场方向偏向 偏利空。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → macro, technology, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 4. The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
+**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** The central bank's famous "dot plot" faces an uncertain future.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. 国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会
 **一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
+**真实性状态：** 高；交叉验证来源 1 家；官方确认：是。
+**发生了什么：** 官方网页抓取：国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中越金融与货币合作工作组第七次会议召开 / 中国普惠金融指标分析报告（2025年） / 中国普惠金融指标分析报告（2025年）。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.
+**一句话结论：** 这是一个与 geopolitics, markets 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- AI boom is driving up the cost of critical U.S. imports at the fastest pace on record ｜ 关键词：administration / imports / surge / cost | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Chip stocks rally ahead of Lutnick's Nvidia grilling ｜ 关键词：howard / secretary / lutnick / commerce | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says ｜ 关键词：trump / zelensky / said / president | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Oil prices surge 3% as Iran escalates attacks on Middle East tankers ｜ 关键词：gulf / escalates / come / surge | 近 7 天出现 2 次 | 上次出现：2026-12-14T04:11:54 | 近期标题：Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters / investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%
-- House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law ｜ 关键词：epstein / bill / trump / veto | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ ｜ 关键词：tiktok / european / impact / addictive | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Prediction market odds of Lutnick leaving Commerce fall after Senate hearing ｜ 关键词：lutnick / commerce / hearing / senate | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- How Carl Icahn’s $25 Billion Fortune Practically Vanished ｜ 关键词：carl / bets / billion / against | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- New York Fed President Williams says AI-driven inflation likely will require higher interest rates ｜ 关键词：york / interest / driving / fed | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? ｜ 关键词：faces / dot / signals / plot | 近 7 天出现 1 次 | 上次出现：2026-12-12T06:24:25 | 近期标题：investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%
+- 国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会 | 近 7 天出现 4 次 | 上次出现：2026-12-16T21:33:51 | 近期标题：中越金融与货币合作工作组第七次会议召开 / 中国普惠金融指标分析报告（2025年） / 中国普惠金融指标分析报告（2025年）
+- This app gives strangers a veto over your impulse buys. More than 1 million users have signed up. ｜ 关键词：apps / strangers / consumers / temptation | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. AI boom is driving up the cost of critical U.S. imports at the fastest pace on record 是否获得更多官方确认或实质性进展。
-2. Chip stocks rally ahead of Lutnick's Nvidia grilling 是否获得更多官方确认或实质性进展。
-3. Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says 是否获得更多官方确认或实质性进展。
-4. WTI原油 是否延续当前 上涨 方向。
-5. 布伦特原油 是否延续当前 上涨 方向。
+1. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing 是否获得更多官方确认或实质性进展。
+2. How Carl Icahn’s $25 Billion Fortune Practically Vanished 是否获得更多官方确认或实质性进展。
+3. New York Fed President Williams says AI-driven inflation likely will require higher interest rates 是否获得更多官方确认或实质性进展。
+4. WTI原油 是否延续当前 下跌 方向。
+5. 布伦特原油 是否延续当前 下跌 方向。
 
 ## 哪些消息不要过度解读
 
@@ -132,25 +132,23 @@
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 美联储/政策换挡 | 新闻命中：fed | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
-| 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
-| 油价/美元压力 | 布伦特原油 +1.39% 上涨；美元指数 -0.41% 下跌 | 油价和美元同步走强时，小国、企业融资和风险资产会先承压。 | 看油价、美元指数和通胀预期是否继续同步上行。 | 油价回落或美元转弱，VIX没有继续放大。 |
+| 美联储/政策换挡 | 新闻命中：fed / interest rate | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+| 能源/通道冲击 | 新闻命中：oil | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
+| AI资本开支压力 | 新闻命中：cloud | AI方向可以长期成立，但高估值叠加现金流压力时，好资产也可能先打折。 | 看云厂商资本开支、自由现金流、信用利差和纳指是否一起承压。 | 业绩和现金流继续兑现，纳指相对强势，信用利差没有扩大。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 今天识别到 2 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
 - 最先看：半导体供应链｜这条新闻卡住的是技术、设备、材料还是客户需求？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| Chip stocks rally ahead of Lutnick's Nvidia grilling | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 -0.41% 下跌；美国10Y国债收益率 +1.72% 上涨；VIX -13.21% 下跌；标普500期货 +3.96% 上涨。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
-| Oil prices surge 3% as Iran escalates attacks on Middle East tankers | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +3.09% 上涨；布伦特原油 +1.39% 上涨；黄金 +2.54% 上涨；美元指数 -0.41% 下跌。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| AI boom is driving up the cost of critical U.S. imports at the fastest pace on record | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +3.09% 上涨；布伦特原油 +1.39% 上涨；黄金 +2.54% 上涨；美元指数 -0.41% 下跌。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 +3.09% 上涨；布伦特原油 +1.39% 上涨；黄金 +2.54% 上涨；美元指数 -0.41% 下跌。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
+| Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.21% 震荡；美国10Y国债收益率 +0.16% 震荡；VIX -10.65% 下跌；标普500期货 +2.21% 上涨。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
+| How Carl Icahn’s $25 Billion Fortune Practically Vanished | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.43% 下跌；布伦特原油 -1.75% 下跌；黄金 -1.46% 下跌；美元指数 +0.21% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
@@ -162,7 +160,7 @@
 
 | 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
 |---|---|---|---|---|---|
-| 汇率+反内卷：涨价权（中） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 +3.09% 上涨；布伦特原油 +1.39% 上涨；黄金 +2.54% 上涨；美元指数 -0.41% 下跌。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
+| 汇率+反内卷：涨价权（中） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 -0.43% 下跌；布伦特原油 -1.75% 下跌；黄金 -1.46% 下跌；美元指数 +0.21% 震荡。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -188,43 +186,43 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 0 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 22 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- 电力：T+30 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- A股宽基/中国宏观：T+30 12次｜胜率 50%｜均值 +0.15%｜相对基准 +0.35%；T+60 样本不足；T+90 样本不足；结论：维持观察。
-- 能源电力链：T+30 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 电力：T+30 11次｜胜率 27%｜均值 -1.35%｜相对基准 -0.95%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 有色/黄金：T+30 10次｜胜率 10%｜均值 -5.84%｜相对基准 -5.49%；T+60 样本不足；T+90 样本不足；结论：跑输基准降权。
+- 红利低波：T+30 10次｜胜率 70%｜均值 +0.50%｜相对基准 +0.55%；T+60 样本不足；T+90 样本不足；结论：保留加权。
 
 | 主题 | 信号数 | T+30 | T+60 | T+90 | 结论 | 权重 |
 |---|---:|---|---|---|---|---|
-| AI电力底座 | 28 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 电力 | 28 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| A股宽基/中国宏观 | 28 | 12次｜胜率 50%｜均值 +0.15%｜相对基准 +0.35% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
-| 能源电力链 | 28 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 风电/算力绿电 | 27 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 电网/储能/火电调峰 | 26 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| 半导体 | 24 | 12次｜胜率 100%｜均值 +9.41%｜相对基准 +9.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
-| 半导体材料/卡脖子链 | 24 | 12次｜胜率 100%｜均值 +9.41%｜相对基准 +9.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| AI电力底座 | 30 | 12次｜胜率 33%｜均值 -0.95%｜相对基准 -0.75% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 电力 | 29 | 11次｜胜率 27%｜均值 -1.35%｜相对基准 -0.95% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 有色/黄金 | 28 | 10次｜胜率 10%｜均值 -5.84%｜相对基准 -5.49% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
+| 红利低波 | 28 | 10次｜胜率 70%｜均值 +0.50%｜相对基准 +0.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| A股宽基/中国宏观 | 28 | 10次｜胜率 40%｜均值 -0.25%｜相对基准 +0.41% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 能源电力链 | 28 | 10次｜胜率 20%｜均值 -1.58%｜相对基准 -0.92% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
+| 红利低波/防御 | 28 | 10次｜胜率 70%｜均值 +0.50%｜相对基准 +0.55% | 样本不足 | 样本不足 | 保留加权 | 小幅加权 |
+| 资源品/关键矿产 | 28 | 10次｜胜率 10%｜均值 -5.84%｜相对基准 -5.49% | 样本不足 | 样本不足 | 跑输基准降权 | 相对收益降权 |
 
 ## 行业雷达命中率榜
 
-- 半导体：T30 样本 12，胜率 100%，均值 +9.41%，相对基准 +9.55%，动作：优先保留权重。
-- 半导体材料/卡脖子链：T30 样本 12，胜率 100%，均值 +9.41%，相对基准 +9.55%，动作：优先保留权重。
-- 氦气/电子特气：T30 样本 12，胜率 100%，均值 +9.41%，相对基准 +9.55%，动作：优先保留权重。
+- 半导体：T30 样本 10，胜率 100%，均值 +8.71%，相对基准 +9.36%，动作：优先保留权重。
+- 半导体材料/卡脖子链：T30 样本 10，胜率 100%，均值 +8.71%，相对基准 +9.36%，动作：优先保留权重。
+- 氦气/电子特气：T30 样本 10，胜率 100%，均值 +8.71%，相对基准 +9.36%，动作：优先保留权重。
 
 | 行业 | 窗口 | 样本 | 胜率 | 均值 | 相对基准 | 动作 |
 |---|---|---:|---:|---:|---:|---|
-| 半导体 | T30 | 12 | 100% | +9.41% | +9.55% | 优先保留权重 |
-| 半导体材料/卡脖子链 | T30 | 12 | 100% | +9.41% | +9.55% | 优先保留权重 |
-| 氦气/电子特气 | T30 | 12 | 100% | +9.41% | +9.55% | 优先保留权重 |
-| 六氟化钨/前驱体 | T30 | 12 | 100% | +9.41% | +9.55% | 优先保留权重 |
+| 半导体 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
+| 半导体材料/卡脖子链 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
+| 氦气/电子特气 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
+| 六氟化钨/前驱体 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
+| 光刻胶/靶材 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
 | 先进封装/玻璃基板 | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
 | 光通信/空心光纤/CPO | T30 | 10 | 100% | +8.71% | +9.36% | 优先保留权重 |
-| 光刻胶/靶材 | T30 | 11 | 100% | +8.49% | +8.87% | 优先保留权重 |
 | 红利低波 | T30 | 10 | 70% | +0.50% | +0.55% | 优先保留权重 |
 
 ## 错误复盘库
 
-- 错误复盘库记录 12 条负向样本；最多的问题是：行业逻辑未兑现。
+- 错误复盘库记录 12 条负向样本；最多的问题是：价格确认失败。
 - 港股科技ETF / 恒生科技指数ETF：T30 -15.49%，相对基准 -14.42%，价格确认失败；降低该主题权重，避免把短期叙事当作趋势。
 - 港股科技ETF / 港股科技ETF：T30 -15.21%，相对基准 -14.14%，价格确认失败；降低该主题权重，避免把短期叙事当作趋势。
 
@@ -243,13 +241,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-17T18:14:06 UTC / 2026-12-18T02:14:06 BJT。
-- 抓取窗口：2026-12-16T18:14:06 UTC → 2026-12-17T18:14:06 UTC。
-- 实际新闻：共 122 条；最早 2026-12-16T18:14:10，最新 2026-12-17T18:14:06；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 17/39；API 4/5；官方源 6/28；官方网页 5 条。
+- 生成时间：2026-12-18T17:59:39 UTC / 2026-12-19T01:59:39 BJT。
+- 抓取窗口：2026-12-17T17:59:39 UTC → 2026-12-18T17:59:39 UTC。
+- 实际新闻：共 137 条；最早 2026-12-17T18:16:25，最新 2026-12-18T18:04:06；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 19/39；API 4/5；官方源 6/28；官方网页 4 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
 - 时间窗内无新内容的来源：28 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
 - 真实性过滤：已在聚类前拦截 7 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 9｜中 95｜低 18。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 剩余文章可信度分布：高 9｜中 102｜低 26。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
