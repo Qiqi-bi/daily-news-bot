@@ -4,11 +4,11 @@
 
 ## 30 秒总览
 
-- The economy is beset by high inflation and an AI backlash. Will the new year be better?；主要影响：macro, technology, markets；方向：偏利空。
-- Why this bond-market indicator suggests the stock market’s selloff has further to go；主要影响：macro, markets；方向：中性。
-- Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters；主要影响：energy；方向：中性。
-- US Treasury lifts sanctions on six companies and nine tankers - Reuters；主要影响：macro, geopolitics；方向：分化。
-- Romania accuses Russia of attacking three cargo ships in Nato country's waters；主要影响：geopolitics；方向：中性。
+- Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says；主要影响：geopolitics；方向：中性。
+- Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says；主要影响：geopolitics, energy, macro；方向：中性。
+- Running shoes are booming. Wall Street isn't sold；主要影响：markets, macro；方向：中性。
+- Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027；主要影响：markets, macro；方向：中性。
+- ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?；主要影响：technology, markets；方向：偏利多。
 
 ## 市场价格快照
 
@@ -23,72 +23,72 @@
 
 ## 今日最重要的事件
 
-### 1. The economy is beset by high inflation and an AI backlash. Will the new year be better?
-**一句话结论：** 这是一个与 macro, technology, markets 相关的重要事件，市场方向偏向 偏利空。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** High inflation, rising interest rates and AI anxiety pose obstacles to growth
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, technology, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 2. Why this bond-market indicator suggests the stock market’s selloff has further to go
-**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 3. Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters
-**一句话结论：** 这是一个与 energy 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → energy 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 4. US Treasury lifts sanctions on six companies and nine tankers - Reuters
-**一句话结论：** 这是一个与 macro, geopolitics 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** US Treasury lifts sanctions on six companies and nine tankers Reuters
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, geopolitics 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 5. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### 1. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 **一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Concern has been growing across Europe over Russian moves against countries backing Ukraine.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
+**发生了什么：** Services across the bridge have been suspended as officials inspect the structure for damage.
+**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 2. Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
+**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 6. How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI
-**一句话结论：** 这是一个与 technology, macro 相关的重要事件，市场方向偏向 偏利多。
+### 3. Running shoes are booming. Wall Street isn't sold
+**一句话结论：** 这是一个与 markets, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.
+**发生了什么：** Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → technology, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → markets, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 4. Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027
+**一句话结论：** 这是一个与 markets, macro 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → markets, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
+**一句话结论：** 这是一个与 technology, markets 相关的重要事件，市场方向偏向 偏利多。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → technology, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. Two killed in vehicle explosion near Iran's capital - Reuters
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Two killed in vehicle explosion near Iran's capital Reuters
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
@@ -97,18 +97,18 @@
 
 ## 连续事件追踪
 
-- The economy is beset by high inflation and an AI backlash. Will the new year be better? ｜ 关键词：growth / economy / rates / inflation | 近 7 天出现 1 次 | 上次出现：2026-12-16T21:33:51 | 近期标题：AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.
-- Why this bond-market indicator suggests the stock market’s selloff has further to go ｜ 关键词：tight / they / further / bad | 近 7 天出现 1 次 | 上次出现：2026-12-16T21:33:51 | 近期标题：AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.
-- Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters ｜ 关键词：yemen / saudi / hit / power | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- US Treasury lifts sanctions on six companies and nine tankers - Reuters ｜ 关键词：six / treasury / companies / lifts | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Romania accuses Russia of attacking three cargo ships in Nato country's waters ｜ 关键词：ships / waters / cargo / been | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI ｜ 关键词：thanks / version / but / gta | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says ｜ 关键词：crimean / strikes / bridge / fresh | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says ｜ 关键词：iran / led / drone / liquefied | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Running shoes are booming. Wall Street isn't sold ｜ 关键词：seeing / running / wall / companies | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 ｜ 关键词：returns / 2027 / cushion / trounced | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? ｜ 关键词：national / rogue / current / agents | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Two killed in vehicle explosion near Iran's capital - Reuters ｜ 关键词：iran / killed / reuters / vehicle | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. The economy is beset by high inflation and an AI backlash. Will the new year be better? 是否获得更多官方确认或实质性进展。
-2. Why this bond-market indicator suggests the stock market’s selloff has further to go 是否获得更多官方确认或实质性进展。
-3. Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters 是否获得更多官方确认或实质性进展。
+1. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says 是否获得更多官方确认或实质性进展。
+2. Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says 是否获得更多官方确认或实质性进展。
+3. Running shoes are booming. Wall Street isn't sold 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -126,27 +126,31 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
-- 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
+- 宏观爆破风险低：暂未看到政策换挡、油价、美元、VIX和高估值资产形成共振。
+- 纪律：继续观察，不自动买卖。
 
-| 风险线 | 事实 | 推测 | 验证 | 失效 |
-|---|---|---|---|---|
-| 美联储/政策换挡 | 新闻命中：interest rate | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+### 固定框架
+
+- 先问谁被迫交易：谁要补保证金、谁现金流紧、谁必须卖资产换美元。
+- 再问谁有现金等打折：现金方只需要等，缺钱方才会被迫接受折价。
+- 政策只看传导链：降息、缩表、油价、美元、美债和VIX必须放在一起看。
+- 黄金短跌不等于避险失效：美元荒时，黄金可能先被卖掉换现金。
+- 用途是风险闸门：只决定追不追、等不等、留不留现金，不自动生成买卖。
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 2 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：制裁/关税/结算｜规则改变后，谁的交易成本上升？
+- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| US Treasury lifts sanctions on six companies and nine tankers - Reuters | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -1.01% 下跌；布伦特原油 -2.08% 下跌；黄金 -1.52% 下跌；美元指数 +0.37% 上涨。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
-| Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.01% 下跌；布伦特原油 -2.08% 下跌；黄金 -1.52% 下跌；美元指数 +0.37% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.01% 下跌；布伦特原油 -2.08% 下跌；黄金 -1.52% 下跌；美元指数 +0.37% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -1.01% 下跌；布伦特原油 -2.08% 下跌；美元指数 +0.37% 上涨；VIX -14.67% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
+| Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -1.01% 下跌；布伦特原油 -2.08% 下跌；美元指数 +0.37% 上涨；VIX -14.67% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
@@ -187,7 +191,7 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 16 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 0 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 10次｜胜率 20%｜均值 -1.58%｜相对基准 -0.92%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - 电力：T+30 10次｜胜率 20%｜均值 -1.58%｜相对基准 -0.92%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - A股宽基/中国宏观：T+30 10次｜胜率 40%｜均值 -0.25%｜相对基准 +0.41%；T+60 样本不足；T+90 样本不足；结论：降权观察。
@@ -242,12 +246,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-19T17:28:59 UTC / 2026-12-20T01:28:59 BJT。
-- 抓取窗口：2026-12-18T17:28:59 UTC → 2026-12-19T17:28:59 UTC。
-- 实际新闻：共 105 条；最早 2026-12-18T17:29:10，最新 2026-12-19T17:25:00；最新距生成约 0.07小时，状态：新鲜。
-- 来源覆盖：RSS 13/39；API 4/5；官方源 3/28；官方网页 3 条。
+- 生成时间：2026-12-20T17:38:11 UTC / 2026-12-21T01:38:11 BJT。
+- 抓取窗口：2026-12-19T17:38:11 UTC → 2026-12-20T17:38:11 UTC。
+- 实际新闻：共 78 条；最早 2026-12-19T18:19:58，最新 2026-12-20T17:26:40；最新距生成约 0.19小时，状态：新鲜。
+- 来源覆盖：RSS 13/39；API 4/5；官方源 0/28；官方网页 0 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：33 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 剩余文章可信度分布：高 3｜中 78｜低 24。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 时间窗内无新内容的来源：36 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 5 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 0｜中 66｜低 12。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
