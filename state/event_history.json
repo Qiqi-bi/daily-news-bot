@@ -93317,5 +93317,256 @@
       "year",
       "关键词"
     ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "usandchinaag",
+    "theme": "US and China agree to extend trade truce by six months ｜ 关键词：months / trade / china / truce",
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "tags": [
+      "geopolitics",
+      "technology",
+      "macro"
+    ],
+    "direction": "偏利多",
+    "importance": "★★★★★",
+    "score": 11.01,
+    "tokens": [
+      "agree",
+      "as",
+      "beijing",
+      "by",
+      "china",
+      "chip",
+      "comes",
+      "considers",
+      "criticised",
+      "extend",
+      "months",
+      "move",
+      "restrictions",
+      "six",
+      "tighter",
+      "to",
+      "trade",
+      "truce",
+      "trump",
+      "us",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "5reasonswhye",
+    "theme": "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027 ｜ 关键词：reasons / citing / author / why",
+    "title": "5 Reasons Why Energy Transfer Is My Favorite High-Yield Dividend Stock for 2027",
+    "summary": "The author names Energy Transfer (ET) his favorite high-yield dividend stock for 2027, citing a ~7.2% yield backed by a strong 2.1x distribution coverage ratio, a stable fee-based business (about 90% of adjusted EBITDA), opportunistic gains from energy market dislocations such as the U.S.-Iran war, and a large natural gas growth backlog with capex rising to $7 billion in 2027. He also argues the stock is cheap, trading at a forward EV/EBITDA of 7.7x, the lowest in the midstream sector.",
+    "tags": [
+      "macro",
+      "geopolitics",
+      "energy",
+      "markets"
+    ],
+    "direction": "分化",
+    "importance": "★★★★★",
+    "score": 9.17,
+    "tokens": [
+      "1x",
+      "2027",
+      "7x",
+      "90",
+      "about",
+      "adjusted",
+      "also",
+      "argues",
+      "as",
+      "at",
+      "author",
+      "backed",
+      "backlog",
+      "based",
+      "billion",
+      "by",
+      "capex",
+      "cheap",
+      "citing",
+      "coverage",
+      "dislocations",
+      "distribution",
+      "dividend",
+      "ebitda",
+      "energy",
+      "et",
+      "ev",
+      "favorite",
+      "fee",
+      "forward",
+      "gains",
+      "gas",
+      "growth",
+      "he",
+      "high",
+      "his",
+      "in",
+      "iran",
+      "is",
+      "large",
+      "lowest",
+      "midstream",
+      "my",
+      "names",
+      "natural",
+      "of",
+      "opportunistic",
+      "ratio",
+      "reasons",
+      "rising",
+      "sector",
+      "stable",
+      "strong",
+      "such",
+      "to",
+      "trading",
+      "transfer",
+      "war",
+      "why",
+      "yield",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "dieselprices",
+    "theme": "Diesel Prices Dip Below $5 for First Time in Months ｜ 关键词：months / weather / first / suppressing",
+    "title": "Diesel Prices Dip Below $5 for First Time in Months",
+    "summary": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+    "tags": [
+      "geopolitics",
+      "macro"
+    ],
+    "direction": "分化",
+    "importance": "★★★★★",
+    "score": 8.98,
+    "tokens": [
+      "33",
+      "are",
+      "at",
+      "below",
+      "but",
+      "diesel",
+      "dip",
+      "first",
+      "higher",
+      "in",
+      "increased",
+      "iran",
+      "is",
+      "it",
+      "months",
+      "of",
+      "percent",
+      "production",
+      "refinery",
+      "start",
+      "still",
+      "suppressing",
+      "than",
+      "time",
+      "usual",
+      "war",
+      "warmer",
+      "weather",
+      "关键词"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "event",
+    "theme": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+    "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+    "summary": "官方网页抓取：中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "event",
+    "theme": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+    "title": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+    "summary": "官方网页抓取：中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "2027",
+    "theme": "2027年贵金属纪念币项目发行计划 ｜ 关键词：2027",
+    "title": "2027年贵金属纪念币项目发行计划",
+    "summary": "官方网页抓取：2027年贵金属纪念币项目发行计划",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "2027",
+      "2027年贵金属纪念币项目发行计划",
+      "关键词",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "2027",
+    "theme": "2027年普通纪念币发行计划 ｜ 关键词：2027",
+    "title": "2027年普通纪念币发行计划",
+    "summary": "官方网页抓取：2027年普通纪念币发行计划",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "2027",
+      "2027年普通纪念币发行计划",
+      "关键词",
+      "官方网页抓取"
+    ]
+  },
+  {
+    "generated_at_utc": "2026-12-24T19:26:23",
+    "cluster_id": "event",
+    "theme": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四...",
+    "title": "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四...",
+    "summary": "官方网页抓取：中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四...",
+    "tags": [
+      "macro"
+    ],
+    "direction": "中性",
+    "importance": "★★★★★",
+    "score": 8.77,
+    "tokens": [
+      "中国人民银行与哈萨克斯坦国家银行举行中哈合作委员会金融合作分委会第十四",
+      "官方网页抓取"
+    ]
   }
 ]
