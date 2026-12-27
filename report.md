@@ -4,18 +4,18 @@
 
 ## 30 秒总览
 
-- Boko Haram kills 56 Chad soldiers near Niger border, army says；主要影响：geopolitics；方向：中性。
-- U.S. Navy warship spotted off Cuba as fears of a strike grow；主要影响：geopolitics, macro；方向：分化。
+- Iran's nuclear activities are 'stronger than before,' atomic energy chief says；主要影响：geopolitics, energy, macro；方向：中性。
+- More than 20 killed in crush at Cameroon stadium before Tiakola concert；主要影响：geopolitics；方向：中性。
+- Israel's central bank governor to step down early in March after eight years - Reuters；主要影响：geopolitics, macro；方向：中性。
 - Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election；主要影响：geopolitics, energy, markets；方向：中性。
-- Russia launches missile strikes on Ukraine as ceasefire ends；主要影响：geopolitics；方向：分化。
-- Iran says oil tanker ablaze after sea mine collision in Hormuz；主要影响：geopolitics, energy；方向：中性。
+- Hormuz attacks cause ‘catastrophic’ oil spills；主要影响：geopolitics, energy, markets；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：80.930 USD | 日变动 -0.443% | 下跌
+- WTI原油：80.630 USD | 日变动 -0.812% | 下跌
 - 布伦特原油：88.220 USD | 日变动 -2.681% | 下跌
-- 黄金：3,646.70 USD | 日变动 +0.777% | 上涨
-- 美元指数：106.06 USD | 日变动 -0.288% | 震荡
+- 黄金：3,651.50 USD | 日变动 +0.909% | 上涨
+- 美元指数：106.12 USD | 日变动 -0.231% | 震荡
 - 美国10Y国债收益率：5.028 USD | 日变动 +0.000% | 震荡
 - VIX：14.820 USD | 日变动 -5.485% | 下跌
 - 标普500期货：7,494.25 USD | 日变动 +0.709% | 上涨
@@ -23,10 +23,22 @@
 
 ## 今日最重要的事件
 
-### 1. Boko Haram kills 56 Chad soldiers near Niger border, army says
+### 1. Iran's nuclear activities are 'stronger than before,' atomic energy chief says
+**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 2. More than 20 killed in crush at Cameroon stadium before Tiakola concert
 **一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+**发生了什么：** People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
 **为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -35,10 +47,10 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. U.S. Navy warship spotted off Cuba as fears of a strike grow
-**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 分化。
+### 3. Israel's central bank governor to step down early in March after eight years - Reuters
+**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.
+**发生了什么：** Israel's central bank governor to step down early in March after eight years Reuters
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -47,10 +59,22 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
+### 4. Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
 **一句话结论：** 这是一个与 geopolitics, energy, markets 相关的重要事件，市场方向偏向 中性。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...
+**发生了什么：** Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...
+**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. Hormuz attacks cause ‘catastrophic’ oil spills
+**一句话结论：** 这是一个与 geopolitics, energy, markets 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
+**发生了什么：** Seabed pollution threatens food chain and commercial fish stocks
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics, energy, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -59,36 +83,12 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. Russia launches missile strikes on Ukraine as ceasefire ends
-**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** At least one person killed and 13 injured as parts of Kyiv were left without power and water
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 5. Iran says oil tanker ablaze after sea mine collision in Hormuz
-**一句话结论：** 这是一个与 geopolitics, energy 相关的重要事件，市场方向偏向 中性。
+### 6. AI debt insurance cost surges to record level
+**一句话结论：** 这是一个与 technology, markets 相关的重要事件，市场方向偏向 偏利多。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.
+**发生了什么：** The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 6. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**影响链条：** 事件发生 → 预期变化 → technology, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
@@ -97,18 +97,18 @@
 
 ## 连续事件追踪
 
-- Boko Haram kills 56 Chad soldiers near Niger border, army says ｜ 关键词：soldiers / kills / boko / haram | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- U.S. Navy warship spotted off Cuba as fears of a strike grow ｜ 关键词：spotted / strike / eve / grow | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election ｜ 关键词：among / hardship / economic / president | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Russia launches missile strikes on Ukraine as ceasefire ends ｜ 关键词：one / killed / person / injured | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Iran says oil tanker ablaze after sea mine collision in Hormuz ｜ 关键词：hitting / sea / naval / collision | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Finland accuses Russia of new airspace violation, days after shooting down suspected missile ｜ 关键词：violation / down / defence / territorial | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Iran's nuclear activities are 'stronger than before,' atomic energy chief says ｜ 关键词：iran / stronger / before / nuclear | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- More than 20 killed in crush at Cameroon stadium before Tiakola concert ｜ 关键词：stadium / before / crush / tiakola | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Israel's central bank governor to step down early in March after eight years - Reuters ｜ 关键词：down / governor / march / bank | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election ｜ 关键词：among / pain / economic / nigeria | 近 7 天出现 1 次 | 上次出现：2026-12-26T17:56:53 | 近期标题：Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election
+- Hormuz attacks cause ‘catastrophic’ oil spills ｜ 关键词：threatens / seabed / spills / chain | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- AI debt insurance cost surges to record level ｜ 关键词：level / throughout / surges / reaching | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. Boko Haram kills 56 Chad soldiers near Niger border, army says 是否获得更多官方确认或实质性进展。
-2. U.S. Navy warship spotted off Cuba as fears of a strike grow 是否获得更多官方确认或实质性进展。
-3. Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election 是否获得更多官方确认或实质性进展。
+1. Iran's nuclear activities are 'stronger than before,' atomic energy chief says 是否获得更多官方确认或实质性进展。
+2. More than 20 killed in crush at Cameroon stadium before Tiakola concert 是否获得更多官方确认或实质性进展。
+3. Israel's central bank governor to step down early in March after eight years - Reuters 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -127,44 +127,39 @@
 ## 宏观爆破风险
 
 - 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 4：正常观察；该框架只做风险提示，不自动买卖。
+- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
 - 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 美联储/政策换挡 | 新闻命中：warsh | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
 | 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
 - 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| Iran says oil tanker ablaze after sea mine collision in Hormuz | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.44% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.78% 上涨；美元指数 -0.29% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Russia launches missile strikes on Ukraine as ceasefire ends | 航运/港口通道 | 通道成本会不会变成全产业链成本？ 通道被卡时，谁有可替代路线、船队和保险能力，谁就多一张筹码。 | 价格确认看：WTI原油 -0.44% 下跌；布伦特原油 -2.68% 下跌；美元指数 -0.29% 震荡；VIX -5.49% 下跌。 | 作为能源/航运链观察，不直接推导到新能源或科技仓位。 |
-| U.S. Navy warship spotted off Cuba as fears of a strike grow | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.44% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.78% 上涨；美元指数 -0.29% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
-| Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.44% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.78% 上涨；美元指数 -0.29% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Hormuz attacks cause ‘catastrophic’ oil spills | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.81% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.91% 上涨；美元指数 -0.23% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Iran's nuclear activities are 'stronger than before,' atomic energy chief says | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -0.81% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.91% 上涨；美元指数 -0.23% 震荡。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| Israel's central bank governor to step down early in March after eight years - Reuters | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.81% 下跌；布伦特原油 -2.68% 下跌；黄金 +0.91% 上涨；美元指数 -0.23% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
-- 今天没有生成强发酵预警卡；继续按核心事件、资源博弈和纪律面板观察。
-- 如果只有单一叙事，没有政策、订单或价格确认，先不升级。
+- 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
+- 最先盯：政策压价/格局行业｜立即-1个季度｜置信度 低。
+- 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
 
-### 固定框架
-
-- 左侧线索：先找约束变化，不等所有人都确认后再追。
-- 预测对象：只预测可能发酵的主线和验证条件，不预测必涨必跌。
-- 验证顺序：政策/订单/产能/价格/相对强弱，至少两项同向才升级。
-- 失效条件：如果核心约束被解除，或价格不确认，就降级观察。
-- 组合纪律：预测卡片只提醒你看什么，不直接替你买卖。
+| 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
+|---|---|---|---|---|---|
+| 政策压价/格局行业（低） | 立即-1个季度 | 有些行业看起来成本上涨、海外涨价，但利润可能被政策压价或保供任务吃掉。 当行业承担民生、农业、运输或保供任务时，价格传导不一定完整；商品涨价不等于相关资产一定受益。 | 看官方定价/限价、出口限制、补贴兑现、库存、企业毛利率和现金流。 价格验证：WTI原油 -0.81% 下跌；布伦特原油 -2.68% 下跌；美元指数 -0.23% 震荡；美国10Y国债收益率 +0.00% 震荡。 | 如果政策允许涨价、补贴覆盖成本，或出口限制解除，行业利润弹性重新上修。 | 这是负面过滤器：先排除“该涨但不能涨”的行业，避免被表面涨价误导。 |
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -245,13 +240,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-26T17:56:53 UTC / 2026-12-27T01:56:53 BJT。
-- 抓取窗口：2026-12-25T17:56:53 UTC → 2026-12-26T17:56:53 UTC。
-- 实际新闻：共 93 条；最早 2026-12-25T17:57:16，最新 2026-12-26T17:51:00；最新距生成约 0.10小时，状态：新鲜。
-- 来源覆盖：RSS 14/39；API 4/5；官方源 4/28；官方网页 5 条。
+- 生成时间：2026-12-27T18:23:06 UTC / 2026-12-28T02:23:06 BJT。
+- 抓取窗口：2026-12-26T18:23:06 UTC → 2026-12-27T18:23:06 UTC。
+- 实际新闻：共 82 条；最早 2026-12-26T18:23:06，最新 2026-12-27T18:18:37；最新距生成约 0.07小时，状态：新鲜。
+- 来源覆盖：RSS 12/39；API 4/5；官方源 0/28；官方网页 0 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：31 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 3 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 5｜中 70｜低 18。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 时间窗内无新内容的来源：37 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 1 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 0｜中 65｜低 17。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
