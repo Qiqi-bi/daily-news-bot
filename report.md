@@ -4,54 +4,54 @@
 
 ## 30 秒总览
 
-- Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders；主要影响：geopolitics；方向：分化。
-- Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island；主要影响：geopolitics, macro；方向：中性。
-- World reacts to US strikes on Cuba；主要影响：geopolitics；方向：分化。
-- The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.；主要影响：macro, technology, markets；方向：偏利空。
-- It’s not just chips — how new controls on exports to China could hit the broader AI trade；主要影响：geopolitics, technology, markets；方向：偏利多。
+- Google says attacker stole code of Gemini AI models in cyber breach；主要影响：technology, markets；方向：偏利多。
+- Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks；主要影响：geopolitics, energy, macro；方向：分化。
+- US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting；主要影响：geopolitics；方向：分化。
+- From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets；主要影响：geopolitics, energy, technology, markets, macro；方向：分化。
+- Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say；主要影响：geopolitics；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：80.130 USD | 日变动 -0.989% | 下跌
-- 布伦特原油：87.990 USD | 日变动 -3.095% | 下跌
-- 黄金：3,606.60 USD | 日变动 -1.100% | 下跌
-- 美元指数：106.42 USD | 日变动 +0.341% | 震荡
-- 美国10Y国债收益率：5.036 USD | 日变动 +0.159% | 震荡
-- VIX：15.430 USD | 日变动 +4.116% | 上涨
-- 标普500期货：7,478.75 USD | 日变动 -0.207% | 震荡
-- 纳斯达克100期货：28,180.75 USD | 日变动 -0.325% | 震荡
+- WTI原油：78.810 USD | 日变动 -1.352% | 下跌
+- 布伦特原油：87.010 USD | 日变动 -3.483% | 下跌
+- 黄金：3,555.20 USD | 日变动 -1.329% | 下跌
+- 美元指数：106.80 USD | 日变动 +0.380% | 上涨
+- 美国10Y国债收益率：5.064 USD | 日变动 +0.556% | 上涨
+- VIX：15.520 USD | 日变动 +0.583% | 上涨
+- 标普500期货：7,454.75 USD | 日变动 -0.341% | 震荡
+- 纳斯达克100期货：28,016.25 USD | 日变动 -0.598% | 下跌
 
 ## 今日最重要的事件
 
-### 1. Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders
-**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+### 1. Google says attacker stole code of Gemini AI models in cyber breach
+**一句话结论：** 这是一个与 technology, markets 相关的重要事件，市场方向偏向 偏利多。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → technology, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 2. Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
-**一句话结论：** 这是一个与 geopolitics, macro 相关的重要事件，市场方向偏向 中性。
+### 2. Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
+**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 分化。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Trump called the strike on Cuba a "complete success," but suggested that further U.S. military action was still on the table.
+**发生了什么：** Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 3. World reacts to US strikes on Cuba
+### 3. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 **一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 分化。
 **真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** Protests have erupted around the world following US strikes on Cuba.
-**为什么重要：** 该事件被 3 条报道覆盖，重要性为 ★★★★★。
+**发生了什么：** UN Secretary General António Guterres accused the US of breaching international law with the strike.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
@@ -59,34 +59,34 @@
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 4. The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.
-**一句话结论：** 这是一个与 macro, technology, markets 相关的重要事件，市场方向偏向 偏利空。
+### 4. From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
+**一句话结论：** 这是一个与 geopolitics, energy, technology, markets, macro 相关的重要事件，市场方向偏向 分化。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** When picking dividend stocks, look beyond simply the yield
+**发生了什么：** From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, technology, markets 重新定价。
+**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, technology, markets, macro 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中国人民银行货币政策委员会召开2026年第四季度例会 / 国家统计局关于2026年棉花产量的公告。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. It’s not just chips — how new controls on exports to China could hit the broader AI trade
-**一句话结论：** 这是一个与 geopolitics, technology, markets 相关的重要事件，市场方向偏向 偏利多。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, technology, markets 重新定价。
+### 5. Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 6. The housing market is still struggling, but prices keep rising. Here's why
-**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 中性。
+### 6. 10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes
+**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 偏利空。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.
+**发生了什么：** Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
 **影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
@@ -97,18 +97,18 @@
 
 ## 连续事件追踪
 
-- Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders ｜ 关键词：cuba / direct / threat / trump | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island ｜ 关键词：military / homeland / threat / our | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- World reacts to US strikes on Cuba ｜ 关键词：cuba / strikes / world / protests | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better. ｜ 关键词：does / lagged / when / picking | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- It’s not just chips — how new controls on exports to China could hit the broader AI trade ｜ 关键词：just / not / earth / chips | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- The housing market is still struggling, but prices keep rising. Here's why ｜ 关键词：keep / sales / why / home | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Google says attacker stole code of Gemini AI models in cyber breach ｜ 关键词：stole / attacker / google / gemini | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks ｜ 关键词：total / around / hormuz / talks | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting ｜ 关键词：russia / law / international / cuba | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets ｜ 关键词：oil / charts / frenzy / gold | 近 7 天出现 2 次 | 上次出现：2026-12-25T19:14:08 | 近期标题：中国人民银行货币政策委员会召开2026年第四季度例会 / 国家统计局关于2026年棉花产量的公告
+- Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say ｜ 关键词：houthis / say / saudi / yemen | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- 10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes ｜ 关键词：reserve / rose / yield / investors | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders 是否获得更多官方确认或实质性进展。
-2. Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island 是否获得更多官方确认或实质性进展。
-3. World reacts to US strikes on Cuba 是否获得更多官方确认或实质性进展。
+1. Google says attacker stole code of Gemini AI models in cyber breach 是否获得更多官方确认或实质性进展。
+2. Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks 是否获得更多官方确认或实质性进展。
+3. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 下跌 方向。
 5. 布伦特原油 是否延续当前 下跌 方向。
 
@@ -127,42 +127,42 @@
 ## 宏观爆破风险
 
 - 宏观爆破风险低：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 2：正常观察；该框架只做风险提示，不自动买卖。
+- 当前分数 4：正常观察；该框架只做风险提示，不自动买卖。
 - 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 美联储/政策换挡 | 新闻命中：fed | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+| 美联储/政策换挡 | 新闻命中：fed / federal reserve | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+| 能源/通道冲击 | 新闻命中：oil / hormuz | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 5 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：半导体供应链｜这条新闻卡住的是技术、设备、材料还是客户需求？
+- 今天识别到 2 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| It’s not just chips — how new controls on exports to China could hit the broader AI trade | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.34% 震荡；美国10Y国债收益率 +0.16% 震荡；VIX +4.12% 上涨；标普500期货 -0.21% 震荡。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
-| The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better. | 半导体供应链 | 这条新闻卡住的是技术、设备、材料还是客户需求？ 真正的筹码是不可替代环节；扩产、补贴和限制出口都可能是在抢时间和保底线。 | 价格确认看：美元指数 +0.34% 震荡；美国10Y国债收益率 +0.16% 震荡；VIX +4.12% 上涨；标普500期货 -0.21% 震荡。 | 对AI/芯片仓位只做复核，不自动加仓；先检查直接AI和科技成长是否已经超上限。 |
-| Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders | 半导体前驱体/电子特气 | 这是关键制程不可替代材料，还是普通化工品？ 如果材料成本占比低但停线成本极高，议价权来自不可替代和客户安全库存，而不是总市场规模。 | 价格确认看：美元指数 +0.34% 震荡；美国10Y国债收益率 +0.16% 震荡；VIX +4.12% 上涨；标普500期货 -0.21% 震荡。 | 升级为电子特气/半导体材料观察线；只在价格、订单和业绩确认后影响候选池，不因小作文追高。 |
-| Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 -0.99% 下跌；布伦特原油 -3.10% 下跌；黄金 -1.10% 下跌；美元指数 +0.34% 震荡。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
-| World reacts to US strikes on Cuba | 半导体前驱体/电子特气 | 这是关键制程不可替代材料，还是普通化工品？ 如果材料成本占比低但停线成本极高，议价权来自不可替代和客户安全库存，而不是总市场规模。 | 价格确认看：美元指数 +0.34% 震荡；美国10Y国债收益率 +0.16% 震荡；VIX +4.12% 上涨；标普500期货 -0.21% 震荡。 | 升级为电子特气/半导体材料观察线；只在价格、订单和业绩确认后影响候选池，不因小作文追高。 |
+| Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.35% 下跌；布伦特原油 -3.48% 下跌；黄金 -1.33% 下跌；美元指数 +0.38% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 -1.35% 下跌；布伦特原油 -3.48% 下跌；黄金 -1.33% 下跌；美元指数 +0.38% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
-- 今天生成 2 张发酵预警卡，只提示可能的主线和验证条件。
-- 最先盯：右侧拥挤/普通人劣势｜立即｜置信度 中。
-- 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
+- 今天没有生成强发酵预警卡；继续按核心事件、资源博弈和纪律面板观察。
+- 如果只有单一叙事，没有政策、订单或价格确认，先不升级。
 
-| 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
-|---|---|---|---|---|---|
-| 右侧拥挤/普通人劣势（中） | 立即 | 当好消息已经变成大众确定性，普通投资者通常很难拿到真正便宜的筹码。 资金、信息和准入有层级；等所有人都看见右侧，优势资金可能已经完成抢筹或抬价。 | 看成交放量、估值分位、融资/杠杆、情绪指标、政策放松后是否被快速抢筹。 价格验证：美国10Y国债收益率 +0.16% 震荡；VIX +4.12% 上涨；标普500期货 -0.21% 震荡；纳斯达克100期货 -0.33% 震荡。 | 如果价格仍低、成交未放量、政策还未被充分交易，仍可保持观察。 | 这是追高刹车：系统应提前建观察线，右侧确认后只做纪律复核，不盲目补仓。 |
-| 汇率+反内卷：涨价权（低） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 -0.99% 下跌；布伦特原油 -3.10% 下跌；黄金 -1.10% 下跌；美元指数 +0.34% 震荡。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
+### 固定框架
+
+- 左侧线索：先找约束变化，不等所有人都确认后再追。
+- 预测对象：只预测可能发酵的主线和验证条件，不预测必涨必跌。
+- 验证顺序：政策/订单/产能/价格/相对强弱，至少两项同向才升级。
+- 失效条件：如果核心约束被解除，或价格不确认，就降级观察。
+- 组合纪律：预测卡片只提醒你看什么，不直接替你买卖。
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -188,20 +188,20 @@
 
 ## 事后验算与命中率复盘
 
-- 本次新增待验证信号 33 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
+- 本次新增待验证信号 6 条；30/60/90天成绩单只用于校准系统，不直接触发买卖。
 - AI电力底座：T+30 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 - 电力：T+30 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38%；T+60 样本不足；T+90 样本不足；结论：降权观察。
-- A股宽基/中国宏观：T+30 12次｜胜率 42%｜均值 -0.19%｜相对基准 +0.73%；T+60 样本不足；T+90 样本不足；结论：维持观察。
-- 能源电力链：T+30 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38%；T+60 样本不足；T+90 样本不足；结论：降权观察。
+- 有色/黄金：T+30 11次｜胜率 46%｜均值 -1.29%｜相对基准 -0.43%；T+60 样本不足；T+90 样本不足；结论：维持观察。
+- 能源电力链：T+30 10次｜胜率 30%｜均值 -0.99%｜相对基准 -0.20%；T+60 样本不足；T+90 样本不足；结论：降权观察。
 
 | 主题 | 信号数 | T+30 | T+60 | T+90 | 结论 | 权重 |
 |---|---:|---|---|---|---|---|
 | AI电力底座 | 30 | 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 电力 | 30 | 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
-| A股宽基/中国宏观 | 30 | 12次｜胜率 42%｜均值 -0.19%｜相对基准 +0.73% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
-| 能源电力链 | 28 | 12次｜胜率 25%｜均值 -1.30%｜相对基准 -0.38% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 有色/黄金 | 29 | 11次｜胜率 46%｜均值 -1.29%｜相对基准 -0.43% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
+| 能源电力链 | 28 | 10次｜胜率 30%｜均值 -0.99%｜相对基准 -0.20% | 样本不足 | 样本不足 | 降权观察 | 自动降权 |
 | 红利低波 | 28 | 10次｜胜率 50%｜均值 -0.14%｜相对基准 +0.65% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
+| A股宽基/中国宏观 | 28 | 10次｜胜率 50%｜均值 +0.00%｜相对基准 +0.79% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
 | 资源品/关键矿产 | 28 | 10次｜胜率 50%｜均值 -0.29%｜相对基准 +0.49% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
 | 红利低波/防御 | 28 | 10次｜胜率 50%｜均值 -0.14%｜相对基准 +0.65% | 样本不足 | 样本不足 | 维持观察 | 不调整 |
 
@@ -220,36 +220,36 @@
 | 光刻胶/靶材 | T30 | 8 | 100% | +4.45% | +4.49% | 优先保留权重 |
 | 先进封装/玻璃基板 | T30 | 8 | 100% | +4.45% | +4.49% | 优先保留权重 |
 | 光通信/空心光纤/CPO | T30 | 8 | 100% | +4.45% | +4.49% | 优先保留权重 |
-| AI基础设施链 | T30 | 6 | 50% | -0.14% | +0.79% | 等待二次确认 |
+| AI基础设施链 | T30 | 5 | 60% | +0.73% | +1.51% | 优先保留权重 |
 
 ## 错误复盘库
 
 - 错误复盘库记录 12 条负向样本；最多的问题是：行业逻辑未兑现。
 - 有色/黄金 / 黄金ETF：T30 -11.27%，相对基准 -9.69%，信号升级过早；先留在观察层，等价格和新闻复核后再提高权重。
-- 黄金/实际利率 / 黄金ETF：T30 -11.27%，相对基准 +0.00%，行业逻辑未兑现；同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。
+- AI基础设施链 / 科创人工智能ETF银华：T30 -9.11%，相对基准 -4.52%，行业逻辑未兑现；同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。
 
 | 主题 | 标的 | 窗口 | 结果 | 相对基准 | 原因 | 下次规则 |
 |---|---|---|---:|---:|---|---|
 | 有色/黄金 | 黄金ETF | T30 | -11.27% | -9.69% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
-| 黄金/实际利率 | 黄金ETF | T30 | -11.27% | +0.00% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | AI基础设施链 | 科创人工智能ETF银华 | T30 | -9.11% | -4.52% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 | 港股科技ETF | 恒生科技指数ETF | T30 | -6.70% | -7.07% | 证据不足 | 补充更多来源和价格验证，样本不够时只观察。 |
 | 港股科技ETF | 恒生科技指数ETF | T30 | -6.28% | -5.83% | 证据不足 | 补充更多来源和价格验证，样本不够时只观察。 |
 | 港股科技ETF | 港股科技ETF | T30 | -6.10% | -6.47% | 证据不足 | 补充更多来源和价格验证，样本不够时只观察。 |
 | 港股科技ETF | 港股科技ETF | T30 | -5.68% | -5.24% | 证据不足 | 补充更多来源和价格验证，样本不够时只观察。 |
 | 有色/黄金 | 黄金ETF | T30 | -4.92% | -4.47% | 信号升级过早 | 先留在观察层，等价格和新闻复核后再提高权重。 |
+| 黄金/实际利率 | 黄金ETF | T30 | -4.92% | +0.00% | 行业逻辑未兑现 | 同类行业先确认政策、订单和价格三项，不让故事直接升级成交易。 |
 
 > 这是基于系统每日候选信号和后续价格表现的事后验算，不是收益保证，也不是自动交易指令；样本满足后会对长期低命中的主题自动降权。
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-28T23:14:41 UTC / 2026-12-29T07:14:41 BJT。
-- 抓取窗口：2026-12-27T23:14:41 UTC → 2026-12-28T23:14:41 UTC。
-- 实际新闻：共 104 条；最早 2026-12-27T23:59:00，最新 2026-12-28T23:14:41；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 14/39；API 3/5；官方源 2/28；官方网页 3 条。
+- 生成时间：2026-12-29T20:40:01 UTC / 2026-12-30T04:40:01 BJT。
+- 抓取窗口：2026-12-28T20:40:01 UTC → 2026-12-29T20:40:01 UTC。
+- 实际新闻：共 112 条；最早 2026-12-28T22:02:35，最新 2026-12-29T20:40:01；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 15/39；API 3/5；官方源 5/28；官方网页 5 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
 - 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：34 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 5 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 3｜中 78｜低 23。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 时间窗内无新内容的来源：31 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 7 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 6｜中 86｜低 20。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
