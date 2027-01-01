@@ -4,111 +4,111 @@
 
 ## 30 秒总览
 
-- Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes；主要影响：geopolitics, energy, macro；方向：分化。
-- Oil and Treasury yields jump as Trump weighs new strikes on Iran；主要影响：macro, geopolitics, energy, markets；方向：偏利空。
-- 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report；主要影响：macro, geopolitics, energy, markets；方向：偏利空。
-- Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years；主要影响：geopolitics, markets, macro；方向：分化。
-- Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll；主要影响：geopolitics, energy, macro；方向：分化。
+- Trump says ‘nothing imminent’ on Iran；主要影响：macro, geopolitics, energy, markets；方向：偏利空。
+- Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say；主要影响：geopolitics；方向：中性。
+- UK withdraws diplomats from Iran as fears rise of new US military strikes；主要影响：geopolitics；方向：中性。
+- Lebanon Says 24 Security Officers Hurt in Hezbollah Protests；主要影响：geopolitics；方向：分化。
+- Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada；主要影响：macro；方向：中性。
 
 ## 市场价格快照
 
-- WTI原油：80.700 USD | 日变动 +1.014% | 上涨
-- 布伦特原油：90.160 USD | 日变动 +0.011% | 震荡
-- 黄金：3,587.80 USD | 日变动 -0.425% | 下跌
-- 美元指数：107.47 USD | 日变动 +0.440% | 上涨
+- WTI原油：80.640 USD | 日变动 +0.939% | 上涨
+- 布伦特原油：90.260 USD | 日变动 +0.122% | 震荡
+- 黄金：3,588.90 USD | 日变动 -0.394% | 下跌
+- 美元指数：107.45 USD | 日变动 +0.418% | 上涨
 - 美国10Y国债收益率：5.200 USD | 日变动 +2.848% | 上涨
-- VIX：18.050 USD | 日变动 +7.313% | 上涨
-- 标普500期货：7,308.25 USD | 日变动 -2.299% | 下跌
-- 纳斯达克100期货：27,451.75 USD | 日变动 -2.601% | 下跌
+- VIX：17.690 USD | 日变动 +5.172% | 上涨
+- 标普500期货：7,306.00 USD | 日变动 -2.329% | 下跌
+- 纳斯达克100期货：27,471.00 USD | 日变动 -2.532% | 下跌
 
 ## 今日最重要的事件
 
-### 1. Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 3 家；官方确认：否。
-**发生了什么：** Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.
-**为什么重要：** 该事件被 4 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 高，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 2. Oil and Treasury yields jump as Trump weighs new strikes on Iran
+### 1. Trump says ‘nothing imminent’ on Iran
 **一句话结论：** 这是一个与 macro, geopolitics, energy, markets 相关的重要事件，市场方向偏向 偏利空。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 3. 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
-**一句话结论：** 这是一个与 macro, geopolitics, energy, markets 相关的重要事件，市场方向偏向 偏利空。
-**真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.
-**为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 4. Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years
-**一句话结论：** 这是一个与 geopolitics, markets, macro 相关的重要事件，市场方向偏向 分化。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.
+**发生了什么：** Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes
 **为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, markets, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy, markets 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes / Oil and Treasury yields jump as Trump weighs new strikes on Iran。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 2. Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
-### 5. Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll
-**一句话结论：** 这是一个与 geopolitics, energy, macro 相关的重要事件，市场方向偏向 分化。
+### 3. UK withdraws diplomats from Iran as fears rise of new US military strikes
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** Donald Trump has been weighing renewed attacks against the Islamic republic
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 4. Lebanon Says 24 Security Officers Hurt in Hezbollah Protests
+**一句话结论：** 这是一个与 geopolitics 相关的重要事件，市场方向偏向 分化。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → geopolitics 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 5. Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada
+**一句话结论：** 这是一个与 macro 相关的重要事件，市场方向偏向 中性。
+**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
+**发生了什么：** The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.
+**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
+**影响链条：** 事件发生 → 预期变化 → macro 重新定价。
+**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
+**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
+**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
+**连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
+**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
+
+### 6. The S&P 500 just finished the year up 6%. Here’s the full market scorecard.
+**一句话结论：** 这是一个与 macro, geopolitics, energy, markets 相关的重要事件，市场方向偏向 分化。
 **真实性状态：** 中；交叉验证来源 1 家；官方确认：否。
-**发生了什么：** Reports that President Trump is considering a resumption of attacks have jolted oil traders.
+**发生了什么：** The Iran war sent oil prices soaring, the Fed went back to hiking rates, and bitcoin sank. See how 2026 played out in charts.
 **为什么重要：** 该事件被 1 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → geopolitics, energy, macro 重新定价。
+**影响链条：** 事件发生 → 预期变化 → macro, geopolitics, energy, markets 重新定价。
 **受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
 **受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
 **对市场的含义：** 当前确定性为 低，需要结合价格、交叉验证和后续官方确认一起看。
 **连续事件追踪：** 近 7 天连续出现：否；近期相似标题：无。
-**接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
-
-### 6. Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.
-**一句话结论：** 这是一个与 macro, markets 相关的重要事件，市场方向偏向 中性。
-**真实性状态：** 高；交叉验证来源 2 家；官方确认：否。
-**发生了什么：** 2026 was supposed to be a reset for the housing market. It wasn’t.
-**为什么重要：** 该事件被 2 条报道覆盖，重要性为 ★★★★★。
-**影响链条：** 事件发生 → 预期变化 → macro, markets 重新定价。
-**受益方：** 素材未提供足够细节时，以直接受主题推动的资产与行业为主。
-**受损方：** 素材未提供足够细节时，以直接受主题冲击的资产与行业为主。
-**对市场的含义：** 当前确定性为 中，需要结合价格、交叉验证和后续官方确认一起看。
-**连续事件追踪：** 近 7 天连续出现：是；近期相似标题：中国人民银行货币政策委员会召开2026年第四季度例会 / 国家统计局关于2026年棉花产量的公告。
 **接下来 24～72 小时盯什么：** 后续政策表态、关键价格变化，以及是否出现更多官方源或主流媒体交叉确认。
 
 ## 连续事件追踪
 
-- Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes ｜ 关键词：trump / iran / strikes / oil | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Oil and Treasury yields jump as Trump weighs new strikes on Iran ｜ 关键词：traders / flare / fret / yields | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report ｜ 关键词：time / benchmark / key / loans | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years ｜ 关键词：bill / signs / until / chinese | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll ｜ 关键词：resumption / jolted / economic / toll | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
-- Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. ｜ 关键词：mortgage / much / not / rates | 近 7 天出现 2 次 | 上次出现：2026-12-25T19:14:08 | 近期标题：中国人民银行货币政策委员会召开2026年第四季度例会 / 国家统计局关于2026年棉花产量的公告
+- Trump says ‘nothing imminent’ on Iran ｜ 关键词：strikes / new / iran / trump | 近 7 天出现 2 次 | 上次出现：2026-12-31T20:26:17 | 近期标题：Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes / Oil and Treasury yields jump as Trump weighs new strikes on Iran
+- Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say ｜ 关键词：kill / minister / gadi / prime | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- UK withdraws diplomats from Iran as fears rise of new US military strikes ｜ 关键词：strikes / military / withdraws / iran | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Lebanon Says 24 Security Officers Hurt in Hezbollah Protests ｜ 关键词：protests / security / were / lebanon | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada ｜ 关键词：white / tariffs / canada / house | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
+- The S&P 500 just finished the year up 6%. Here’s the full market scorecard. ｜ 关键词：went / war / hiking / just | 近 7 天出现 0 次 | 上次出现：无 | 近期标题：无
 
 ## 明天最该盯的 5 个信号
 
-1. Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes 是否获得更多官方确认或实质性进展。
-2. Oil and Treasury yields jump as Trump weighs new strikes on Iran 是否获得更多官方确认或实质性进展。
-3. 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report 是否获得更多官方确认或实质性进展。
+1. Trump says ‘nothing imminent’ on Iran 是否获得更多官方确认或实质性进展。
+2. Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say 是否获得更多官方确认或实质性进展。
+3. UK withdraws diplomats from Iran as fears rise of new US military strikes 是否获得更多官方确认或实质性进展。
 4. WTI原油 是否延续当前 上涨 方向。
 5. 布伦特原油 是否延续当前 震荡 方向。
 
@@ -126,43 +126,44 @@
 
 ## 宏观爆破风险
 
-- 宏观爆破风险中：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
-- 当前分数 7：不追涨，降低单次动作，等美元、VIX、油价和股指至少两项缓和。
+- 宏观爆破风险高：事实和推测分开看，先确认谁被迫交易、谁有现金等打折、谁承担油价和美元压力。
+- 当前分数 9：暂停新增进攻仓，保留现金，等价格确认。
 - 纪律：必须等验证信号，看到失效条件就降级；不把具体日期、人物或单一观点当成买卖指令。
 
 | 风险线 | 事实 | 推测 | 验证 | 失效 |
 |---|---|---|---|---|
-| 能源/通道冲击 | 新闻命中：oil / crude / brent / wti | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
-| 美元荒/被迫卖出 | 美元指数 +0.44% 上涨；美国10Y国债收益率 +2.85% 上涨；VIX +7.31% 上涨；黄金 -0.42% 下跌 | 美元、利率和VIX一起上行时，黄金短跌可能是换现金，不一定是避险逻辑失效。 | 看DXY、VIX、美债收益率继续上行，黄金和股指是否同步承压。 | 美元和VIX回落，黄金重新走强，股指企稳。 |
-| 美股去杠杆 | 纳斯达克100期货 -2.60% 下跌；VIX +7.31% 上涨 | 高估值资产放量下跌时，先看去杠杆和保证金压力，不急着抄底。 | 看纳指/标普继续下行，VIX和信用利差是否扩大。 | 股指收复跌幅，VIX回落，成交没有继续放大。 |
+| 美联储/政策换挡 | 新闻命中：fed | 政策换挡会改变流动性和估值锚，先看降息和缩表谁先落地。 | 看美联储声明、利率期货、美元指数和美债收益率是否同向确认。 | 政策表述转温和，长端利率、美元和VIX没有继续跟随。 |
+| 能源/通道冲击 | 新闻命中：oil | 油价上行会推高美元需求和通胀压力，先看是否压迫小国和高杠杆资产。 | 看Brent/WTI、库存、航运通道和美元指数是否继续共振。 | 油价回落、通道风险缓和，美元指数和通胀预期没有继续上行。 |
+| 美元荒/被迫卖出 | 美元指数 +0.42% 上涨；美国10Y国债收益率 +2.85% 上涨；VIX +5.17% 上涨；黄金 -0.39% 下跌 | 美元、利率和VIX一起上行时，黄金短跌可能是换现金，不一定是避险逻辑失效。 | 看DXY、VIX、美债收益率继续上行，黄金和股指是否同步承压。 | 美元和VIX回落，黄金重新走强，股指企稳。 |
+| 美股去杠杆 | 纳斯达克100期货 -2.53% 下跌；VIX +5.17% 上涨 | 高估值资产放量下跌时，先看去杠杆和保证金压力，不急着抄底。 | 看纳指/标普继续下行，VIX和信用利差是否扩大。 | 股指收复跌幅，VIX回落，成交没有继续放大。 |
 
 > 宏观爆破风险框架只用于识别流动性和被迫交易压力，不构成投资建议，也不保证收益。
 
 ## 资源博弈视角
 
-- 今天识别到 3 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
-- 最先看：能源/通道约束｜这件事改变的是供给、运输通道还是风险溢价？
+- 今天识别到 4 条资源/产业约束线，先看它们是否改变供给、通道、技术或结算筹码。
+- 最先看：制裁/关税/结算｜规则改变后，谁的交易成本上升？
 - 固定五问：谁被卡、谁拿筹码、钱在办什么事、价格有没有确认、是否触发你的纪律。
 - 中长期纪律：这只是研究框架，先升级观察和确认条件，不自动给买卖指令。
 
 | 事件 | 视角 | 先问什么 | 价格确认 | 组合纪律 |
 |---|---|---|---|---|
-| Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +1.01% 上涨；布伦特原油 +0.01% 震荡；黄金 -0.42% 下跌；美元指数 +0.44% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Oil and Treasury yields jump as Trump weighs new strikes on Iran | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +1.01% 上涨；布伦特原油 +0.01% 震荡；黄金 -0.42% 下跌；美元指数 +0.44% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
-| Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 +1.01% 上涨；布伦特原油 +0.01% 震荡；黄金 -0.42% 下跌；美元指数 +0.44% 上涨。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
+| Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada | 制裁/关税/结算 | 规则改变后，谁的交易成本上升？ 这类新闻的筹码不在标题，而在谁能让对方付出更高成本、谁能更快找到替代方案。 | 价格确认看：WTI原油 +0.94% 上涨；布伦特原油 +0.12% 震荡；黄金 -0.39% 下跌；美元指数 +0.42% 上涨。 | 先影响宽基风险偏好和资源链，不直接变成买卖；等政策细则和价格确认。 |
+| Trump says ‘nothing imminent’ on Iran | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +0.94% 上涨；布伦特原油 +0.12% 震荡；黄金 -0.39% 下跌；美元指数 +0.42% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| The S&P 500 just finished the year up 6%. Here’s the full market scorecard. | 能源/通道约束 | 这件事改变的是供给、运输通道还是风险溢价？ 能源不是单纯商品价格，它常常是谈判和制裁的杠杆，价格会先反映供给安全边界。 | 价格确认看：WTI原油 +0.94% 上涨；布伦特原油 +0.12% 震荡；黄金 -0.39% 下跌；美元指数 +0.42% 上涨。 | 对你这种中长期组合，先升级能源链观察；不把单日油价波动当成换仓理由。 |
+| UK withdraws diplomats from Iran as fears rise of new US military strikes | 半导体前驱体/电子特气 | 这是关键制程不可替代材料，还是普通化工品？ 如果材料成本占比低但停线成本极高，议价权来自不可替代和客户安全库存，而不是总市场规模。 | 价格确认看：美元指数 +0.42% 上涨；美国10Y国债收益率 +2.85% 上涨；VIX +5.17% 上涨；标普500期货 -2.33% 下跌。 | 升级为电子特气/半导体材料观察线；只在价格、订单和业绩确认后影响候选池，不因小作文追高。 |
 
 > 资源博弈视角用于理解产业约束和筹码变化，不构成投资建议，也不保证盈利。
 
 ## 发酵预警卡片
 
-- 今天生成 2 张发酵预警卡，只提示可能的主线和验证条件。
+- 今天生成 1 张发酵预警卡，只提示可能的主线和验证条件。
 - 最先盯：汇率+反内卷：涨价权｜1-3个月｜置信度 中。
 - 预测不是交易指令；至少等政策/订单/价格/相对强弱中两项确认。
 
 | 主线 | 窗口 | 预警逻辑 | 验证条件 | 失效条件 | 纪律 |
 |---|---|---|---|---|---|
-| 汇率+反内卷：涨价权（中） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 +1.01% 上涨；布伦特原油 +0.01% 震荡；黄金 -0.42% 下跌；美元指数 +0.44% 上涨。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
-| 右侧拥挤/普通人劣势（中） | 立即 | 当好消息已经变成大众确定性，普通投资者通常很难拿到真正便宜的筹码。 资金、信息和准入有层级；等所有人都看见右侧，优势资金可能已经完成抢筹或抬价。 | 看成交放量、估值分位、融资/杠杆、情绪指标、政策放松后是否被快速抢筹。 价格验证：美国10Y国债收益率 +2.85% 上涨；VIX +7.31% 上涨；标普500期货 -2.30% 下跌；纳斯达克100期货 -2.60% 下跌。 | 如果价格仍低、成交未放量、政策还未被充分交易，仍可保持观察。 | 这是追高刹车：系统应提前建观察线，右侧确认后只做纪律复核，不盲目补仓。 |
+| 汇率+反内卷：涨价权（中） | 1-3个月 | 如果外部竞争对手被关税/成本打掉，同时国内反内卷约束低价倾销，部分中国优势行业可能获得涨价权。 本币升值不一定只压出口；当外部对手退出、进口成本下降、内部产能纪律加强时，企业可能从拼价格转向修复利润。 | 看人民币、油价/原料进口成本、出口报价、行业协会/政策反内卷文件、PPI和龙头毛利率。 价格验证：WTI原油 +0.94% 上涨；布伦特原油 +0.12% 震荡；黄金 -0.39% 下跌；美元指数 +0.42% 上涨。 | 如果外部竞争仍强、国内继续低价抢单，或人民币升值直接压缩订单，这条线降级。 | 优先找行业级利润修复证据，不把汇率单因子当买入理由。 |
 
 > 发酵预警是研究辅助，不构成投资建议，不保证准确或盈利。
 
@@ -243,13 +244,13 @@
 
 ## 数据覆盖与时效
 
-- 生成时间：2026-12-31T20:26:17 UTC / 2027-01-01T04:26:17 BJT。
-- 抓取窗口：2026-12-30T20:26:17 UTC → 2026-12-31T20:26:17 UTC。
-- 实际新闻：共 127 条；最早 2026-12-30T21:20:02，最新 2026-12-31T20:26:17；最新距生成约 0.00小时，状态：新鲜。
-- 来源覆盖：RSS 15/39；API 3/5；官方源 4/28；官方网页 11 条。
+- 生成时间：2027-01-01T20:42:35 UTC / 2027-01-02T04:42:35 BJT。
+- 抓取窗口：2026-12-31T20:42:35 UTC → 2027-01-01T20:42:35 UTC。
+- 实际新闻：共 109 条；最早 2026-12-31T21:00:33，最新 2027-01-01T20:58:33；最新距生成约 0.00小时，状态：新鲜。
+- 来源覆盖：RSS 15/39；API 4/5；官方源 3/28；官方网页 5 条。
 - 市场价格：9/9 个资产返回；用于验证新闻是否被价格确认，不等同于实时交易终端。
-- 抓取失败样例：Alpha Vantage；失败不会中断报告，但会降低覆盖度。
-- 时间窗内无新内容的来源：31 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
-- 真实性过滤：已在聚类前拦截 4 条低可信/疑似传闻/疑似伪造内容。
-- 剩余文章可信度分布：高 11｜中 94｜低 22。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
+- 抓取失败样例：PBOC Official Page、Alpha Vantage；失败不会中断报告，但会降低覆盖度。
+- 时间窗内无新内容的来源：30 个；这通常不代表源失效，只代表窗口内没有新稿或发布时间不可识别。
+- 真实性过滤：已在聚类前拦截 3 条低可信/疑似传闻/疑似伪造内容。
+- 剩余文章可信度分布：高 5｜中 76｜低 28。低可信文章默认会被降权，即使未被拦截也不会优先进入核心事件。
 > 边界：公开RSS/API/官方网页抓取，不保证100%全网、付费终端专有快讯或全球第一时间；重大交易前仍需二次确认。
